@@ -55,6 +55,7 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/tour-pure-men-open-steep-square__e4fb9a62.webp": { width: 1919, copies: [640, 1080] },
   "/images/tour-pure-men-women-duo-square__073e6925.webp": { width: 1920, copies: [640, 1080] },
   "/images/tour-pure-men-women-duo-square__50459709.webp": { width: 1920, copies: [640, 1080] },
+  "/images/tour-pure-on-range__8a0a2aaa.webp": { width: 1920, copies: [640, 1080] },
   "/images/tour-pure-women-closed-flat-square__0707cd34.webp": { width: 1888, copies: [640, 1080] },
   "/images/tour-pure-women-closed-flat-square__a352ab41.webp": { width: 1888, copies: [640, 1080] },
   "/images/tour-pure-women__b5d79756.webp": { width: 1200, copies: [640] },

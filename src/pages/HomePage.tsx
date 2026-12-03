@@ -4,7 +4,7 @@ import { WhySection } from '../components/home/new/WhySection';
 import { SystemSection } from '../components/home/new/SystemSection';
 import { PrincipleSection } from '../components/home/new/PrincipleSection';
 import { ResultsSection } from '../components/home/new/ResultsSection';
-import { MissionSection } from '../components/home/new/MissionSection';
+import { RefuseToLoseSection } from '../components/home/new/RefuseToLoseSection';
 import { AffiliateSection } from '../components/home/new/AffiliateSection';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
@@ -19,11 +19,11 @@ export function HomePage() {
         <SystemSection />
         <PrincipleSection />
         <ResultsSection />
-        {/* Affiliate sits here, not last: it is the only dark band, and the footer
-            is also bg-primary — the two would merge into one dark block with no
-            seam. Mission closes the page on a light background instead. */}
+        {/* Affiliate sits here, not last: the page now closes on the
+            full-bleed "Refuse to Lose" photo band, and two dark bands in a row
+            above the footer would merge into one block. */}
         <AffiliateSection />
-        <MissionSection />
+        <RefuseToLoseSection />
       </main>
       <Footer />
       <CartDrawer />
