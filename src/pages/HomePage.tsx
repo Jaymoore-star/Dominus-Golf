@@ -27,12 +27,6 @@ export function HomePage() {
           large="/videos/swing-sequence-v2.mp4"
           label="Golfer's swing sequence, from address through the finish"
         />
-        <HomeVideo
-          poster="/images/tour-pure-swing-poster.webp"
-          small="/videos/tour-pure-swing-480.mp4"
-          large="/videos/tour-pure-swing.mp4"
-          label="Golfer swinging through impact inside a ring of light"
-        />
         <WhySection />
         <SystemSection />
         <PrincipleSection />
