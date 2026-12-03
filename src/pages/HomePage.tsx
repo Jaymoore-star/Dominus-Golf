@@ -1,6 +1,5 @@
 import { Navbar } from '../components/layout/Navbar';
 import { NewHeroSection } from '../components/home/new/NewHeroSection';
-import { SwingVideoSection } from '../components/home/new/SwingVideoSection';
 import { WhySection } from '../components/home/new/WhySection';
 import { SystemSection } from '../components/home/new/SystemSection';
 import { PrincipleSection } from '../components/home/new/PrincipleSection';
@@ -16,7 +15,6 @@ export function HomePage() {
       <Navbar />
       <main>
         <NewHeroSection />
-        <SwingVideoSection />
         <WhySection />
         <SystemSection />
         <PrincipleSection />
