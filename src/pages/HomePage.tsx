@@ -26,6 +26,7 @@ export function HomePage() {
           small="/videos/swing-sequence-v2-480.mp4"
           large="/videos/swing-sequence-v2.mp4"
           label="Golfer's swing sequence, from address through the finish"
+          captions={['See it.', 'Feel it.', 'Repeat it.']}
         />
         <WhySection />
         <SystemSection />
