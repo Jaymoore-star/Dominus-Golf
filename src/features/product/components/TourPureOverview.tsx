@@ -87,7 +87,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
               <li>The hips naturally slide towards target.</li>
               <li>The hands and elbow slides inside not over the top.</li>
             </ol>
-            <p className="text-xs font-medium pt-2 border-t border-accent/10"><strong>Checkpoint:</strong> Trainer is being delivered into impact with structure intact, not released</p>
+            <p className="text-xs font-medium pt-2 border-t border-accent/10"><strong>Checkpoint:</strong> Trainer is being delivered into impact with structure intact, not released.</p>
           </div>
         </div>
       )
@@ -208,7 +208,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
             The Dominus 9 o’clock-to-3 o’clock Training Method
           </h2>
           <p className="font-sans text-muted-foreground max-w-2xl mx-auto italic mb-10">
-            This system is built around one principle: train impact first, then build the swing around it. Repeat these steps daily for 30 minutes. It is a weighted club, so quality beats speed.
+            This system is built around one principle: train impact first, then build the swing around it. Repeat these steps daily, 30 minutes of practice in total, with no more than 10-15 minutes of active weighted swinging per session. It is a weighted club, so quality beats speed.
           </p>
         </div>
 

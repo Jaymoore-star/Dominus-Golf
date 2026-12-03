@@ -41,7 +41,7 @@ const myths = [
   },
   {
     myth: '"I need expensive equipment to improve."',
-    truth: 'A $59.99 Tour Pure system and 15 minutes a day will do more for your game than a $500 driver.',
+    truth: 'A $59.99 Tour Pure system and 30 minutes of practice a day will do more for your game than a $500 driver.',
   },
 ];
 
@@ -60,7 +60,7 @@ export function BeginnersPage() {
             The Beginner's Guide<br />to Dominus Golf
           </h1>
           <p className="font-sans text-base text-muted-foreground leading-relaxed max-w-xl mx-auto">
-            You don't need to spend thousands to get better. You need the right system, the right fundamentals, and 15 minutes a day.
+            You don't need to spend thousands to get better. You need the right system, the right fundamentals, and 30 minutes of practice a day.
           </p>
         </div>
       </section>

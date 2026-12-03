@@ -71,7 +71,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
       },
     ],
     shopAll: { label: 'Shop All Training Systems', href: '/shop/training-system' },
-    image: '/images/Photoroom-20251125_1425462241__e480e1c6.webp',
+    image: '/images/tour-pure-men-women-duo-square__073e6925.webp',
     imageCaption: 'Tour Pure - Build Your Best Swing',
   },
   apparel: {
@@ -160,7 +160,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
         ],
       },
     ],
-    image: '/images/Photoroom-20251125_1425462241__e480e1c6.webp',
+    image: '/images/tour-pure-men-women-duo-square__073e6925.webp',
     imageCaption: 'Veteran-Owned. Coach-Led.',
   },
 };
