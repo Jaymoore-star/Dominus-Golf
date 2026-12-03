@@ -1,11 +1,47 @@
 import { Link } from '@tanstack/react-router';
 import { Check } from 'lucide-react';
-import { responsiveImage } from '../../../lib/responsiveImage';
+import { useEffect, useRef } from 'react';
 
-const IMAGES = {
-  redShirt1: '/images/455082619_8098523016902786_920092106083080418_n__592fb000.webp',
-  redShirt2: '/images/301503221_456856363151119_1248543110073884434_n__b21743d9.webp'
+const VIDEO = {
+  poster: '/images/swing-sequence-poster.webp',
+  small: '/videos/swing-sequence-480.mp4',
+  large: '/videos/swing-sequence.mp4',
 };
+
+function HeroVideo() {
+  const ref = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    video.src = window.matchMedia('(min-width: 768px)').matches ? VIDEO.large : VIDEO.small;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) video.play().catch(() => {});
+        else video.pause();
+      },
+      { threshold: 0.25 },
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div className="max-w-5xl mx-auto aspect-video overflow-hidden bg-black border border-white/10 rounded-sm shadow-2xl">
+      <video
+        ref={ref}
+        poster={VIDEO.poster}
+        muted
+        loop
+        playsInline
+        preload="none"
+        aria-label="Golfer's swing sequence, from address through the finish"
+        className="w-full h-full object-cover"
+      />
+    </div>
+  );
+}
 
 /*
  * No entrance animation anywhere in the hero, on purpose. It used Framer
@@ -94,38 +130,11 @@ export const NewHeroSection = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          <div className="aspect-[4/3] overflow-hidden bg-muted border border-white/10 group relative rounded-sm shadow-2xl">
-            {/* fetchPriority high, and deliberately NOT lazy: this is the LCP
-                element on mobile. Lighthouse measured LCP 6.2s against a TBT of
-                only 90ms - the main thread was idle and the page was simply
-                waiting on this image, because all seven images on the page were
-                loading eagerly and competing for bandwidth. The other six are
-                now lazy; this one is told to jump the queue. */}
-            <img 
-              src={IMAGES.redShirt1}
-              {...responsiveImage(IMAGES.redShirt1, '(min-width: 768px) 512px, 100vw')}
-              alt="Professional golfer training with Tour Pure System" 
-              fetchPriority="high"
-              decoding="async"
-              className="w-full h-full object-cover brightness-90 group-hover:brightness-100 transition-all duration-700"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
-          </div>
-          <div className="aspect-[4/3] overflow-hidden bg-muted border border-white/10 group relative rounded-sm shadow-2xl">
-            {/* Side by side with the above on desktop, stacked below it on
-                mobile, so it is never the LCP element. Lazy so it stops
-                competing with the one that is. */}
-            <img 
-              src={IMAGES.redShirt2} 
-              alt="Elite player feedback loop training" 
-              loading="lazy"
-              decoding="async"
-              className="w-full h-full object-cover brightness-90 group-hover:brightness-100 transition-all duration-700"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
-          </div>
-        </div>
+        {/* Swing-sequence clip, replacing the two red-shirt photos (3 Dec 2026).
+            Silent loop with a poster frame. The poster is a normal <img>-weight
+            webp, so the H1 stays the mobile LCP element; the clip itself loads
+            only once the poster is on screen (see HeroVideo). */}
+        <HeroVideo />
       </div>
 
       {/* Removed: a 20%-opacity blurred black circle anchored at -top-1/4 -left-1/4.
