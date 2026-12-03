@@ -121,7 +121,7 @@ export function BundlesPage() {
 
       <main>
         {/* Hero Section */}
-        <section className="bg-primary text-primary-foreground py-20 px-4 relative overflow-hidden">
+        <section className="band-dark bg-primary text-primary-foreground py-20 px-4 relative overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-accent/40 via-transparent to-transparent"></div>
           </div>
@@ -225,7 +225,7 @@ export function BundlesPage() {
               ))}
             </div>
             
-            <div className="mt-16 bg-white/50 border border-dashed border-border rounded-xl p-6 flex flex-col md:flex-row items-center justify-center gap-4 text-center">
+            <div className="mt-16 bg-card border border-dashed border-border rounded-xl p-6 flex flex-col md:flex-row items-center justify-center gap-4 text-center">
               <div className="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center">
                 <Info size={20} className="text-accent" />
               </div>

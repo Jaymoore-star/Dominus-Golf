@@ -21,7 +21,7 @@ const SYSTEM_CARDS = [
 
 export const SystemSection = () => {
   return (
-    <section className="py-20 sm:py-24 bg-white text-black">
+    <section className="py-20 sm:py-24 bg-background text-foreground">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <motion.h2 
@@ -38,7 +38,7 @@ export const SystemSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-lg md:text-xl text-gray-600 font-sans uppercase tracking-[0.3em] font-medium"
+            className="text-lg md:text-xl text-muted-foreground font-sans uppercase tracking-[0.3em] font-medium"
           >
             One system. Three tools. One purpose. Build a swing you can trust under pressure.
           </motion.p>
@@ -52,9 +52,9 @@ export const SystemSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.2 }}
-              className="flex flex-col h-full bg-gray-50 p-10 border border-black/5 group hover:border-black/10 transition-colors rounded-sm overflow-visible"
+              className="flex flex-col h-full bg-card p-10 border border-white/10 group hover:border-white/20 transition-colors rounded-sm overflow-visible"
             >
-              <div className="aspect-square overflow-hidden bg-gray-100 border border-black/5 mb-10 rounded-sm group relative flex items-center justify-center p-8">
+              <div className="aspect-square overflow-hidden bg-white border border-white/10 mb-10 rounded-sm group relative flex items-center justify-center p-8">
                 <img 
                   src={card.image} 
                   alt={card.title} 
@@ -64,7 +64,7 @@ export const SystemSection = () => {
                 />
               </div>
               <h3 className="text-lg md:text-xl font-bold mb-6 tracking-tight font-serif uppercase leading-tight text-accent">{card.title}</h3>
-              <p className="text-gray-600 font-sans leading-relaxed flex-grow text-sm md:text-lg">{card.text}</p>
+              <p className="text-muted-foreground font-sans leading-relaxed flex-grow text-sm md:text-lg">{card.text}</p>
             </motion.div>
           ))}
         </div>
@@ -78,7 +78,7 @@ export const SystemSection = () => {
           >
             <Link
               to="/shop/$category" params={{ category: 'training-system' }} 
-              className="inline-block px-10 py-4 bg-black text-white font-bold tracking-widest uppercase hover:bg-gray-800 transition-colors text-xs shadow-xl"
+              className="inline-block px-10 py-4 bg-white text-black font-bold tracking-widest uppercase hover:bg-accent hover:text-white transition-colors text-xs shadow-xl"
             >
               BUILD YOUR SYSTEM
             </Link>

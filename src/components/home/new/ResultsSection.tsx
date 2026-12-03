@@ -12,7 +12,7 @@ const RESULTS = [
 
 export const ResultsSection = () => {
   return (
-    <section className="py-20 sm:py-24 bg-white text-black border-y border-black/5 relative overflow-hidden">
+    <section className="py-20 sm:py-24 bg-background text-foreground border-y border-white/10 relative overflow-hidden">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-5xl mx-auto">
           <motion.h2 
@@ -33,12 +33,12 @@ export const ResultsSection = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="flex items-center gap-5 pb-4 border-b border-black/10 last:border-0 group"
+                className="flex items-center gap-5 pb-4 border-b border-white/10 last:border-0 group"
               >
-                <div className="w-9 h-9 rounded-full bg-black flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 shadow-lg">
+                <div className="w-9 h-9 rounded-full bg-accent flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 shadow-lg">
                   <Check className="w-4 h-4 text-white" strokeWidth={3} />
                 </div>
-                <p className="text-lg sm:text-xl font-sans font-medium text-gray-600 group-hover:text-black transition-colors leading-snug">{result}</p>
+                <p className="text-lg sm:text-xl font-sans font-medium text-muted-foreground group-hover:text-foreground transition-colors leading-snug">{result}</p>
               </motion.div>
             ))}
           </div>
@@ -52,7 +52,7 @@ export const ResultsSection = () => {
             >
               <Link
                 to="/shop/$category" params={{ category: 'training-system' }} 
-                className="inline-block px-10 py-4 bg-black text-white font-bold tracking-widest uppercase hover:bg-gray-800 transition-colors shadow-lg text-xs"
+                className="inline-block px-10 py-4 bg-white text-black font-bold tracking-widest uppercase hover:bg-accent hover:text-white transition-colors shadow-lg text-xs"
               >
                 START TRAINING TODAY
               </Link>

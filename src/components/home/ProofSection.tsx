@@ -62,7 +62,7 @@ export function ProofSection() {
                 <img
                   src={IN_HAND_IMAGE}
                   alt="Tour Pure swing trainer held in hand, showing real-world size and grip"
-                  className="w-full h-auto object-contain rounded-2xl border border-neutral-200 shadow-sm"
+                  className="w-full h-auto object-contain rounded-2xl border border-white/10 shadow-sm"
                   style={{ maxHeight: '560px' }}
                   loading="lazy"
                 />

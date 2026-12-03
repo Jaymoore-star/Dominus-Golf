@@ -174,6 +174,13 @@ src/
 
 ## Conventions
 
+- **The site is dark everywhere (3 Dec 2026).** `<html class="dark">`, and the
+  near-black palette lives in `:root` in `src/index.css`. Use the tokens
+  (`bg-background`, `bg-card`, `text-foreground`, `text-muted-foreground`), not
+  `bg-white`/`text-black`. `primary` is now OFF-WHITE (it is the button colour),
+  so a full-width dark band (announcement bar, footer, page headers) adds
+  `band-dark`, which points primary back to black inside it. Product photos
+  keep **white tiles** on purpose; icons drawn over a tile use `text-neutral-900`.
 - Components are named exports in PascalCase files (e.g. `export function ShopPage()`).
 - Path alias `@/` → `src/` (configured in `vite.config.ts` and `tsconfig.json`).
 - Product/category/pro images are currently remote URLs stored in `src/data/*.ts`.

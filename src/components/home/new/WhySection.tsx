@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 export const WhySection = () => {
   return (
-    <section className="py-20 sm:py-24 bg-gray-50 text-black border-y border-black/5 relative overflow-hidden">
+    <section className="py-20 sm:py-24 bg-card text-foreground border-y border-white/10 relative overflow-hidden">
       {/* Background technical macro close-up image */}
       <div className="absolute inset-0 opacity-[0.08] pointer-events-none">
         <img 
@@ -32,9 +32,9 @@ export const WhySection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-base sm:text-lg text-gray-600 font-sans leading-relaxed mb-10 pt-8 border-t border-black/5"
+            className="text-base sm:text-lg text-muted-foreground font-sans leading-relaxed mb-10 pt-8 border-t border-white/10"
           >
-            Most golfers don't have a talent problem. They have a training problem. They take lessons, watch videos, and hit hundreds of balls hoping something clicks. But without immediate feedback, bad habits become permanent habits. <span className="text-black font-bold italic">The Tour Pure System was designed to change that.</span>
+            Most golfers don't have a talent problem. They have a training problem. They take lessons, watch videos, and hit hundreds of balls hoping something clicks. But without immediate feedback, bad habits become permanent habits. <span className="text-foreground font-bold italic">The Tour Pure System was designed to change that.</span>
           </motion.div>
 
           <motion.div
@@ -45,7 +45,7 @@ export const WhySection = () => {
           >
             <Link
               to="/about" 
-              className="inline-block px-10 py-4 bg-black text-white font-bold tracking-widest uppercase hover:bg-gray-800 transition-colors text-xs shadow-lg"
+              className="inline-block px-10 py-4 bg-white text-black font-bold tracking-widest uppercase hover:bg-accent hover:text-white transition-colors text-xs shadow-lg"
             >
               DISCOVER THE DIFFERENCE
             </Link>

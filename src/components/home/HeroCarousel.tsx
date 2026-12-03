@@ -74,7 +74,7 @@ export function HeroCarousel() {
   const slide = slides[current];
 
   return (
-    <section className="relative w-full h-screen overflow-hidden bg-primary">
+    <section className="band-dark relative w-full h-screen overflow-hidden bg-primary">
       {/* Background images - cross-fade */}
       {slides.map((s, i) => (
         <div

@@ -129,13 +129,13 @@ export function ApparelProductCard({ product, priority = false }: ApparelProduct
         {/* Wishlist toggle */}
         <button
           onClick={handleToggleWishlist}
-          className="absolute top-3 right-3 z-10 p-1.5 rounded-full bg-white/80 backdrop-blur-sm text-foreground hover:bg-white transition-colors"
+          className="absolute top-3 right-3 z-10 p-1.5 rounded-full bg-white/80 backdrop-blur-sm text-neutral-900 hover:bg-white transition-colors"
           aria-label={wishlisted ? 'Remove from wishlist' : 'Add to wishlist'}
           aria-pressed={wishlisted}
         >
           <Heart
             size={16}
-            className={wishlisted ? 'fill-accent text-accent' : 'text-foreground'}
+            className={wishlisted ? 'fill-accent text-accent' : 'text-neutral-900'}
           />
         </button>
 

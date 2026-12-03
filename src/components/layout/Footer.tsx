@@ -108,7 +108,7 @@ function TwitterXIcon() {
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="band-dark bg-primary text-primary-foreground">
       {/* Email list. First in the footer so it is the one thing on every page
           that asks a browsing visitor to stay in touch. */}
       <div className="border-b border-white/10">

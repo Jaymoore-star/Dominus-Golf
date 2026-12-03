@@ -262,7 +262,7 @@ export function DominusHerPage() {
       <Navbar />
 
       {/* ── 1 · Hero ─────────────────────────────────────────────────────── */}
-      <section className="relative w-full bg-primary text-primary-foreground overflow-hidden">
+      <section className="band-dark relative w-full bg-primary text-primary-foreground overflow-hidden">
         {HERO_IMAGE && (
           <>
             <img
@@ -416,7 +416,7 @@ export function DominusHerPage() {
       {/* ── 4 · The five-city pilot ──────────────────────────────────────── */}
       <section
         id="chapters"
-        className="w-full bg-primary text-primary-foreground py-16 sm:py-20 lg:py-24"
+        className="band-dark w-full bg-primary text-primary-foreground py-16 sm:py-20 lg:py-24"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-14">

@@ -18,7 +18,7 @@ const IMAGES = {
  */
 export const NewHeroSection = () => {
   return (
-    <section className="relative pt-20 sm:pt-28 pb-20 sm:pb-24 overflow-hidden bg-white text-black">
+    <section className="relative pt-20 sm:pt-28 pb-20 sm:pb-24 overflow-hidden bg-background text-foreground">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-12">
           {/* The daily recommendation is 30 minutes of practice. This is total
@@ -28,11 +28,11 @@ export const NewHeroSection = () => {
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6 font-serif leading-[1.08] text-accent">
             {/* nowrap: the browser may break after a hyphen, which left "ON-" on
                 one line and "RANGE" on the next at desktop width. */}
-            YOUR <span className="whitespace-nowrap">AT-HOME</span> AND <span className="whitespace-nowrap">ON-RANGE</span><br /><span className="text-black">GOLF WORKOUT.</span>
+            YOUR <span className="whitespace-nowrap">AT-HOME</span> AND <span className="whitespace-nowrap">ON-RANGE</span><br /><span className="text-foreground">GOLF WORKOUT.</span>
           </h1>
           {/* Same type as the bullets below (size, colour, line height), so the
               hero has one body style under the H1. */}
-          <p className="text-base md:text-lg text-gray-600 font-sans leading-relaxed mb-10">
+          <p className="text-base md:text-lg text-muted-foreground font-sans leading-relaxed mb-10">
             30 minutes of practice per day. See it, feel it, repeat it.
           </p>
 
@@ -53,7 +53,7 @@ export const NewHeroSection = () => {
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3">
                     <span className="mt-2 w-1.5 h-1.5 bg-accent shrink-0" />
-                    <span className="text-base md:text-lg text-gray-600 font-sans leading-relaxed">
+                    <span className="text-base md:text-lg text-muted-foreground font-sans leading-relaxed">
                       {item}
                     </span>
                   </li>
@@ -65,13 +65,13 @@ export const NewHeroSection = () => {
               <Link
                 to="/shop/$category"
                 params={{ category: 'training-system' }}
-                className="px-10 py-4 bg-black text-white font-bold tracking-widest uppercase hover:bg-gray-800 transition-colors text-xs text-center"
+                className="px-10 py-4 bg-white text-black font-bold tracking-widest uppercase hover:bg-accent hover:text-white transition-colors text-xs text-center"
               >
                 SHOP THE TOUR PURE SYSTEM
               </Link>
               <Link
                 to="/tour-pure-guide"
-                className="px-10 py-4 border border-black/20 text-black font-bold tracking-widest uppercase hover:bg-black hover:text-white transition-all text-xs text-center"
+                className="px-10 py-4 border border-white/20 text-foreground font-bold tracking-widest uppercase hover:bg-white hover:text-black transition-all text-xs text-center"
               >
                 HOW IT WORKS
               </Link>
@@ -85,8 +85,8 @@ export const NewHeroSection = () => {
               "Built for Every Skill Level"
             ].map((prop) => (
               <div key={prop} className="flex items-center gap-2">
-                <div className="w-5 h-5 rounded-full bg-black/10 flex items-center justify-center">
-                  <Check className="w-3 h-3 text-black" />
+                <div className="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center">
+                  <Check className="w-3 h-3 text-foreground" />
                 </div>
                 <span>{prop}</span>
               </div>
@@ -95,7 +95,7 @@ export const NewHeroSection = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          <div className="aspect-[4/3] overflow-hidden bg-gray-100 border border-black/5 group relative rounded-sm shadow-2xl">
+          <div className="aspect-[4/3] overflow-hidden bg-muted border border-white/10 group relative rounded-sm shadow-2xl">
             {/* fetchPriority high, and deliberately NOT lazy: this is the LCP
                 element on mobile. Lighthouse measured LCP 6.2s against a TBT of
                 only 90ms - the main thread was idle and the page was simply
@@ -112,7 +112,7 @@ export const NewHeroSection = () => {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
           </div>
-          <div className="aspect-[4/3] overflow-hidden bg-gray-100 border border-black/5 group relative rounded-sm shadow-2xl">
+          <div className="aspect-[4/3] overflow-hidden bg-muted border border-white/10 group relative rounded-sm shadow-2xl">
             {/* Side by side with the above on desktop, stacked below it on
                 mobile, so it is never the LCP element. Lazy so it stops
                 competing with the one that is. */}

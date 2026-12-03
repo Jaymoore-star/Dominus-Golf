@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 export const FinalSection = () => {
   return (
-    <section className="py-20 sm:py-24 bg-gray-50 text-black relative overflow-hidden border-t border-black/5">
+    <section className="py-20 sm:py-24 bg-card text-foreground relative overflow-hidden border-t border-white/10">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <div className="max-w-3xl mx-auto">
           <motion.h2 
@@ -21,7 +21,7 @@ export const FinalSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-base sm:text-lg text-gray-600 font-sans leading-relaxed mb-12 max-w-4xl mx-auto italic"
+            className="text-base sm:text-lg text-muted-foreground font-sans leading-relaxed mb-12 max-w-4xl mx-auto italic"
           >
             "Every practice session either reinforces bad habits or builds the swing you've been trying to create. Which one will today be?"
           </motion.div>
@@ -34,7 +34,7 @@ export const FinalSection = () => {
           >
             <Link
               to="/shop/$category" params={{ category: 'training-system' }} 
-              className="inline-block px-10 py-4 bg-black text-white font-bold tracking-widest uppercase hover:bg-gray-800 transition-all shadow-lg text-xs"
+              className="inline-block px-10 py-4 bg-white text-black font-bold tracking-widest uppercase hover:bg-accent hover:text-white transition-all shadow-lg text-xs"
             >
               SHOP THE TOUR PURE SYSTEM
             </Link>
@@ -44,7 +44,7 @@ export const FinalSection = () => {
 
       {/* Atmospheric depth elements */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full pointer-events-none opacity-[0.08]">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] bg-black blur-[180px] rounded-full" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[1000px] bg-accent blur-[180px] rounded-full" />
       </div>
     </section>
   );
