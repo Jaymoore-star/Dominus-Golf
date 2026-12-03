@@ -107,7 +107,7 @@ function totalRowHtml(label: string, value: string, bold = false): string {
 /** The delivery itself for a digital order, so it leads rather than trails. */
 /** Said when the guide came free with a trainer, so the buyer knows what it is. */
 const FREE_GUIDE_LINE =
-  "Your Tour Pure trainer comes with a free copy of the Ultimate Guide to Mastering the Game - our 90-day training program."
+  "Your Tour Pure trainer comes with a free copy of the Ultimate Guide to Master the Game - our 90-day training program."
 
 function downloadsHtml(downloads: { label: string; url: string; free?: boolean }[]): string {
   if (downloads.length === 0) return ""

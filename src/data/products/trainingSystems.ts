@@ -17,9 +17,9 @@ export const trainingSystems: Product[] = [
     gallery: ['/images/tour-pure-men-open-steep-square__e4fb9a62.webp', '/images/tour-pure-men-women-duo-square__073e6925.webp'],
     badge: 'Best Seller',
     description:
-      'Most golfers spend hundreds on new equipment hoping something changes.\n\nNothing changes.\n\nBecause the problem was never the club. It was never the shaft flex, the loft angle, or the grip size. It was the swing path. It was the plane. It was the one thing no equipment purchase has ever fixed - and the one thing every elite golfer has spent thousands of hours learning to master.\n\nTour Pure was built for the golfer who is done guessing.\n\nEvery rep delivers immediate feedback on your swing path and plane - the two fundamentals that separate a consistent, powerful golf swing from everything else. Not after the round. Not after the lesson. Right now. On that rep.\n\nYou feel it when it\'s wrong. You feel it when it\'s right. And over time, right becomes automatic.\n\nThis is not practice. This is training.\n\nEvery order includes a FREE copy of the Ultimate Guide to Mastering the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Most golfers spend hundreds on new equipment hoping something changes.\n\nNothing changes.\n\nBecause the problem was never the club. It was never the shaft flex, the loft angle, or the grip size. It was the swing path. It was the plane. It was the one thing no equipment purchase has ever fixed - and the one thing every elite golfer has spent thousands of hours learning to master.\n\nTour Pure was built for the golfer who is done guessing.\n\nEvery rep delivers immediate feedback on your swing path and plane - the two fundamentals that separate a consistent, powerful golf swing from everything else. Not after the round. Not after the lesson. Right now. On that rep.\n\nYou feel it when it\'s wrong. You feel it when it\'s right. And over time, right becomes automatic.\n\nThis is not practice. This is training.\n\nEvery order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
-      'FREE Ultimate Guide to Mastering the Game (90-day PDF program)',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       'Improves tempo and sequencing',
       'Promotes repeatable swing path',
       'Builds golf-specific strength',
@@ -40,7 +40,7 @@ export const trainingSystems: Product[] = [
     name: 'Tour Pure Women',
     seoTitle: "Tour Pure Swing Path Trainer - Women's",
     seoDescription:
-      "Women's weighted swing trainer for tempo, sequencing and a repeatable swing path. Includes the free Ultimate Guide to Mastering the Game.",
+      "Women's weighted swing trainer for tempo, sequencing and a repeatable swing path. Includes the free Ultimate Guide to Master the Game.",
     category: 'training-system',
     audience: 'women',
     subcategory: 'Performance',
@@ -51,9 +51,9 @@ export const trainingSystems: Product[] = [
     badge: 'Sold Out',
     paymentUrl: 'https://square.link/u/MwoinSDb',
     description:
-      'Precision weighted swing trainer designed to develop smooth tempo, proper sequencing, and a consistent swing motion. Every order includes a FREE copy of the Ultimate Guide to Mastering the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Precision weighted swing trainer designed to develop smooth tempo, proper sequencing, and a consistent swing motion. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
-      'FREE Ultimate Guide to Mastering the Game (90-day PDF program)',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       'Smooth weighted feel',
       'Improves rhythm and control',
       'Promotes consistent mechanics',
@@ -82,9 +82,9 @@ export const trainingSystems: Product[] = [
     badge: 'Out of Stock',
     paymentUrl: 'https://square.link/u/CRNoOrPM',
     description:
-      'Junior swing trainer designed to build balance, sequencing, and proper mechanics early-without overwhelming weight. Every order includes a FREE copy of the Ultimate Guide to Mastering the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Junior swing trainer designed to build balance, sequencing, and proper mechanics early-without overwhelming weight. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
-      'FREE Ultimate Guide to Mastering the Game (90-day PDF program)',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       'Junior-friendly weight',
       'Builds balance and timing',
       'Promotes good mechanics',
@@ -108,11 +108,11 @@ export const trainingSystems: Product[] = [
     '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Pre-Order',
     description:
-      "Everything you need to build your swing path, in one box. The Tour Pure Men's swing path trainer builds the positions; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Mastering the Game (PDF) - our 90-day training program, available as an instant download.",
+      "Everything you need to build your swing path, in one box. The Tour Pure Men's swing path trainer builds the positions; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
     features: [
       "Tour Pure Men's swing path trainer",
       'Tour Pure Laser Path Trainer, batteries included',
-      'FREE Ultimate Guide to Mastering the Game (90-day PDF program)',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       'See it, feel it, build it: laser feedback with the weighted Tour Pure feel',
     ],
     specs: [
@@ -138,11 +138,11 @@ export const trainingSystems: Product[] = [
     gallery: ['/images/bundle-women-v3__8de13545.webp', '/images/tour-pure-women-closed-flat-square__0707cd34.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Pre-Order',
     description:
-      "Everything you need to build your swing path, in one box. The Tour Pure Women's swing path trainer builds the positions; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Mastering the Game (PDF) - our 90-day training program, available as an instant download.",
+      "Everything you need to build your swing path, in one box. The Tour Pure Women's swing path trainer builds the positions; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
     features: [
       "Tour Pure Women's swing path trainer",
       'Tour Pure Laser Path Trainer, batteries included',
-      'FREE Ultimate Guide to Mastering the Game (90-day PDF program)',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       'See it, feel it, build it: laser feedback with the weighted Tour Pure feel',
     ],
     specs: [
@@ -169,11 +169,11 @@ export const trainingSystems: Product[] = [
     gallery: ['/images/bundle-jr-v2__ba0f0f65.webp', '/images/R-square__5f0049bb.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Pre-Order',
     description:
-      'Everything a junior golfer needs to build their swing path, in one box. The Tour Pure Jr swing trainer builds balance, sequencing and mechanics without overwhelming weight; the Tour Pure Laser Path Trainer screws into its grip and shows the path on the mat with every swing. Every order includes a FREE copy of the Ultimate Guide to Mastering the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Everything a junior golfer needs to build their swing path, in one box. The Tour Pure Jr swing trainer builds balance, sequencing and mechanics without overwhelming weight; the Tour Pure Laser Path Trainer screws into its grip and shows the path on the mat with every swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'Tour Pure Jr swing trainer',
       'Tour Pure Laser Path Trainer, batteries included',
-      'FREE Ultimate Guide to Mastering the Game (90-day PDF program)',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       'See it, feel it, build it: laser feedback with a junior-friendly weight',
     ],
     specs: [

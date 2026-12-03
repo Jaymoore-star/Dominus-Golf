@@ -11,7 +11,7 @@ export const apparel: Product[] = [
     category: 'apparel',
     subcategory: "Men's Apparel",
     audience: 'men',
-    price: 19.99,
+    price: 24.99,
     image: '/images/Gemini_Generated_Image_a1fmgba1fmgba1fm-square__c5e52c9e.webp',
     hoverImage: '/images/Gemini_Generated_Image_j0e7ykj0e7ykj0e7-square__24a3b57f.webp',
     colorVariants: {
@@ -48,7 +48,7 @@ export const apparel: Product[] = [
     category: 'apparel',
     subcategory: "Men's Apparel",
     audience: 'men',
-    price: 19.99,
+    price: 24.99,
     image: '/images/ninjapod_11843683_f_4980_00_f__c9a61eee.webp',
     colorVariants: {
       White: '/images/ninjapod_11843683_f_4980_00_f__c9a61eee.webp',
@@ -83,7 +83,7 @@ export const apparel: Product[] = [
     category: 'apparel',
     subcategory: "Men's Apparel",
     audience: 'men',
-    price: 19.99,
+    price: 24.99,
     image: '/images/unnamed-18-square__965291a0.webp',
     colorVariants: {
       White: '/images/unnamed-18-square__965291a0.webp',
@@ -119,7 +119,7 @@ export const apparel: Product[] = [
     category: 'apparel',
     subcategory: "Women's Apparel",
     audience: 'women',
-    price: 19.99,
+    price: 24.99,
     image: '/images/tee-womens-black-icon__72061fef.webp',
     hoverImage: '/images/unnamed-16-square__2647aee8.webp',
     // Black only. This and the white icon tee are separate products, so each
@@ -158,7 +158,7 @@ export const apparel: Product[] = [
     category: 'apparel',
     subcategory: "Women's Apparel",
     audience: 'women',
-    price: 19.99,
+    price: 24.99,
     image: '/images/unnamed-12-square__24aceb8d.webp',
     hoverImage: '/images/unnamed-13-square__b12db29e.webp',
     // White only. It used to list Black first, and the card defaults to the first
@@ -197,7 +197,7 @@ export const apparel: Product[] = [
     category: 'apparel',
     subcategory: "Women's Apparel",
     audience: 'women',
-    price: 19.99,
+    price: 24.99,
     image: '/images/tee-womens-black-performance__0a43f740.webp',
     // Black only.
     colorVariants: {

@@ -320,7 +320,7 @@ export const SHOP_CATEGORIES = {
     description:
       'Every Dominus Golf product in one place: swing trainers, training bands, golf apparel and accessories. Free shipping over $150.',
     intro:
-      "Everything Dominus Golf makes, in one place. The Tour Pure swing trainers and Pro Path bundles teach swing path and swing plane with immediate feedback on every rep, in men's, women's and junior sizes. The Feel Right Band and the Laser Path Trainer add feel and a visual check to the same practice. Every Tour Pure trainer comes with the Ultimate Guide to Mastering the Game, a 90-day training program, as a PDF.",
+      "Everything Dominus Golf makes, in one place. The Tour Pure swing trainers and Pro Path bundles teach swing path and swing plane with immediate feedback on every rep, in men's, women's and junior sizes. The Feel Right Band and the Laser Path Trainer add feel and a visual check to the same practice. Every Tour Pure trainer comes with the Ultimate Guide to Master the Game, a 90-day training program, as a PDF.",
   },
   'training-system': {
     label: 'Training Systems',
@@ -347,7 +347,7 @@ export const SHOP_CATEGORIES = {
     description:
       'Golf towels, training manuals and practice add-ons from Dominus Golf. The small gear that makes a practice session work.',
     intro:
-      'The add-ons that make a practice session work. The Feel Right Band is a neoprene band you wear while you swing, so what feels right and what is right finally match. The Laser Path Trainer screws into the rear port of a Tour Pure grip and projects a laser line onto the mat, so you can watch your backswing and downswing paths. The Ultimate Guide to Mastering the Game is a 90-day, day-by-day training curriculum, as a spiral-bound book that stays flat on the range or as a PDF. The Dominus Golf towel rounds out the bag.',
+      'The add-ons that make a practice session work. The Feel Right Band is a neoprene band you wear while you swing, so what feels right and what is right finally match. The Laser Path Trainer screws into the rear port of a Tour Pure grip and projects a laser line onto the mat, so you can watch your backswing and downswing paths. The Ultimate Guide to Master the Game is a 90-day, day-by-day training curriculum, as a spiral-bound book that stays flat on the range or as a PDF. The Dominus Golf towel rounds out the bag.',
   },
   /* "Apparel", not "Gear". These two pages are apparel-only on purpose (see the
      comment on productsInShopCategory), and a visitor who arrives on "men's

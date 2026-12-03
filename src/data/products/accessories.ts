@@ -81,7 +81,7 @@ export const accessories: Product[] = [
   },
   {
     id: 'mastering-the-game-book',
-    name: 'The Ultimate Guide to Mastering the Game (Physical Copy)',
+    name: 'The Ultimate Guide to Master the Game - Master Edition (Physical Copy)',
     seoTitle: '90-Day Golf Training Program - Paperback',
     seoDescription:
       'A structured day-by-day golf training curriculum. Ninety days of drills, rep counts and practice plans in a printed paperback.',
@@ -95,7 +95,7 @@ export const accessories: Product[] = [
     badge: 'New',
     paymentUrl: 'https://square.link/u/CY8NyjAv',
     description:
-      'Stop guessing and start grinding with purpose. The Ultimate Guide to Mastering the Game is a structured, day-by-day training curriculum designed to bridge the gap between "having a tool" and "having a game." Built specifically to complement the Tour Pure system. FREE (PDF Version) with the purchase of any Tour Pure trainer.',
+      'Stop guessing and start grinding with purpose. The Ultimate Guide to Master the Game is a structured, day-by-day training curriculum designed to bridge the gap between "having a tool" and "having a game." Built specifically to complement the Tour Pure system. FREE (PDF Version) with the purchase of any Tour Pure trainer.',
     features: [
       'The 90-Day Transformation: A step-by-step daily calendar of drills to build permanent muscle memory',
       '"Feel vs. Real" Breakdown: Learn how to interpret feedback from your Tour Pure trainer to fix your swing path in real-time',
@@ -110,7 +110,7 @@ export const accessories: Product[] = [
   },
   {
     id: 'training-manual-pdf',
-    name: 'Ultimate Guide to Mastering the Game (PDF)',
+    name: 'The Ultimate Guide to Master the Game - Master Edition (PDF)',
     seoTitle: '90-Day Golf Training Program - PDF',
     seoDescription:
       'The full 90-day golf training curriculum as an instant PDF download. Free with any Tour Pure swing trainer. Drills, reps and practice plans.',

@@ -45,7 +45,7 @@ const digitalByName = new Map(
  * training-system qualifies without an edit here.
  */
 const FREE_EBOOK: DigitalDownload = {
-  label: products.find((p) => p.id === "training-manual-pdf")?.name ?? "Ultimate Guide to Mastering the Game (PDF)",
+  label: products.find((p) => p.id === "training-manual-pdf")?.name ?? "The Ultimate Guide to Master the Game - Master Edition (PDF)",
   url: EBOOK_URL,
   free: true,
 }
