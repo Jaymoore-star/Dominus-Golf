@@ -1,5 +1,5 @@
 import { Navbar } from '../components/layout/Navbar';
-import { NewHeroSection } from '../components/home/new/NewHeroSection';
+import { HomeVideo } from '../components/home/new/HomeVideo';
 import { WhySection } from '../components/home/new/WhySection';
 import { SystemSection } from '../components/home/new/SystemSection';
 import { PrincipleSection } from '../components/home/new/PrincipleSection';
@@ -14,7 +14,25 @@ export function HomePage() {
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
       <main>
-        <NewHeroSection />
+        {/* The "Your at-home and on-range golf workout" hero block came off the
+            page (Jay, 3 Dec 2026); NewHeroSection.tsx is kept for a restore.
+            Its headline stays as a visually hidden H1: the page still needs
+            one for search engines and screen readers, and changing it would
+            be an SEO change on its own (docs/SEO.md). */}
+        <h1 className="sr-only">Your at-home and on-range golf workout</h1>
+        <HomeVideo
+          priority
+          poster="/images/swing-sequence-poster.webp"
+          small="/videos/swing-sequence-v2-480.mp4"
+          large="/videos/swing-sequence-v2.mp4"
+          label="Golfer's swing sequence, from address through the finish"
+        />
+        <HomeVideo
+          poster="/images/tour-pure-swing-poster.webp"
+          small="/videos/tour-pure-swing-480.mp4"
+          large="/videos/tour-pure-swing.mp4"
+          label="Golfer swinging through impact inside a ring of light"
+        />
         <WhySection />
         <SystemSection />
         <PrincipleSection />
