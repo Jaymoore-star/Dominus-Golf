@@ -1,86 +1,5 @@
 import { Link } from '@tanstack/react-router';
 import { Check } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
-
-const VIDEO = {
-  poster: '/images/swing-sequence-poster.webp',
-  small: '/videos/swing-sequence-v2-480.mp4',
-  large: '/videos/swing-sequence-v2.mp4',
-};
-
-/* Caption over the clip. One word-group at a time, each dropping in from above,
-   timed off the clip itself (a third of its length each) so the words stay in
-   step with the swing however the browser buffers. Without JS, or before the
-   clip starts, the first one shows. The animation is plain CSS (.caption-drop
-   in index.css), not Framer Motion's initial opacity, so the prerendered hero
-   is never invisible. */
-const CAPTIONS = ['See it.', 'Feel it.', 'Repeat it.'];
-
-function HeroVideo() {
-  const ref = useRef<HTMLVideoElement>(null);
-  const [caption, setCaption] = useState(0);
-  // Each caption's share of the clip, in seconds; drives the CSS animation length.
-  const [segment, setSegment] = useState<number | null>(null);
-
-  useEffect(() => {
-    const video = ref.current;
-    if (!video) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    video.src = window.matchMedia('(min-width: 768px)').matches ? VIDEO.large : VIDEO.small;
-
-    const onTime = () => {
-      if (!video.duration) return;
-      setSegment((prev) => prev ?? video.duration / CAPTIONS.length);
-      const i = Math.min(CAPTIONS.length - 1, Math.floor((video.currentTime / video.duration) * CAPTIONS.length));
-      setCaption((prev) => (prev === i ? prev : i));
-    };
-    video.addEventListener('timeupdate', onTime);
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) video.play().catch(() => {});
-        else video.pause();
-      },
-      { threshold: 0.25 },
-    );
-    observer.observe(video);
-    return () => {
-      observer.disconnect();
-      video.removeEventListener('timeupdate', onTime);
-    };
-  }, []);
-
-  return (
-    <div className="relative max-w-5xl mx-auto aspect-video overflow-hidden bg-black border border-white/10 rounded-sm shadow-2xl">
-      <video
-        ref={ref}
-        poster={VIDEO.poster}
-        muted
-        loop
-        playsInline
-        preload="none"
-        aria-hidden="true"
-        className="absolute inset-0 w-full h-full object-cover"
-      />
-      {/* Legibility: darker toward the left, where the words sit. */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/20 to-transparent" />
-      <div className="absolute inset-0 flex items-center px-6 sm:px-12 lg:px-16">
-        <p className="sr-only">See it. Feel it. Repeat it.</p>
-        <span
-          key={caption}
-          aria-hidden="true"
-          // Until the clip is playing there is no exit to time, so the first
-          // word simply stays (no animation); once it plays, each word gets
-          // drop-in, hold, rise-out across its share of the clip.
-          style={segment ? { animationDuration: `${segment}s` } : { animation: 'none' }}
-          className="caption-drop block font-serif font-bold uppercase text-white text-4xl sm:text-6xl lg:text-7xl leading-none tracking-tight"
-        >
-          {CAPTIONS[caption]}
-        </span>
-      </div>
-    </div>
-  );
-}
 
 /*
  * No entrance animation anywhere in the hero, on purpose. It used Framer
@@ -169,11 +88,6 @@ export const NewHeroSection = () => {
           </div>
         </div>
 
-        {/* Swing-sequence clip, replacing the two red-shirt photos (3 Dec 2026).
-            Silent loop with a poster frame. The poster is a normal <img>-weight
-            webp, so the H1 stays the mobile LCP element; the clip itself loads
-            only once the poster is on screen (see HeroVideo). */}
-        <HeroVideo />
       </div>
 
       {/* Removed: a 20%-opacity blurred black circle anchored at -top-1/4 -left-1/4.

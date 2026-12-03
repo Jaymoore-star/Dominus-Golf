@@ -625,38 +625,3 @@ textarea {
   justify-content: center;
   border-radius: 9999px;
 }
-
-/* ─── Hero video caption ───
-   Each word-group drops in from above, holds, then rises up and fades out
-   before the next one drops in. The element is re-keyed per caption so the
-   animation restarts, and its duration is set inline to that caption's share
-   of the clip (NewHeroSection), so the exit lands just as the next word
-   arrives. Only transform and opacity, so it stays on the compositor. */
-@keyframes caption-drop-rise {
-  0% {
-    opacity: 0;
-    transform: translateY(-0.5em);
-  }
-
-  18%,
-  78% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translateY(-0.6em);
-  }
-}
-
-.caption-drop {
-  animation: caption-drop-rise 1.85s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-
-/* Before JS (prerendered HTML) and with reduced motion: just show the word. */
-@media (prefers-reduced-motion: reduce) {
-  .caption-drop {
-    animation: none;
-  }
-}
