@@ -19,6 +19,8 @@ const CAPTIONS = ['See it.', 'Feel it.', 'Repeat it.'];
 function HeroVideo() {
   const ref = useRef<HTMLVideoElement>(null);
   const [caption, setCaption] = useState(0);
+  // Each caption's share of the clip, in seconds; drives the CSS animation length.
+  const [segment, setSegment] = useState<number | null>(null);
 
   useEffect(() => {
     const video = ref.current;
@@ -28,6 +30,7 @@ function HeroVideo() {
 
     const onTime = () => {
       if (!video.duration) return;
+      setSegment((prev) => prev ?? video.duration / CAPTIONS.length);
       const i = Math.min(CAPTIONS.length - 1, Math.floor((video.currentTime / video.duration) * CAPTIONS.length));
       setCaption((prev) => (prev === i ? prev : i));
     };
@@ -66,6 +69,10 @@ function HeroVideo() {
         <span
           key={caption}
           aria-hidden="true"
+          // Until the clip is playing there is no exit to time, so the first
+          // word simply stays (no animation); once it plays, each word gets
+          // drop-in, hold, rise-out across its share of the clip.
+          style={segment ? { animationDuration: `${segment}s` } : { animation: 'none' }}
           className="caption-drop block font-serif font-bold uppercase text-white text-4xl sm:text-6xl lg:text-7xl leading-none tracking-tight"
         >
           {CAPTIONS[caption]}
