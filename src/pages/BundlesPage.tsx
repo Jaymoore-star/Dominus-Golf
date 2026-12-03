@@ -34,7 +34,7 @@ const bundlesData = {
       category: 'training-system',
       description: 'The industry-leading weighted swing trainer.',
       features: ['Tour Pure Men', '90-Day Training Manual (PDF)'],
-      image: '/images/Photoroom-20251125_1425462241__e480e1c6.webp',
+      image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
       inStock: true,
     },
     {
@@ -67,7 +67,7 @@ const bundlesData = {
       category: 'training-system',
       description: 'The industry-leading weighted swing trainer.',
       features: ['Tour Pure Women', '90-Day Training Manual (PDF)'],
-      image: '/images/TourPureTrainerW2__165b6582.webp',
+      image: '/images/tour-pure-women-closed-flat-square__0707cd34.webp',
       inStock: true,
     },
     {

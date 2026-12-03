@@ -3,12 +3,12 @@ import { motion } from 'framer-motion';
 
 const SYSTEM_CARDS = [
   {
-    image: '/images/IMG_20251125_140842__6f9f5d69.webp',
+    image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
     title: 'THE TOUR PURE WEIGHTED CLUB',
     text: 'A feedback-based training tool designed to reinforce proper sequencing, improve tempo, and help golfers feel correct swing positions through resistance training.'
   },
   {
-    image: '/images/book-ultimate-guide__3f8ec230.webp',
+    image: '/images/book-master-edition__c87c548e.webp',
     title: 'THE TOUR PURE BLUEPRINT',
     text: 'A structured training manual that removes guesswork and provides a clear step-by-step system for developing swing mechanics, sequencing, and consistency.'
   },

@@ -127,7 +127,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
       },
     ],
     shopAll: { label: 'Shop All Accessories', href: '/shop/accessories' },
-    image: '/images/book-ultimate-guide__3f8ec230.webp',
+    image: '/images/book-master-edition__c87c548e.webp',
     imageCaption: 'Dominus Golf Accessories',
   },
   company: {

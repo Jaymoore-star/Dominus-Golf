@@ -88,9 +88,9 @@ export const accessories: Product[] = [
     category: 'accessories',
     subcategory: 'Education',
     price: 14.99,
-    image: '/images/book-ultimate-guide__3f8ec230.webp',
+    image: '/images/book-master-edition__c87c548e.webp',
     gallery: [
-      '/images/book-ultimate-guide__3f8ec230.webp',
+      '/images/book-master-edition__c87c548e.webp',
     ],
     badge: 'New',
     paymentUrl: 'https://square.link/u/CY8NyjAv',
@@ -118,7 +118,7 @@ export const accessories: Product[] = [
     subcategory: 'Education',
     price: 9.99,
     compareAtPrice: 14.99,
-    image: '/images/book-ultimate-guide__3f8ec230.webp',
+    image: '/images/book-master-edition__c87c548e.webp',
     badge: 'FREE WITH TRAINER',
     paymentUrl: 'https://square.link/u/dgAr3D7l',
     description:

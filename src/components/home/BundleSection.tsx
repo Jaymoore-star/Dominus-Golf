@@ -5,7 +5,7 @@ const IMG_FEEL_RIGHT_BAND =
   '/images/FeelRiteGolfBand__cc34ac6f.webp';
 
 const IMG_BOOK =
-  '/images/book-ultimate-guide__3f8ec230.webp';
+  '/images/book-master-edition__c87c548e.webp';
 
 const IMG_TOWEL =
   '/images/ChatGPTImageMar24202607_40_17PM__db70f8cf.webp';

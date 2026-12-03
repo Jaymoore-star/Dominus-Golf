@@ -10,7 +10,7 @@ export const categoryCards: CategoryCard[] = [
   {
     id: 'accessories',
     label: 'Accessories',
-    image: '/images/book-ultimate-guide__3f8ec230.webp',
+    image: '/images/book-master-edition__c87c548e.webp',
     href: '/shop/accessories',
   },
   {
