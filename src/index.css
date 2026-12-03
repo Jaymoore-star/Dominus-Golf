@@ -626,3 +626,29 @@ textarea {
   border-radius: 9999px;
 }
 
+/* ─── Hero video caption ───
+   Each word-group drops in from above, holds, and is replaced by the next one
+   (the element is re-keyed per caption, so the animation restarts). Only
+   transform and opacity, so it stays on the compositor. */
+@keyframes caption-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5em);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.caption-drop {
+  animation: caption-drop 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caption-drop {
+    animation: none;
+  }
+}
+
