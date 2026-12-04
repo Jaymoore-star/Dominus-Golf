@@ -28,7 +28,7 @@ type Champion = {
 
 const CHAMPIONS: Champion[] = [
   {
-    name: 'Derrick K.',
+    name: 'Derek K.',
     credential: '8-Time Club Champion',
     detail: '5x Riverside Golf Course · 3x The Bluff Golf Course',
     headline: 'The change was immediate. After two sessions, I was dialed in.',
