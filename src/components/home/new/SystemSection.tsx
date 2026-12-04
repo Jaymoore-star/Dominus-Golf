@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 const SYSTEM_CARDS = [
   {
     image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
-    title: 'THE TOUR PURE WEIGHTED CLUB',
+    title: 'THE TOUR PURE TRAINING SYSTEM',
     text: 'A feedback-based training tool designed to reinforce proper sequencing, improve tempo, and help golfers feel correct swing positions through resistance training.'
   },
   {
