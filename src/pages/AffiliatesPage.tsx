@@ -59,7 +59,7 @@ export function AffiliatesPage() {
             Affiliate Program
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl font-bold text-white leading-tight">
-            Represent Dominus.
+            Represent Dominus Golf.
           </h1>
         </div>
       </div>
