@@ -42,7 +42,7 @@ export const NewHeroSection = () => {
                   'Weighted training system',
                   'Teaches swing path and swing plane',
                   'Immediate feedback on every rep',
-                  'Works on full swing, chipping, putting alignment',
+                  '5-in-1: full swing, chipping, pitch shots, putting, putting rail',
                   'Train outside at home, on the range, or in a training facility',
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3">

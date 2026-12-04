@@ -1,5 +1,14 @@
 import { Check, Info, Target, Zap, Waves, Activity, ArrowRight } from 'lucide-react';
 
+/** Tour Pure's five uses, in the order Jay gave them. */
+const FIVE_IN_ONE: { title: string; note?: string }[] = [
+  { title: 'Full swing' },
+  { title: 'Chipping' },
+  { title: 'Pitch shots', note: 'Distance control' },
+  { title: 'Putting' },
+  { title: 'Putting rail' },
+];
+
 /**
  * `variant` exists to stop this block cannibalising its own guide page.
  *
@@ -192,6 +201,26 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
                 Designed to build a more consistent, repeatable swing with 30 minutes of practice per day - for golfers serious about developing real mechanics, better tempo, and lasting improvement on the course.
               </p>
             </div>
+          </div>
+
+          {/* 5-in-1 (Jay, 3 Dec 2026; was 3-in-1: full swing, chipping, putting).
+              Renders on every Tour Pure product page and the guide. */}
+          <div className="mt-16 pt-12 border-t border-white/10 text-center">
+            <p className="font-sans text-[11px] font-semibold tracking-[0.4em] uppercase text-accent mb-4">
+              5-in-1 Training
+            </p>
+            <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-10">Weighted. Now visual.</h3>
+            <ol className="grid grid-cols-2 sm:grid-cols-5 gap-px bg-white/10 border border-white/10 text-left">
+              {FIVE_IN_ONE.map((use, i) => (
+                <li key={use.title} className="bg-background p-5 last:col-span-2 sm:last:col-span-1">
+                  <span className="block font-serif text-2xl font-bold text-accent mb-2">{i + 1}</span>
+                  <span className="block font-sans text-sm font-bold text-foreground">{use.title}</span>
+                  {use.note && (
+                    <span className="block font-sans text-xs text-muted-foreground mt-1">{use.note}</span>
+                  )}
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
       </section>
