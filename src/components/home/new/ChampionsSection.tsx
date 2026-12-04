@@ -10,6 +10,11 @@
  *
  * Static (no entrance animation) so the prerendered HTML carries the full
  * text for crawlers, which is most of the value of a testimonial.
+ *
+ * The tribute card below the grid is for Ruben, who passed away. It states
+ * only what Jay gave (3 Dec 2026): his name, 2x club champion in the Glen
+ * Eagle Senior Men's Division, and that he helped build Tour Pure. It must
+ * never carry a quote or any claim of results in his name.
  */
 type Champion = {
   name: string;
@@ -108,6 +113,31 @@ export const ChampionsSection = () => {
             </figure>
           ))}
         </div>
+
+        <aside
+          aria-label="In memory of Ruben"
+          className="mt-px bg-card border border-white/10 px-8 py-10 sm:px-12 sm:py-12 flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-10"
+        >
+          <span
+            aria-hidden="true"
+            className="w-16 h-16 rounded-full border border-accent/60 flex items-center justify-center font-serif text-2xl font-bold text-accent shrink-0"
+          >
+            R
+          </span>
+          <div className="min-w-0">
+            <p className="font-sans text-[11px] font-semibold tracking-[0.3em] uppercase text-accent mb-2">
+              In Memory
+            </p>
+            <p className="font-serif text-2xl sm:text-3xl font-bold text-foreground mb-1">Ruben</p>
+            <p className="font-sans text-sm font-semibold text-accent mb-4">
+              2x Club Champion · Glen Eagle Senior Men&rsquo;s Division
+            </p>
+            <p className="font-sans text-base leading-relaxed text-muted-foreground max-w-3xl">
+              Ruben helped us build Tour Pure. His work is part of every trainer we make,
+              and we remember him with gratitude.
+            </p>
+          </div>
+        </aside>
       </div>
     </section>
   );
