@@ -72,7 +72,7 @@ export const ChampionsSection = () => {
             id="champions-heading"
             className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold uppercase leading-tight"
           >
-            Trusted by the players who <span className="text-accent">win the most.</span>
+            Where <span className="text-accent">club champions train.</span>
           </h2>
         </div>
 
