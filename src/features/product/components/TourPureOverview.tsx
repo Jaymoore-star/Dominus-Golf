@@ -1,5 +1,40 @@
 import { Check, Info, Target, Zap, Waves, Activity, ArrowRight } from 'lucide-react';
 
+/** The two halves of the crossbar markings (see "Read the bar"). `target` is the goal marking. */
+const BAR_HALVES: {
+  word: string;
+  reads: string;
+  image: string;
+  caption: string;
+  alt: string;
+  marks: { label: string; meaning: string; target?: boolean }[];
+}[] = [
+  {
+    word: 'TOUR',
+    reads: 'TOUR side · The clubface',
+    image: '/images/tour-pure-bar-mens__f6a96ebc.webp',
+    caption: "Tour Pure Men's: TOUR · Square with OPEN, PURE · On plane with STEEP",
+    alt: "Tour Pure Men's crossbar: TOUR Square and OPEN on one half, PURE On plane and STEEP on the other",
+    marks: [
+      { label: 'Tour · Square', meaning: 'The clubface is square.', target: true },
+      { label: 'Open', meaning: 'The clubface is open.' },
+      { label: 'Closed', meaning: 'The clubface is closed.' },
+    ],
+  },
+  {
+    word: 'PURE',
+    reads: 'PURE side · The swing plane',
+    image: '/images/tour-pure-bar-womens__48d16289.webp',
+    caption: "Tour Pure Women's: TOUR with CLOSED, PURE with FLAT",
+    alt: "Tour Pure Women's crossbar: TOUR and CLOSED on one half, PURE and FLAT on the other",
+    marks: [
+      { label: 'Pure · On plane', meaning: 'The club is on plane.', target: true },
+      { label: 'Steep', meaning: 'The swing plane is too steep.' },
+      { label: 'Flat', meaning: 'The swing plane is too flat.' },
+    ],
+  },
+];
+
 /** Tour Pure's five uses, in the order Jay gave them. */
 const FIVE_IN_ONE: { title: string; note?: string }[] = [
   { title: 'Full swing' },
@@ -221,6 +256,61 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
                 </li>
               ))}
             </ol>
+          </div>
+
+          {/* Read the bar (Jay, 5 Dec 2026): the markings on the current
+              trainer, matching the social posts. The bar reads in two halves:
+              TOUR (clubface) and PURE (swing plane). Square/On plane confirmed
+              by Jay; Open/Closed and Steep/Flat are the standard terms for the
+              face and the plane. Do not add claims about how or when each
+              marking shows in the swing without Jay's wording. */}
+          <div className="mt-16 pt-12 border-t border-white/10">
+            <div className="text-center mb-10">
+              <p className="font-sans text-[11px] font-semibold tracking-[0.4em] uppercase text-accent mb-4">
+                Read the Bar
+              </p>
+              <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-3">The feedback is printed on it.</h3>
+              <p className="font-sans text-base text-muted-foreground max-w-2xl mx-auto">
+                Tour Pure's crossbar reads in two halves: <span className="text-foreground font-semibold">TOUR</span> for
+                the clubface and <span className="text-foreground font-semibold">PURE</span> for the swing plane.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-px bg-white/10 border border-white/10">
+              {BAR_HALVES.map((half) => (
+                <div key={half.word} className="bg-background p-6 sm:p-8 flex flex-col">
+                  <figure className="mb-6">
+                    <div className="aspect-[16/7] bg-white overflow-hidden">
+                      <img
+                        src={half.image}
+                        alt={half.alt}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                    <figcaption className="mt-2 font-sans text-xs text-muted-foreground">{half.caption}</figcaption>
+                  </figure>
+                  <p className="font-sans text-[11px] font-semibold tracking-[0.3em] uppercase text-accent mb-2">
+                    {half.reads}
+                  </p>
+                  <ul className="space-y-3">
+                    {half.marks.map((m) => (
+                      <li key={m.label} className="flex items-baseline gap-4">
+                        <span
+                          className={`shrink-0 min-w-[7.5rem] text-center font-sans text-xs font-bold tracking-[0.2em] uppercase px-3 py-1.5 ${
+                            m.target ? 'bg-white text-black' : 'border border-white/30 text-foreground'
+                          }`}
+                        >
+                          {m.label}
+                        </span>
+                        <span className="font-sans text-sm text-muted-foreground">{m.meaning}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
