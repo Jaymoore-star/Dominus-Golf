@@ -110,7 +110,7 @@ export const PAGE_SEO = {
   '/tour-pure-guide': {
     title: 'Golf Swing Path Drills - Tour Pure Guide',
     description:
-      'How to fix an over-the-top swing and train a repeatable path. Drills, rep counts and a practice structure using the Tour Pure trainer.',
+      'How to fix an over-the-top swing and train a repeatable path. Drills, rep counts and a practice structure using the Tour Pure Training System.',
     breadcrumb: [{ name: 'Tour Pure Training Guide', path: '/tour-pure-guide' }],
   },
   '/feel-right-band-guide': {
@@ -318,9 +318,9 @@ export const SHOP_CATEGORIES = {
     label: 'Shop All',
     seoTitle: 'Shop All Golf Training Gear',
     description:
-      'Every Dominus Golf product in one place: swing trainers, training bands, golf apparel and accessories. Free shipping over $150.',
+      'Every Dominus Golf product in one place: Tour Pure training systems, training bands, golf apparel and accessories. Free shipping over $150.',
     intro:
-      "Everything Dominus Golf makes, in one place. The Tour Pure swing trainers and Pro Path bundles teach swing path and swing plane with immediate feedback on every rep, in men's, women's and junior sizes. The Feel Right Band and the Laser Path Trainer add feel and a visual check to the same practice. Every Tour Pure trainer comes with the Ultimate Guide to Master the Game, a 90-day training program, as a PDF.",
+      "Everything Dominus Golf makes, in one place. The Tour Pure Training Systems and Pro Path bundles teach swing path and swing plane with immediate feedback on every rep, in men's, women's and junior sizes. The Feel Right Band and the Laser Path Trainer add feel and a visual check to the same practice. Every Tour Pure trainer comes with the Ultimate Guide to Master the Game, a 90-day training program, as a PDF.",
   },
   'training-system': {
     label: 'Training Systems',
@@ -331,7 +331,7 @@ export const SHOP_CATEGORIES = {
       // indoors except in a dedicated training facility.
       'Swing path and swing plane training aids built for repeatable mechanics. Weighted Tour Pure trainers and Pro Path bundles for focused range practice.',
     intro:
-      "Tour Pure is a weighted swing trainer built to teach one thing: a repeatable swing path and swing plane. It gives immediate feedback on every rep and works five ways: full swing, chipping, pitch shots for distance control, putting, and as a putting rail. It comes in three sizes: Men's (3.8 lbs, 18 in), Women's (2.9 lbs, 16 in) and Junior, which builds balance and sequencing without overwhelming weight. The Pro Path bundles pair each trainer with the Laser Path Trainer, which screws into the grip and shows your path on the mat as you swing. Every trainer and bundle includes the 90-day Ultimate Guide PDF.",
+      "Tour Pure is a weighted training system built to teach one thing: a repeatable swing path and swing plane. It gives immediate feedback on every rep and works five ways: full swing, chipping, pitch shots for distance control, putting, and as a putting rail. It comes in three sizes: Men's (3.8 lbs, 18 in), Women's (2.9 lbs, 16 in) and Junior, which builds balance and sequencing without overwhelming weight. The Pro Path bundles pair each trainer with the Laser Path Trainer, which screws into the grip and shows your path on the mat as you swing. Every trainer and bundle includes the 90-day Ultimate Guide PDF.",
   },
   apparel: {
     label: 'Dominus Golf Apparel',

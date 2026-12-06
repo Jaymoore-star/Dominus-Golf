@@ -209,7 +209,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
               Overview
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-              Tour Pure Swing Trainer
+              Tour Pure Training System
             </h2>
             <div className="w-20 h-1 bg-accent mb-8" />
           </div>

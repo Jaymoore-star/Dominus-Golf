@@ -324,7 +324,7 @@ export function PracticeWithProsPage() {
               <span className="text-accent text-lg shrink-0 mt-0.5">ⓘ</span>
               <div>
                 <p className="font-sans text-sm text-muted-foreground leading-relaxed mb-3">
-                  <span className="font-semibold text-foreground">Guide:</span> Learn how to master your mechanics with the official Tour Pure Swing Trainer Guide.
+                  <span className="font-semibold text-foreground">Guide:</span> Learn how to master your mechanics with the official Tour Pure Training System Guide.
                 </p>
                 <Link to="/tour-pure-guide" className="font-sans text-[11px] font-semibold tracking-widest uppercase text-accent hover:text-foreground transition-colors">
                   View Guide →

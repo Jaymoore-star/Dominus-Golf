@@ -113,7 +113,7 @@ export const accessories: Product[] = [
     name: 'The Ultimate Guide to Master the Game - Master Edition (PDF)',
     seoTitle: '90-Day Golf Training Program - PDF',
     seoDescription:
-      'The full 90-day golf training curriculum as an instant PDF download. Free with any Tour Pure swing trainer. Drills, reps and practice plans.',
+      'The full 90-day golf training curriculum as an instant PDF download. Free with any Tour Pure Training System. Drills, reps and practice plans.',
     category: 'accessories',
     subcategory: 'Education',
     price: 9.99,
@@ -122,7 +122,7 @@ export const accessories: Product[] = [
     badge: 'FREE WITH TRAINER',
     paymentUrl: 'https://square.link/u/dgAr3D7l',
     description:
-      'The complete 90-day training curriculum in digital PDF format. FREE with the purchase of any Tour Pure swing trainer. Instant access to tour-level drills, progress tracking, and technical mechanical breakdowns.',
+      'The complete 90-day training curriculum in digital PDF format. FREE with the purchase of any Tour Pure Training System. Instant access to tour-level drills, progress tracking, and technical mechanical breakdowns.',
     features: [
       'Instant Digital Download',
       '90-Day Structured Curriculum',
