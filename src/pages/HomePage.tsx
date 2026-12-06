@@ -24,8 +24,8 @@ export function HomePage() {
         <HomeVideo
           priority
           poster="/images/swing-sequence-poster.webp"
-          small="/videos/swing-sequence-v2-480.mp4"
-          large="/videos/swing-sequence-v2.mp4"
+          small="/videos/swing-sequence-v3-480.mp4"
+          large="/videos/swing-sequence-v3.mp4"
           label="Golfer's swing sequence, from address through the finish"
           captions={['See it.', 'Feel it.', 'Repeat it.']}
         />
