@@ -334,6 +334,15 @@ Three things deliberately stayed:
   page loads it live. Crawlers get its full HTML after the next deploy.
 - Post bodies are a small Markdown subset rendered as React elements
   (`components/blog/Markdown.tsx`), never as injected HTML.
+- **The writers are AI agents.** They post through the backend API in
+  `backend/blog.ts` (`GET/POST /api/blog/posts`, `PATCH /api/blog/posts/:slug`,
+  `POST /api/blog/images`), authenticated with the `BLOG_API_KEY` secret on
+  `dominus-golf-backend`. **`docs/BLOG-API.md` is the agents' instructions** -
+  endpoints, formatting and content rules; keep it in step with the code.
+  Agent posts are **drafts** that a person publishes at `/account/blog`, unless
+  the `BLOG_API_AUTO_PUBLISH` secret is `"true"`. External images are copied
+  into the `blog-images` bucket, so posts never hotlink. The backend deploys
+  separately (`npm run deploy:backend`) - merging to `main` does not ship it.
 
 ### Mobile invariants — each of these was a real bug, do not undo them
 
