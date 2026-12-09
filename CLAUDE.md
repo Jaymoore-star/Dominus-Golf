@@ -318,6 +318,23 @@ Three things deliberately stayed:
   leave out** - it once wiped every description; history is readable with
   `catalog_version`.
 
+### Blog (`/blog`, added 9 Dec 2026)
+
+- **Posts are written on the site** at `/account/blog` and stored in Supabase
+  `blog_posts` (`supabase/migrations/0012_blog.sql`). Only emails in
+  `blog_editors` can write (RLS + `is_blog_editor()`); add one in the SQL
+  Editor: `insert into public.blog_editors (email) values ('name@example.com');`.
+  Images go to the public `blog-images` storage bucket.
+- **Pages read live**, so a published post shows at once. The build also
+  snapshots published posts into `src/data/blogPosts.generated.ts`
+  (`npm run blog:posts`, part of `npm run build`) to prerender each post and
+  list it in `sitemap.xml`. Never edit that file by hand.
+- A post published since the last deploy has no prerendered file: the worker
+  serves `/blog/*` misses the `/blog` shell (`SPA_FALLBACK_PREFIXES`) and the
+  page loads it live. Crawlers get its full HTML after the next deploy.
+- Post bodies are a small Markdown subset rendered as React elements
+  (`components/blog/Markdown.tsx`), never as injected HTML.
+
 ### Mobile invariants — each of these was a real bug, do not undo them
 
 - **Form controls must be ≥16px on phones.** Use `text-base sm:text-sm`, never a

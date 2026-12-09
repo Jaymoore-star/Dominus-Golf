@@ -133,6 +133,10 @@ const GabeSalvaneraPage = lazyRouteComponent(
 const WishlistPage = lazyRouteComponent(() => import('./pages/WishlistPage'), 'WishlistPage');
 const BlogPage = lazyRouteComponent(() => import('./pages/BlogPage'), 'BlogPage');
 const BlogPostPage = lazyRouteComponent(() => import('./pages/BlogPostPage'), 'BlogPostPage');
+const AccountBlogPage = lazyRouteComponent(
+  () => import('./pages/account/AccountBlogPage'),
+  'AccountBlogPage',
+);
 const AffiliatesPage = lazyRouteComponent(
   () => import('./pages/AffiliatesPage'),
   'AffiliatesPage',
@@ -282,6 +286,7 @@ const accountOrdersRoute = createRoute({ getParentRoute: () => rootRoute, path: 
 const accountOrderDetailRoute = createRoute({ getParentRoute: () => rootRoute, path: '/account/orders/$orderId', head: pageHead('/account/orders'), component: AccountOrderDetailPage });
 const accountWishlistRoute = createRoute({ getParentRoute: () => rootRoute, path: '/account/wishlist', head: pageHead('/account/wishlist'), component: AccountWishlistPage });
 const accountAddressesRoute = createRoute({ getParentRoute: () => rootRoute, path: '/account/addresses', head: pageHead('/account/addresses'), component: AccountAddressesPage });
+const accountBlogRoute = createRoute({ getParentRoute: () => rootRoute, path: '/account/blog', head: pageHead('/account/blog'), component: AccountBlogPage });
 const accountPreferencesRoute = createRoute({ getParentRoute: () => rootRoute, path: '/account/preferences', head: pageHead('/account/preferences'), component: AccountPreferencesPage });
 
 /**
@@ -350,6 +355,7 @@ export const routeTree = rootRoute.addChildren([
   accountWishlistRoute,
   accountAddressesRoute,
   accountPreferencesRoute,
+  accountBlogRoute,
   notFoundRoute,
 ]);
 

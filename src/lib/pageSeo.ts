@@ -20,7 +20,7 @@ import { trainingSystems } from '../data/products/trainingSystems';
 import { apparel } from '../data/products/apparel';
 import { accessories } from '../data/products/accessories';
 import { REVIEW_SUMMARIES } from '../data/reviewSummaries.generated';
-import { blogPosts, blogPostBySlug } from '../data/blog';
+import { snapshotPosts, snapshotPostBySlug } from '../data/blog';
 import {
   seo,
   clamp,
@@ -290,6 +290,11 @@ export const PAGE_SEO = {
     description: 'Manage your saved shipping addresses.',
     noindex: true,
   },
+  '/account/blog': {
+    title: 'Write a Post',
+    description: 'Write and publish Dominus Golf blog posts.',
+    noindex: true,
+  },
   '/account/preferences': {
     title: 'Your Preferences',
     description: 'Manage your email and account preferences.',
@@ -405,7 +410,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/beginners': 'src/pages/BeginnersPage.tsx',
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
-  '/blog': 'src/data/blog.ts',
+  '/blog': 'src/pages/BlogPage.tsx',
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
   '/pros': 'src/pages/ProDirectoryPage.tsx',
@@ -442,9 +447,6 @@ export function routeSourceFiles(routePath: string): string[] {
     const source = PRODUCT_SOURCES.find((entry) => entry.ids.has(id));
     return source ? [source.file] : [];
   }
-
-  // Posts are dated by their own published/updated fields in blogPostLastmod().
-  if (routePath.startsWith('/blog/')) return ['src/data/blog.ts'];
 
   // A category listing changes when the catalog it lists changes.
   if (routePath.startsWith('/shop/')) {
@@ -632,7 +634,8 @@ export function prerenderRoutes(): Array<{ path: string; head: ReturnType<typeof
   for (const product of products) {
     routes.push({ path: `/product/${product.id}`, head: productHead(product.id) });
   }
-  for (const post of blogPosts) {
+  // Posts published as of this build (scripts/fetch-blog-posts.mjs).
+  for (const post of snapshotPosts) {
     routes.push({ path: `/blog/${post.slug}`, head: blogPostHead(post.slug) });
   }
 
@@ -655,32 +658,39 @@ export function prerenderRoutes(): Array<{ path: string; head: ReturnType<typeof
 
 // ── Blog ───────────────────────────────────────────────────────────────────
 
-/** Head for `/blog/$slug`: Article and BreadcrumbList JSON-LD. */
+/**
+ * Head for `/blog/$slug`, from the build snapshot.
+ *
+ * A post published since the last deploy is not in the snapshot yet. It still
+ * gets a valid, indexable head with its own canonical (not the 404 head): the
+ * page renders it live, and the next deploy bakes in its real title. A slug that
+ * really does not exist renders NotFoundPage, as any unknown URL does.
+ */
 export function blogPostHead(slug: string) {
-  const post = blogPostBySlug(slug);
+  const post = snapshotPostBySlug(slug);
+  const path = `/blog/${slug}`;
   if (!post) {
     return seo({
-      path: '/',
-      title: 'Page Not Found',
-      description: 'This page could not be found.',
-      noindex: true,
-      canonical: false,
+      path,
+      title: 'Blog',
+      description: SITE_BLOG_DESCRIPTION,
+      type: 'article',
     });
   }
-  const path = `/blog/${post.slug}`;
   return seo({
     path,
-    title: post.seoTitle ?? post.title,
-    description: post.description,
+    title: post.title,
+    description: post.excerpt || SITE_BLOG_DESCRIPTION,
+    image: post.cover_image ?? undefined,
     type: 'article',
     jsonLd: [
       articleJsonLd({
         title: post.title,
-        description: post.description,
+        description: post.excerpt || post.title,
         path,
-        published: post.published,
-        updated: post.updated,
-        reviewedBy: post.reviewedBy,
+        published: post.published_at ?? post.updated_at,
+        updated: post.updated_at,
+        image: post.cover_image ?? undefined,
       }),
       breadcrumbJsonLd([
         { name: 'Home', path: '/' },
@@ -690,3 +700,6 @@ export function blogPostHead(slug: string) {
     ],
   });
 }
+
+const SITE_BLOG_DESCRIPTION =
+  'Golf swing drills, swing path basics and practice plans from the Dominus Golf team.';

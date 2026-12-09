@@ -230,9 +230,9 @@ export function personJsonLd(person: {
 }
 
 /**
- * Article schema for a blog post. The author is the organisation, not an
- * invented person; a `reviewedBy` Person is added only when the post names a
- * reviewer who has agreed to it (see src/data/blog.ts).
+ * Article schema for a blog post. The author is the organisation: posts are
+ * written by the team, and an invented named author is the kind of made-up
+ * markup the 1 Oct 2026 audit warned about.
  */
 export function articleJsonLd(article: {
   title: string;
@@ -241,7 +241,6 @@ export function articleJsonLd(article: {
   published: string;
   updated?: string;
   image?: string;
-  reviewedBy?: { name: string; path: string };
 }): Record<string, unknown> {
   const org = { '@type': 'Organization', name: SITE.name, url: SITE.url };
   const data: Record<string, unknown> = {
@@ -257,13 +256,6 @@ export function articleJsonLd(article: {
     author: org,
     publisher: org,
   };
-  if (article.reviewedBy) {
-    data.reviewedBy = {
-      '@type': 'Person',
-      name: article.reviewedBy.name,
-      url: absoluteUrl(article.reviewedBy.path),
-    };
-  }
   return data;
 }
 

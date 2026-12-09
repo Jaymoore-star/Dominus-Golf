@@ -163,11 +163,17 @@ function reviewsResponse(body: string, cachedAt: number): Response {
  * missing URL will report success instead of 404, so it should only ever hold
  * routes with an unbounded dynamic segment.
  *
- * `/account/orders/$orderId` is the only one today. The rest of `/account` is
+ * `/account/orders/$orderId` was the first. The rest of `/account` is
  * prerendered from PAGE_SEO, and is `Disallow`ed in robots.txt and behind auth
  * regardless.
+ *
+ * `/blog/` (9 Dec 2026): posts are written on the site and stored in Supabase.
+ * Each deploy prerenders the posts published by then; one published since has
+ * no file yet, so it gets the /blog shell (not the home page) and BlogPostPage
+ * loads it live. An unknown slug renders NotFoundPage there, under a 200 - the
+ * cost of publishing without a deploy, limited to this one prefix.
  */
-const SPA_FALLBACK_PREFIXES = ['/account/'];
+const SPA_FALLBACK_PREFIXES = ['/account/', '/blog/'];
 
 export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
@@ -175,6 +181,12 @@ export default {
 
     if (url.pathname.startsWith('/api/reviews/')) {
       return handleReviewsApi(request, env, ctx, url);
+    }
+
+    // '/blog', not '/blog/index.html': html_handling is drop-trailing-slash, so
+    // the file is served at '/blog' and its own path would answer a redirect.
+    if (url.pathname.startsWith('/blog/')) {
+      return env.ASSETS.fetch(new URL('/blog', url.origin));
     }
 
     if (SPA_FALLBACK_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))) {
