@@ -131,6 +131,8 @@ const GabeSalvaneraPage = lazyRouteComponent(
   'GabeSalvaneraPage',
 );
 const WishlistPage = lazyRouteComponent(() => import('./pages/WishlistPage'), 'WishlistPage');
+const BlogPage = lazyRouteComponent(() => import('./pages/BlogPage'), 'BlogPage');
+const BlogPostPage = lazyRouteComponent(() => import('./pages/BlogPostPage'), 'BlogPostPage');
 const AffiliatesPage = lazyRouteComponent(
   () => import('./pages/AffiliatesPage'),
   'AffiliatesPage',
@@ -145,7 +147,7 @@ const AuthResetPasswordPage = lazyRouteComponent(
 );
 
 import { seo, organizationJsonLd, websiteJsonLd } from './lib/seo';
-import { pageHead, shopCategoryHead, productHead } from './lib/pageSeo';
+import { pageHead, shopCategoryHead, productHead, blogPostHead } from './lib/pageSeo';
 import { initAnalytics, trackPageView } from './lib/analytics';
 
 /**
@@ -250,6 +252,13 @@ const termsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/terms'
 const privacyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/privacy-policy', head: pageHead('/privacy-policy'), component: PrivacyPolicyPage });
 const beginnersRoute = createRoute({ getParentRoute: () => rootRoute, path: '/beginners', head: pageHead('/beginners'), component: BeginnersPage });
 const tourPureGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-guide', head: pageHead('/tour-pure-guide'), component: TourPureGuidePage });
+const blogRoute = createRoute({ getParentRoute: () => rootRoute, path: '/blog', head: pageHead('/blog'), component: BlogPage });
+const blogPostRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/blog/$slug',
+  head: ({ params }) => blogPostHead(params.slug),
+  component: BlogPostPage,
+});
 const feelRightBandGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/feel-right-band-guide', head: pageHead('/feel-right-band-guide'), component: FeelRightBandGuidePage });
 // Unpublished pending legal review - see the note above DominusHerPage.
 // const dominusHerRoute = createRoute({ getParentRoute: () => rootRoute, path: '/dominus-her', head: pageHead('/dominus-her'), component: DominusHerPage });
@@ -320,6 +329,8 @@ export const routeTree = rootRoute.addChildren([
   beginnersRoute,
   tourPureGuideRoute,
   feelRightBandGuideRoute,
+  blogRoute,
+  blogPostRoute,
   // dominusHerRoute,  // unpublished pending legal review
   // grantRoute,  // unpublished - hidden from customers
   grantSuccessRoute,

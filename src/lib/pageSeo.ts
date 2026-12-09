@@ -20,6 +20,7 @@ import { trainingSystems } from '../data/products/trainingSystems';
 import { apparel } from '../data/products/apparel';
 import { accessories } from '../data/products/accessories';
 import { REVIEW_SUMMARIES } from '../data/reviewSummaries.generated';
+import { blogPosts, blogPostBySlug } from '../data/blog';
 import {
   seo,
   clamp,
@@ -29,6 +30,7 @@ import {
   websiteJsonLd,
   itemListJsonLd,
   personJsonLd,
+  articleJsonLd,
   type SeoInput,
 } from './seo';
 
@@ -112,6 +114,12 @@ export const PAGE_SEO = {
     description:
       'How to fix an over-the-top swing and train a repeatable path. Drills, rep counts and a practice structure using the Tour Pure Training System.',
     breadcrumb: [{ name: 'Tour Pure Training Guide', path: '/tour-pure-guide' }],
+  },
+  '/blog': {
+    title: 'Golf Swing Drills and Practice Guides - Blog',
+    description:
+      'Golf swing drills, swing path basics and practice plans from the Dominus Golf team. Short articles you can take straight to your next session.',
+    breadcrumb: [{ name: 'Blog', path: '/blog' }],
   },
   '/feel-right-band-guide': {
     title: 'Arm Connection and Wrist Drills - Band Guide',
@@ -397,6 +405,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/beginners': 'src/pages/BeginnersPage.tsx',
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
+  '/blog': 'src/data/blog.ts',
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
   '/pros': 'src/pages/ProDirectoryPage.tsx',
@@ -433,6 +442,9 @@ export function routeSourceFiles(routePath: string): string[] {
     const source = PRODUCT_SOURCES.find((entry) => entry.ids.has(id));
     return source ? [source.file] : [];
   }
+
+  // Posts are dated by their own published/updated fields in blogPostLastmod().
+  if (routePath.startsWith('/blog/')) return ['src/data/blog.ts'];
 
   // A category listing changes when the catalog it lists changes.
   if (routePath.startsWith('/shop/')) {
@@ -620,6 +632,9 @@ export function prerenderRoutes(): Array<{ path: string; head: ReturnType<typeof
   for (const product of products) {
     routes.push({ path: `/product/${product.id}`, head: productHead(product.id) });
   }
+  for (const post of blogPosts) {
+    routes.push({ path: `/blog/${post.slug}`, head: blogPostHead(post.slug) });
+  }
 
   /* Sitewide JSON-LD, which the root route emits at runtime in App.tsx.
      The prerenderer only walks the routes above, so until this was added the
@@ -636,4 +651,42 @@ export function prerenderRoutes(): Array<{ path: string; head: ReturnType<typeof
   }
 
   return routes;
+}
+
+// ── Blog ───────────────────────────────────────────────────────────────────
+
+/** Head for `/blog/$slug`: Article and BreadcrumbList JSON-LD. */
+export function blogPostHead(slug: string) {
+  const post = blogPostBySlug(slug);
+  if (!post) {
+    return seo({
+      path: '/',
+      title: 'Page Not Found',
+      description: 'This page could not be found.',
+      noindex: true,
+      canonical: false,
+    });
+  }
+  const path = `/blog/${post.slug}`;
+  return seo({
+    path,
+    title: post.seoTitle ?? post.title,
+    description: post.description,
+    type: 'article',
+    jsonLd: [
+      articleJsonLd({
+        title: post.title,
+        description: post.description,
+        path,
+        published: post.published,
+        updated: post.updated,
+        reviewedBy: post.reviewedBy,
+      }),
+      breadcrumbJsonLd([
+        { name: 'Home', path: '/' },
+        { name: 'Blog', path: '/blog' },
+        { name: post.title, path },
+      ]),
+    ],
+  });
 }

@@ -229,6 +229,44 @@ export function personJsonLd(person: {
   return data;
 }
 
+/**
+ * Article schema for a blog post. The author is the organisation, not an
+ * invented person; a `reviewedBy` Person is added only when the post names a
+ * reviewer who has agreed to it (see src/data/blog.ts).
+ */
+export function articleJsonLd(article: {
+  title: string;
+  description: string;
+  path: string;
+  published: string;
+  updated?: string;
+  image?: string;
+  reviewedBy?: { name: string; path: string };
+}): Record<string, unknown> {
+  const org = { '@type': 'Organization', name: SITE.name, url: SITE.url };
+  const data: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: clamp(article.title, 110),
+    description: clamp(article.description),
+    url: absoluteUrl(article.path),
+    mainEntityOfPage: absoluteUrl(article.path),
+    image: absoluteUrl(article.image || SITE.ogImage),
+    datePublished: article.published,
+    dateModified: article.updated ?? article.published,
+    author: org,
+    publisher: org,
+  };
+  if (article.reviewedBy) {
+    data.reviewedBy = {
+      '@type': 'Person',
+      name: article.reviewedBy.name,
+      url: absoluteUrl(article.reviewedBy.path),
+    };
+  }
+  return data;
+}
+
 export function websiteJsonLd(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
