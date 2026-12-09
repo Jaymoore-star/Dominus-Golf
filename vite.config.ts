@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import fs from 'fs';
 import { products } from './src/data/products';
-import { blogPosts } from './src/data/blog';
+import { snapshotPosts } from './src/data/blog';
 import { PAGE_SEO, SHOP_CATEGORIES, routeSourceFiles } from './src/lib/pageSeo';
 import { SITE } from './src/lib/seo';
 import { FILE_DATES } from './src/data/fileDates.generated';
@@ -69,13 +69,13 @@ function sitemapPlugin(): Plugin {
       add(`/product/${product.id}`, '0.9');
     }
 
-    // A post carries its own date, which is more accurate than the file's:
-    // blog.ts holds every post, so its git date moves whenever any one changes.
-    for (const post of blogPosts) {
+    // Published posts as of this build (scripts/fetch-blog-posts.mjs), dated
+    // by their own last edit.
+    for (const post of snapshotPosts) {
       urls.push({
         loc: `${SITE.url}/blog/${post.slug}`,
         priority: '0.7',
-        lastmod: post.updated ?? post.published,
+        lastmod: post.updated_at.slice(0, 10),
       });
     }
 
