@@ -20,6 +20,7 @@ import { trainingSystems } from '../data/products/trainingSystems';
 import { apparel } from '../data/products/apparel';
 import { accessories } from '../data/products/accessories';
 import { REVIEW_SUMMARIES } from '../data/reviewSummaries.generated';
+import { snapshotPosts, snapshotPostBySlug } from '../data/blog';
 import {
   seo,
   clamp,
@@ -29,6 +30,7 @@ import {
   websiteJsonLd,
   itemListJsonLd,
   personJsonLd,
+  articleJsonLd,
   type SeoInput,
 } from './seo';
 
@@ -112,6 +114,12 @@ export const PAGE_SEO = {
     description:
       'How to fix an over-the-top swing and train a repeatable path. Drills, rep counts and a practice structure using the Tour Pure Training System.',
     breadcrumb: [{ name: 'Tour Pure Training Guide', path: '/tour-pure-guide' }],
+  },
+  '/blog': {
+    title: 'Golf Swing Drills and Practice Guides - Blog',
+    description:
+      'Golf swing drills, swing path basics and practice plans from the Dominus Golf team. Short articles you can take straight to your next session.',
+    breadcrumb: [{ name: 'Blog', path: '/blog' }],
   },
   '/feel-right-band-guide': {
     title: 'Arm Connection and Wrist Drills - Band Guide',
@@ -282,6 +290,11 @@ export const PAGE_SEO = {
     description: 'Manage your saved shipping addresses.',
     noindex: true,
   },
+  '/account/blog': {
+    title: 'Write a Post',
+    description: 'Write and publish Dominus Golf blog posts.',
+    noindex: true,
+  },
   '/account/preferences': {
     title: 'Your Preferences',
     description: 'Manage your email and account preferences.',
@@ -397,6 +410,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/beginners': 'src/pages/BeginnersPage.tsx',
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
+  '/blog': 'src/pages/BlogPage.tsx',
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
   '/pros': 'src/pages/ProDirectoryPage.tsx',
@@ -620,6 +634,10 @@ export function prerenderRoutes(): Array<{ path: string; head: ReturnType<typeof
   for (const product of products) {
     routes.push({ path: `/product/${product.id}`, head: productHead(product.id) });
   }
+  // Posts published as of this build (scripts/fetch-blog-posts.mjs).
+  for (const post of snapshotPosts) {
+    routes.push({ path: `/blog/${post.slug}`, head: blogPostHead(post.slug) });
+  }
 
   /* Sitewide JSON-LD, which the root route emits at runtime in App.tsx.
      The prerenderer only walks the routes above, so until this was added the
@@ -637,3 +655,51 @@ export function prerenderRoutes(): Array<{ path: string; head: ReturnType<typeof
 
   return routes;
 }
+
+// ── Blog ───────────────────────────────────────────────────────────────────
+
+/**
+ * Head for `/blog/$slug`, from the build snapshot.
+ *
+ * A post published since the last deploy is not in the snapshot yet. It still
+ * gets a valid, indexable head with its own canonical (not the 404 head): the
+ * page renders it live, and the next deploy bakes in its real title. A slug that
+ * really does not exist renders NotFoundPage, as any unknown URL does.
+ */
+export function blogPostHead(slug: string) {
+  const post = snapshotPostBySlug(slug);
+  const path = `/blog/${slug}`;
+  if (!post) {
+    return seo({
+      path,
+      title: 'Blog',
+      description: SITE_BLOG_DESCRIPTION,
+      type: 'article',
+    });
+  }
+  return seo({
+    path,
+    title: post.title,
+    description: post.excerpt || SITE_BLOG_DESCRIPTION,
+    image: post.cover_image ?? undefined,
+    type: 'article',
+    jsonLd: [
+      articleJsonLd({
+        title: post.title,
+        description: post.excerpt || post.title,
+        path,
+        published: post.published_at ?? post.updated_at,
+        updated: post.updated_at,
+        image: post.cover_image ?? undefined,
+      }),
+      breadcrumbJsonLd([
+        { name: 'Home', path: '/' },
+        { name: 'Blog', path: '/blog' },
+        { name: post.title, path },
+      ]),
+    ],
+  });
+}
+
+const SITE_BLOG_DESCRIPTION =
+  'Golf swing drills, swing path basics and practice plans from the Dominus Golf team.';

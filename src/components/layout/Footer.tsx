@@ -34,6 +34,7 @@ const footerLinks = {
     { label: 'Shop All Products', href: '/shop/all' },
     { label: 'Tour Pure Training Guide', href: '/tour-pure-guide' },
     { label: 'Training for Beginners', href: '/beginners' },
+    { label: 'Blog', href: '/blog' },
   ],
   'Apparel': [
     { label: "Men's Tees", href: '/shop/mens-gear' },

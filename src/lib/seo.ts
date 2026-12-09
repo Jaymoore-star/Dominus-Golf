@@ -229,6 +229,36 @@ export function personJsonLd(person: {
   return data;
 }
 
+/**
+ * Article schema for a blog post. The author is the organisation: posts are
+ * written by the team, and an invented named author is the kind of made-up
+ * markup the 1 Oct 2026 audit warned about.
+ */
+export function articleJsonLd(article: {
+  title: string;
+  description: string;
+  path: string;
+  published: string;
+  updated?: string;
+  image?: string;
+}): Record<string, unknown> {
+  const org = { '@type': 'Organization', name: SITE.name, url: SITE.url };
+  const data: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: clamp(article.title, 110),
+    description: clamp(article.description),
+    url: absoluteUrl(article.path),
+    mainEntityOfPage: absoluteUrl(article.path),
+    image: absoluteUrl(article.image || SITE.ogImage),
+    datePublished: article.published,
+    dateModified: article.updated ?? article.published,
+    author: org,
+    publisher: org,
+  };
+  return data;
+}
+
 export function websiteJsonLd(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',

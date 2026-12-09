@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run seo:reviews && vite build --mode production && vite build --ssr src/entry-ssr.tsx --outDir .ssr-build --emptyOutDir --mode production && node scripts/prerender.mjs",
+    "build": "npm run seo:reviews && npm run blog:posts && vite build --mode production && vite build --ssr src/entry-ssr.tsx --outDir .ssr-build --emptyOutDir --mode production && node scripts/prerender.mjs",
     "preview": "vite preview",
     "seo:reviews": "node scripts/fetch-review-summaries.mjs",
+    "blog:posts": "node scripts/fetch-blog-posts.mjs",
     "seo:dates": "node scripts/generate-file-dates.mjs",
     "loadtest": "bash loadtest/run.sh",
     "lint:css": "stylelint \"src/**/*.css\" --fix --quiet",

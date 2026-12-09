@@ -5,6 +5,7 @@ import { resolveCart, type IncomingItem } from "./pricing"
 import { checkDiscountCode, registerSubscriberRoutes } from "./subscribers"
 import { verifiedShopper } from "./email"
 import { registerReviewRequestRoutes, runReviewRequests } from "./reviewRequests"
+import { registerBlogRoutes } from "./blog"
 
 const EBOOK_URL = "https://drive.google.com/uc?export=download&id=1R4xzR1mozZP1qu8wVymm1AMmx3O_q-Zb"
 
@@ -60,6 +61,8 @@ registerOrderRoutes(app)
 registerSubscriberRoutes(app)
 // Review-request emails (admin preview / manual run). See backend/reviewRequests.ts.
 registerReviewRequestRoutes(app)
+// Blog API for the AI writing agents. See backend/blog.ts and docs/BLOG-API.md.
+registerBlogRoutes(app)
 
 app.get("/health", (c) => c.json({ ok: true }))
 

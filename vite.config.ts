@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import fs from 'fs';
 import { products } from './src/data/products';
+import { snapshotPosts } from './src/data/blog';
 import { PAGE_SEO, SHOP_CATEGORIES, routeSourceFiles } from './src/lib/pageSeo';
 import { SITE } from './src/lib/seo';
 import { FILE_DATES } from './src/data/fileDates.generated';
@@ -66,6 +67,16 @@ function sitemapPlugin(): Plugin {
 
     for (const product of products) {
       add(`/product/${product.id}`, '0.9');
+    }
+
+    // Published posts as of this build (scripts/fetch-blog-posts.mjs), dated
+    // by their own last edit.
+    for (const post of snapshotPosts) {
+      urls.push({
+        loc: `${SITE.url}/blog/${post.slug}`,
+        priority: '0.7',
+        lastmod: post.updated_at.slice(0, 10),
+      });
     }
 
     const body = urls
