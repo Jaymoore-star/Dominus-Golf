@@ -10,7 +10,7 @@ import { BetaSignup, type BetaProduct } from '../components/BetaSignup';
  * Emails go to Supabase `beta_signups` with product = tour-pure-men / -women /
  * -jr (migration 0014), so the counts per model show how many of each to
  * order. `?model=women` or `?model=jr` preselects a model; out-of-stock product
- * pages link here that way. The prerendered HTML is the Men's default.
+ * pages link here that way. The prerendered HTML is the Women's default.
  *
  * Copy states only what the catalogue already says: no restock date, no price
  * promise, no performance claim.
@@ -18,8 +18,10 @@ import { BetaSignup, type BetaProduct } from '../components/BetaSignup';
 
 type Model = { id: BetaProduct; label: string; short: string };
 
+// Men's is left off while it is in stock (Jay, 10 Dec 2026) - it has a Buy
+// button instead. Put this line back when it sells out:
+//   { id: 'tour-pure-men', label: "Men's", short: 'men' },
 const MODELS: Model[] = [
-  { id: 'tour-pure-men', label: "Men's", short: 'men' },
   { id: 'tour-pure-women', label: "Women's", short: 'women' },
   { id: 'tour-pure-jr', label: 'Junior', short: 'jr' },
 ];
