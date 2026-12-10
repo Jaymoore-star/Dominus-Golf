@@ -378,6 +378,8 @@ so they still type-check while the route is gone.
   shows a "Join the Restock Waitlist" button that links there
   (`ProductInfo.tsx`, `waitlistModel()`). Also in the footer.
 - No email is sent on sign-up; Jay emails the list when stock lands.
+- Men's is off the model picker while it is in stock (10 Dec 2026); the line to
+  restore is commented at the top of `WaitlistPage.tsx`.
 
 ### Mobile invariants — each of these was a real bug, do not undo them
 
