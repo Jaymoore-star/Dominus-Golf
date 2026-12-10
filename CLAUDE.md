@@ -354,7 +354,8 @@ Three things deliberately stayed:
   insert-only for the public key. Read the list in the Table Editor. Until the
   migration is run, the form says sign-ups are not open yet.
 - Copy deliberately has no price, launch date or performance claim. Add them
-  only once they are final. Neither page is in the nav yet.
+  only once they are final. Linked from the Training Systems menu
+  ("Coming Soon" column) and the footer's Training Systems group.
 
 ### Mobile invariants — each of these was a real bug, do not undo them
 

@@ -70,6 +70,13 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
           { label: 'Blog', href: '/blog' },
         ],
       },
+      {
+        heading: 'Coming Soon',
+        links: [
+          { label: 'MyCoach / My Caddie (Beta)', href: '/mycoach' },
+          { label: 'TruImpact', href: '/truimpact' },
+        ],
+      },
     ],
     shopAll: { label: 'Shop All Training Systems', href: '/shop/training-system' },
     image: '/images/tour-pure-men-women-duo-square__073e6925.webp',

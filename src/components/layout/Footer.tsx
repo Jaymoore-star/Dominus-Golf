@@ -40,6 +40,8 @@ const footerLinks = {
     { label: 'Feel Right Band Guide', href: '/feel-right-band-guide' },
     { label: 'Training for Beginners', href: '/beginners' },
     { label: 'Blog', href: '/blog' },
+    { label: 'MyCoach / My Caddie (Beta)', href: '/mycoach' },
+    { label: 'TruImpact (Coming Soon)', href: '/truimpact' },
   ],
   'Apparel': [
     { label: "Men's Tees", href: '/shop/mens-gear' },
