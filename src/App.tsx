@@ -131,6 +131,8 @@ const GabeSalvaneraPage = lazyRouteComponent(
   'GabeSalvaneraPage',
 );
 const WishlistPage = lazyRouteComponent(() => import('./pages/WishlistPage'), 'WishlistPage');
+const MyCoachPage = lazyRouteComponent(() => import('./pages/MyCoachPage'), 'MyCoachPage');
+const TruImpactPage = lazyRouteComponent(() => import('./pages/TruImpactPage'), 'TruImpactPage');
 const BlogPage = lazyRouteComponent(() => import('./pages/BlogPage'), 'BlogPage');
 const BlogPostPage = lazyRouteComponent(() => import('./pages/BlogPostPage'), 'BlogPostPage');
 const AccountBlogPage = lazyRouteComponent(
@@ -256,6 +258,8 @@ const termsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/terms'
 const privacyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/privacy-policy', head: pageHead('/privacy-policy'), component: PrivacyPolicyPage });
 const beginnersRoute = createRoute({ getParentRoute: () => rootRoute, path: '/beginners', head: pageHead('/beginners'), component: BeginnersPage });
 const tourPureGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-guide', head: pageHead('/tour-pure-guide'), component: TourPureGuidePage });
+const myCoachRoute = createRoute({ getParentRoute: () => rootRoute, path: '/mycoach', head: pageHead('/mycoach'), component: MyCoachPage });
+const truImpactRoute = createRoute({ getParentRoute: () => rootRoute, path: '/truimpact', head: pageHead('/truimpact'), component: TruImpactPage });
 const blogRoute = createRoute({ getParentRoute: () => rootRoute, path: '/blog', head: pageHead('/blog'), component: BlogPage });
 const blogPostRoute = createRoute({
   getParentRoute: () => rootRoute,
@@ -335,6 +339,8 @@ export const routeTree = rootRoute.addChildren([
   tourPureGuideRoute,
   feelRightBandGuideRoute,
   blogRoute,
+  myCoachRoute,
+  truImpactRoute,
   blogPostRoute,
   // dominusHerRoute,  // unpublished pending legal review
   // grantRoute,  // unpublished - hidden from customers

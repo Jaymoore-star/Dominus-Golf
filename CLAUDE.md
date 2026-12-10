@@ -344,6 +344,18 @@ Three things deliberately stayed:
   into the `blog-images` bucket, so posts never hotlink. The backend deploys
   separately (`npm run deploy:backend`) - merging to `main` does not ship it.
 
+### Coming-soon pages (`/mycoach`, `/truimpact`, added 10 Dec 2026)
+
+- Beta / early-access sign-ups for MyCoach / My Caddie (the app in the
+  `Dominus-Golf-Performance-Hub` repo) and TruImpact (prototype, provisional
+  patent). Both use `components/ComingSoonLayout.tsx`; the email form is
+  `components/BetaSignup.tsx`.
+- Emails go to Supabase `beta_signups` (`supabase/migrations/0013_beta_signups.sql`),
+  insert-only for the public key. Read the list in the Table Editor. Until the
+  migration is run, the form says sign-ups are not open yet.
+- Copy deliberately has no price, launch date or performance claim. Add them
+  only once they are final. Neither page is in the nav yet.
+
 ### Mobile invariants — each of these was a real bug, do not undo them
 
 - **Form controls must be ≥16px on phones.** Use `text-base sm:text-sm`, never a

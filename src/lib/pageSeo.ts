@@ -121,6 +121,18 @@ export const PAGE_SEO = {
       'Golf swing drills, swing path basics and practice plans from the Dominus Golf team. Short articles you can take straight to your next session.',
     breadcrumb: [{ name: 'Blog', path: '/blog' }],
   },
+  '/mycoach': {
+    title: 'MyCoach / My Caddie Golf App - Join the Beta',
+    description:
+      'MyCoach / My Caddie pairs four golf coaches with the Tour Pure 90-day program and an offline short game caddie. Join the beta tester list.',
+    breadcrumb: [{ name: 'MyCoach / My Caddie', path: '/mycoach' }],
+  },
+  '/truimpact': {
+    title: 'TruImpact Golf Training Aid - Coming Soon',
+    description:
+      'TruImpact is a shaft-mounted training aid for delivering the club to the ball, from the inventor of Tour Pure. Patent pending. Join the early access list.',
+    breadcrumb: [{ name: 'TruImpact', path: '/truimpact' }],
+  },
   '/feel-right-band-guide': {
     title: 'Arm Connection and Wrist Drills - Band Guide',
     description:
@@ -411,6 +423,8 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
   '/blog': 'src/pages/BlogPage.tsx',
+  '/mycoach': 'src/pages/MyCoachPage.tsx',
+  '/truimpact': 'src/pages/TruImpactPage.tsx',
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
   '/pros': 'src/pages/ProDirectoryPage.tsx',
