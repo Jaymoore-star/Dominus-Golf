@@ -252,6 +252,16 @@ Three things deliberately stayed:
   start; closing the endpoints would instead break a payment already in flight.
 - **Applications already stored in `grant_applications` are untouched.**
 
+### Practice With Pros (`/pros`, `/leroy-bates`, `/gabe-salvanera`) — UNPUBLISHED
+
+⚠️ **Hidden on 2026-12-10: not offered right now** (Jay). Same pattern as the
+grant: the page components are untouched; the routes in `src/App.tsx`, the
+`PAGE_SEO` / `PAGE_SOURCE` entries in `src/lib/pageSeo.ts` (sitemap +
+prerender), and the nav/footer links are commented out. All three URLs 302 to
+`/shop/training-system` via `public/_redirects`. Grep "not offering Practice
+With Pros" to restore. Links to `/pros` inside the hidden pages use `href()`
+so they still type-check while the route is gone.
+
 ### Email list and review requests (added 28 Sep 2026, LIVE and verified 29 Sep)
 
 - **Email list:** signups post to `/api/subscribe` (`backend/subscribers.ts`)

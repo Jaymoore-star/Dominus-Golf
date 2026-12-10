@@ -67,7 +67,7 @@ const footerLinks = {
     // { label: 'DOMINUS HER', href: '/dominus-her' },  // unpublished pending legal review
     { label: 'Affiliate Program', href: '/affiliates' },
     { label: 'Sustainability', href: '/about/sustainability' },
-    { label: 'Practice With Pros', href: '/pros' },
+    // { label: 'Practice With Pros', href: '/pros' },  // unpublished - not offering Practice With Pros right now (2026-12-10)
   ],
   Legal: [
     { label: 'Safety Disclaimer', href: '/safety-disclaimer' },

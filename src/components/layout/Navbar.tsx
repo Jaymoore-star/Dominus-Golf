@@ -66,7 +66,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
         links: [
           { label: 'Tour Pure Training Guide', href: '/tour-pure-guide' },
           { label: 'Golf Training for Beginners', href: '/beginners' },
-          { label: 'Practice With Pros', href: '/pros' },
+          // { label: 'Practice With Pros', href: '/pros' },  // unpublished - not offering Practice With Pros right now (2026-12-10)
           { label: 'Blog', href: '/blog' },
         ],
       },

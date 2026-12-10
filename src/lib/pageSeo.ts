@@ -29,7 +29,7 @@ import {
   organizationJsonLd,
   websiteJsonLd,
   itemListJsonLd,
-  personJsonLd,
+  // personJsonLd,  // only the unpublished pro pages use it; restore with them
   articleJsonLd,
   type SeoInput,
 } from './seo';
@@ -176,6 +176,10 @@ export const PAGE_SEO = {
     noindex: true,
   },
 
+  /* Unpublished - not offering Practice With Pros right now (2026-12-10).
+     Removing these entries takes the pages out of sitemap.xml and the
+     prerendered HTML. Restore by uncommenting this block, the routes in
+     App.tsx, the nav/footer links, and the rules in public/_redirects.
   '/pros': {
     title: 'Practice With Golf Professionals',
     description:
@@ -190,7 +194,7 @@ export const PAGE_SEO = {
     ],
     description:
       'Golf professional Leroy Bates: credentials, technical expertise and instructional philosophy. Book a coaching appointment through Dominus Golf.',
-    /* Person schema, from what the page itself states. See personJsonLd. */
+    // Person schema, from what the page itself states. See personJsonLd.
     jsonLd: [
       personJsonLd({
         name: 'Leroy Bates',
@@ -223,6 +227,7 @@ export const PAGE_SEO = {
       }),
     ],
   },
+  */
 
   '/affiliates': {
     title: 'Affiliate Program',
@@ -427,9 +432,9 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/truimpact': 'src/pages/TruImpactPage.tsx',
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
-  '/pros': 'src/pages/ProDirectoryPage.tsx',
-  '/leroy-bates': 'src/pages/LeroyBatesPage.tsx',
-  '/gabe-salvanera': 'src/pages/GabeSalvaneraPage.tsx',
+  // '/pros': 'src/pages/ProDirectoryPage.tsx',
+  // '/leroy-bates': 'src/pages/LeroyBatesPage.tsx',
+  // '/gabe-salvanera': 'src/pages/GabeSalvaneraPage.tsx',
   '/affiliates': 'src/pages/AffiliatesPage.tsx',
   '/shipping-policy': 'src/pages/ShippingPolicyPage.tsx',
   '/terms': 'src/pages/TermsPage.tsx',
