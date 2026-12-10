@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { href } from '../../lib/routerLinks';
 import { EmailSignupForm } from '../marketing/EmailSignupForm';
@@ -28,11 +29,15 @@ const footerLinks = {
     { label: 'Tour Pure Women', href: '/product/tour-pure-women' },
     { label: 'Tour Pure Jr', href: '/product/tour-pure-jr' },
     { label: 'Pro Path Bundle', href: '/product/tour-pure-pro-path-bundle-men' },
-    { label: 'Shop All Systems', href: '/shop/training-system' },
+    // "Shop All Systems" (/shop/training-system) was dropped here on 10 Dec 2026:
+    // it sat beside "Shop All Products" and read as a duplicate on phones. The
+    // home page links /shop/training-system from four places, so it is no orphan.
     // /shop/all had no inbound link anywhere on the site (audit, 1 Oct 2026) -
     // the sitemap was the only way a crawler found it.
     { label: 'Shop All Products', href: '/shop/all' },
     { label: 'Tour Pure Training Guide', href: '/tour-pure-guide' },
+    // Moved from Accessories so the guides sit together.
+    { label: 'Feel Right Band Guide', href: '/feel-right-band-guide' },
     { label: 'Training for Beginners', href: '/beginners' },
     { label: 'Blog', href: '/blog' },
   ],
@@ -50,7 +55,6 @@ const footerLinks = {
     { label: 'Dominus Golf Towel', href: '/product/dominus-towel' },
     { label: 'The Ultimate Guide (Book)', href: '/product/mastering-the-game-book' },
     { label: 'Shop All Accessories', href: '/shop/accessories' },
-    { label: 'Feel Right Band Guide', href: '/feel-right-band-guide' },
   ],
   Company: [
     { label: 'About Dominus Golf', href: '/about' },
@@ -70,6 +74,60 @@ const footerLinks = {
     { label: 'Privacy Policy', href: '/privacy-policy' },
   ],
 };
+
+/*
+ * One link group. On phones each group is a tap-to-open row, because thirty
+ * open links made the footer several screens long. The list is always in the
+ * HTML and is only hidden with CSS when closed, never unmounted: Google does
+ * not click, and these links exist for crawlers (see the note at the top).
+ * From `sm` up every group is always open and the toggle is inert.
+ */
+function FooterGroup({ category, links }: { category: string; links: { label: string; href: string }[] }) {
+  const [open, setOpen] = useState(false);
+  const id = `footer-group-${category.toLowerCase().replace(/[^a-z]+/g, '-')}`;
+  return (
+    <div className="border-b border-white/10 sm:border-0">
+      {/* h3, not h4. The page outline ran h1 -> h2 -> ... -> h4 here, skipping a
+          level, which an SEO audit flagged on 17 Sep 2026. The preceding heading
+          is always an h2 from the page body, so h3 is the correct rung. */}
+      <h3 className="font-sans text-[10px] font-semibold tracking-[0.3em] uppercase text-white sm:mb-5">
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls={id}
+          onClick={() => setOpen((o) => !o)}
+          className="w-full flex items-center justify-between py-4 min-h-[48px] tracking-[0.3em] uppercase sm:py-0 sm:min-h-0 sm:cursor-default sm:pointer-events-none"
+        >
+          {category}
+          <svg
+            aria-hidden="true"
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            className={`sm:hidden transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
+          >
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </button>
+      </h3>
+      <ul id={id} className={`${open ? 'block' : 'hidden'} sm:block space-y-2.5 pb-5 sm:pb-0`}>
+        {links.map((link) => (
+          <li key={link.label}>
+            <Link
+              to={href(link.href)}
+              className="font-sans text-sm text-white/60 hover:text-white transition-colors duration-150"
+            >
+              {link.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 // Simple SVG social icons
 function FacebookIcon() {
@@ -127,39 +185,18 @@ export function Footer() {
       </div>
 
       {/* Main Links Grid */}
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
         {/* 5 groups, so 5 columns at lg — a 4-col grid orphans Legal on its own row */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-10">
+        {/* One column of collapsible rows on phones; 5 columns at lg, since a
+            4-col grid orphans Legal on its own row. */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 sm:gap-8 lg:gap-10 border-t border-white/10 sm:border-0">
           {Object.entries(footerLinks).map(([category, links]) => (
-            <div key={category}>
-              {/* h3, not h4. The page outline ran h1 -> h2 -> ... -> h4 here,
-                  skipping a level, which an SEO audit flagged on 17 Sep 2026:
-                  a broken outline is what Google reads to understand structure
-                  and to pick featured-snippet content. The preceding heading is
-                  always an h2 from the page body, so h3 is the correct rung.
-                  Purely semantic - the size comes from the classes, so nothing
-                  moves visually. */}
-              <h3 className="font-sans text-[10px] font-semibold tracking-[0.3em] uppercase text-white mb-5">
-                {category}
-              </h3>
-              <ul className="space-y-2.5">
-                {links.map((link) => (
-                  <li key={link.label}>
-                    <Link
-                      to={href(link.href)}
-                      className="font-sans text-sm text-white/60 hover:text-white transition-colors duration-150"
-                    >
-                      {link.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <FooterGroup key={category} category={category} links={links} />
           ))}
         </div>
 
         {/* Brand Statement */}
-        <div className="mt-14 pt-10 border-t border-white/10">
+        <div className="mt-8 sm:mt-14 sm:pt-10 border-white/10 sm:border-t">
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
             {/* Logo + tagline */}
             <div>
@@ -207,7 +244,10 @@ export function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+        {/* Extra bottom padding so the fixed "10% OFF" button (EmailOfferTab,
+            bottom-left) sits over empty space at the end of the page instead
+            of covering the last line of the footer. */}
+        <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-24">
           {/* Policy links live in the Legal column above. The buttons that used to sit
               here went nowhere — there is no privacy or cookie page to point them at. */}
           <p className="font-sans text-[11px] text-white/40 text-center sm:text-left">
