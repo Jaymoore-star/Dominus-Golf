@@ -173,7 +173,8 @@ const BUSINESS_ADDRESS = {
  *
  * `address` on `Organization` is the honest version of the same signal, and it
  * is what feeds the brand's knowledge panel. If a storefront ever opens, switch
- * the `@type` and add `openingHoursSpecification` and `telephone`.
+ * the `@type` and add `openingHoursSpecification`. `telephone` is the support
+ * line published on /about/contact (added 10 Dec 2026).
  *
  * Real local-search presence is a **Google Business Profile**, not schema —
  * that is a dashboard task and it requires a verifiable location.
@@ -186,6 +187,7 @@ export function organizationJsonLd(): Record<string, unknown> {
     url: SITE.url,
     logo: absoluteUrl('/images/dominus-logo.png'),
     email: 'Customersupport@dominusgolf.com',
+    telephone: '+1-480-602-1666',
     address: BUSINESS_ADDRESS,
     sameAs: SOCIAL_PROFILES,
   };
