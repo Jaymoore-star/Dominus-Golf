@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router';
+import { href } from '../../lib/routerLinks';
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 
@@ -67,7 +68,7 @@ export function HeroSection() {
               Start Training Today
             </Link>
             <Link
-              to="/pros"
+              to={href('/pros')}  /* /pros is unrouted while Practice With Pros is unpublished */
               className="inline-block font-sans font-semibold text-xs tracking-widest uppercase px-10 py-4 border border-white/20 text-white hover:border-white hover:bg-white/5 transition-all duration-200"
             >
               Practice with a Pro

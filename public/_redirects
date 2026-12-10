@@ -31,3 +31,13 @@
 # what records the application and sends the confirmation email.
 /grant /  302
 /grant/ /  302
+
+# Practice With Pros is unpublished (2026-12-10): not offered right now. The
+# pages are still in the codebase, just unrouted - grep "not offering Practice
+# With Pros". 302 for the same reason as above: the program may come back.
+/pros /shop/training-system 302
+/pros/ /shop/training-system 302
+/leroy-bates /shop/training-system 302
+/leroy-bates/ /shop/training-system 302
+/gabe-salvanera /shop/training-system 302
+/gabe-salvanera/ /shop/training-system 302

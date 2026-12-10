@@ -121,16 +121,19 @@ const AccountPreferencesPage = lazyRouteComponent(
 );
 const LoginPage = lazyRouteComponent(() => import('./pages/LoginPage'), 'LoginPage');
 const SignupPage = lazyRouteComponent(() => import('./pages/SignupPage'), 'SignupPage');
-const ProDirectoryPage = lazyRouteComponent(
-  () => import('./pages/ProDirectoryPage'),
-  'ProDirectoryPage',
-);
-const LeroyBatesPage = lazyRouteComponent(() => import('./pages/LeroyBatesPage'), 'LeroyBatesPage');
-const GabeSalvaneraPage = lazyRouteComponent(
-  () => import('./pages/GabeSalvaneraPage'),
-  'GabeSalvaneraPage',
-);
+// unpublished - not offering Practice With Pros right now (2026-12-10)
+// const ProDirectoryPage = lazyRouteComponent(
+//   () => import('./pages/ProDirectoryPage'),
+//   'ProDirectoryPage',
+// );
+// const LeroyBatesPage = lazyRouteComponent(() => import('./pages/LeroyBatesPage'), 'LeroyBatesPage');  // unpublished - not offering Practice With Pros right now (2026-12-10)
+// const GabeSalvaneraPage = lazyRouteComponent(
+//   () => import('./pages/GabeSalvaneraPage'),
+//   'GabeSalvaneraPage',
+// );  // unpublished - not offering Practice With Pros right now (2026-12-10)
 const WishlistPage = lazyRouteComponent(() => import('./pages/WishlistPage'), 'WishlistPage');
+const MyCoachPage = lazyRouteComponent(() => import('./pages/MyCoachPage'), 'MyCoachPage');
+const TruImpactPage = lazyRouteComponent(() => import('./pages/TruImpactPage'), 'TruImpactPage');
 const BlogPage = lazyRouteComponent(() => import('./pages/BlogPage'), 'BlogPage');
 const BlogPostPage = lazyRouteComponent(() => import('./pages/BlogPostPage'), 'BlogPostPage');
 const AccountBlogPage = lazyRouteComponent(
@@ -256,6 +259,8 @@ const termsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/terms'
 const privacyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/privacy-policy', head: pageHead('/privacy-policy'), component: PrivacyPolicyPage });
 const beginnersRoute = createRoute({ getParentRoute: () => rootRoute, path: '/beginners', head: pageHead('/beginners'), component: BeginnersPage });
 const tourPureGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-guide', head: pageHead('/tour-pure-guide'), component: TourPureGuidePage });
+const myCoachRoute = createRoute({ getParentRoute: () => rootRoute, path: '/mycoach', head: pageHead('/mycoach'), component: MyCoachPage });
+const truImpactRoute = createRoute({ getParentRoute: () => rootRoute, path: '/truimpact', head: pageHead('/truimpact'), component: TruImpactPage });
 const blogRoute = createRoute({ getParentRoute: () => rootRoute, path: '/blog', head: pageHead('/blog'), component: BlogPage });
 const blogPostRoute = createRoute({
   getParentRoute: () => rootRoute,
@@ -274,9 +279,9 @@ const loginRoute = createRoute({ getParentRoute: () => rootRoute, path: '/login'
 const signupRoute = createRoute({ getParentRoute: () => rootRoute, path: '/signup', head: pageHead('/signup'), component: SignupPage });
 const authConfirmedRoute = createRoute({ getParentRoute: () => rootRoute, path: '/auth/confirmed', head: pageHead('/auth/confirmed'), component: AuthConfirmedPage });
 const authResetPasswordRoute = createRoute({ getParentRoute: () => rootRoute, path: '/auth/reset-password', head: pageHead('/auth/reset-password'), component: AuthResetPasswordPage });
-const prosRoute = createRoute({ getParentRoute: () => rootRoute, path: '/pros', head: pageHead('/pros'), component: ProDirectoryPage });
-const leroyBatesRoute = createRoute({ getParentRoute: () => rootRoute, path: '/leroy-bates', head: pageHead('/leroy-bates'), component: LeroyBatesPage });
-const gabeSalvaneraRoute = createRoute({ getParentRoute: () => rootRoute, path: '/gabe-salvanera', head: pageHead('/gabe-salvanera'), component: GabeSalvaneraPage });
+// const prosRoute = createRoute({ getParentRoute: () => rootRoute, path: '/pros', head: pageHead('/pros'), component: ProDirectoryPage });  // unpublished - not offering Practice With Pros right now (2026-12-10)
+// const leroyBatesRoute = createRoute({ getParentRoute: () => rootRoute, path: '/leroy-bates', head: pageHead('/leroy-bates'), component: LeroyBatesPage });  // unpublished - not offering Practice With Pros right now (2026-12-10)
+// const gabeSalvaneraRoute = createRoute({ getParentRoute: () => rootRoute, path: '/gabe-salvanera', head: pageHead('/gabe-salvanera'), component: GabeSalvaneraPage });  // unpublished - not offering Practice With Pros right now (2026-12-10)
 const wishlistRoute = createRoute({ getParentRoute: () => rootRoute, path: '/wishlist', head: pageHead('/wishlist'), component: WishlistPage });
 const affiliatesRoute = createRoute({ getParentRoute: () => rootRoute, path: '/affiliates', head: pageHead('/affiliates'), component: AffiliatesPage });
 const accountRoute = createRoute({ getParentRoute: () => rootRoute, path: '/account', head: pageHead('/account'), component: AccountProfilePage });
@@ -335,6 +340,8 @@ export const routeTree = rootRoute.addChildren([
   tourPureGuideRoute,
   feelRightBandGuideRoute,
   blogRoute,
+  myCoachRoute,
+  truImpactRoute,
   blogPostRoute,
   // dominusHerRoute,  // unpublished pending legal review
   // grantRoute,  // unpublished - hidden from customers
@@ -344,9 +351,9 @@ export const routeTree = rootRoute.addChildren([
   signupRoute,
   authConfirmedRoute,
   authResetPasswordRoute,
-  prosRoute,
-  leroyBatesRoute,
-  gabeSalvaneraRoute,
+  // prosRoute,  // unpublished - not offering Practice With Pros right now (2026-12-10)
+  // leroyBatesRoute,  // unpublished - not offering Practice With Pros right now (2026-12-10)
+  // gabeSalvaneraRoute,  // unpublished - not offering Practice With Pros right now (2026-12-10)
   wishlistRoute,
   affiliatesRoute,
   accountRoute,

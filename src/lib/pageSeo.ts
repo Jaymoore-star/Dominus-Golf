@@ -29,7 +29,7 @@ import {
   organizationJsonLd,
   websiteJsonLd,
   itemListJsonLd,
-  personJsonLd,
+  // personJsonLd,  // only the unpublished pro pages use it; restore with them
   articleJsonLd,
   type SeoInput,
 } from './seo';
@@ -121,6 +121,18 @@ export const PAGE_SEO = {
       'Golf swing drills, swing path basics and practice plans from the Dominus Golf team. Short articles you can take straight to your next session.',
     breadcrumb: [{ name: 'Blog', path: '/blog' }],
   },
+  '/mycoach': {
+    title: 'MyCoach / My Caddie Golf App - Join the Beta',
+    description:
+      'MyCoach / My Caddie pairs four golf coaches with the Tour Pure 90-day program and an offline short game caddie. Join the beta tester list.',
+    breadcrumb: [{ name: 'MyCoach / My Caddie', path: '/mycoach' }],
+  },
+  '/truimpact': {
+    title: 'TruImpact Golf Training Aid - Coming Soon',
+    description:
+      'TruImpact is a shaft-mounted training aid for delivering the club to the ball, from the inventor of Tour Pure. Patent pending. Join the early access list.',
+    breadcrumb: [{ name: 'TruImpact', path: '/truimpact' }],
+  },
   '/feel-right-band-guide': {
     title: 'Arm Connection and Wrist Drills - Band Guide',
     description:
@@ -164,6 +176,10 @@ export const PAGE_SEO = {
     noindex: true,
   },
 
+  /* Unpublished - not offering Practice With Pros right now (2026-12-10).
+     Removing these entries takes the pages out of sitemap.xml and the
+     prerendered HTML. Restore by uncommenting this block, the routes in
+     App.tsx, the nav/footer links, and the rules in public/_redirects.
   '/pros': {
     title: 'Practice With Golf Professionals',
     description:
@@ -178,7 +194,7 @@ export const PAGE_SEO = {
     ],
     description:
       'Golf professional Leroy Bates: credentials, technical expertise and instructional philosophy. Book a coaching appointment through Dominus Golf.',
-    /* Person schema, from what the page itself states. See personJsonLd. */
+    // Person schema, from what the page itself states. See personJsonLd.
     jsonLd: [
       personJsonLd({
         name: 'Leroy Bates',
@@ -211,6 +227,7 @@ export const PAGE_SEO = {
       }),
     ],
   },
+  */
 
   '/affiliates': {
     title: 'Affiliate Program',
@@ -411,11 +428,13 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
   '/blog': 'src/pages/BlogPage.tsx',
+  '/mycoach': 'src/pages/MyCoachPage.tsx',
+  '/truimpact': 'src/pages/TruImpactPage.tsx',
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
-  '/pros': 'src/pages/ProDirectoryPage.tsx',
-  '/leroy-bates': 'src/pages/LeroyBatesPage.tsx',
-  '/gabe-salvanera': 'src/pages/GabeSalvaneraPage.tsx',
+  // '/pros': 'src/pages/ProDirectoryPage.tsx',
+  // '/leroy-bates': 'src/pages/LeroyBatesPage.tsx',
+  // '/gabe-salvanera': 'src/pages/GabeSalvaneraPage.tsx',
   '/affiliates': 'src/pages/AffiliatesPage.tsx',
   '/shipping-policy': 'src/pages/ShippingPolicyPage.tsx',
   '/terms': 'src/pages/TermsPage.tsx',

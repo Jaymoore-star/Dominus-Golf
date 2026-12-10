@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router';
+import { href } from '../lib/routerLinks';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
@@ -80,7 +81,7 @@ export function PracticeWithProsPage() {
               Book a Session
             </a>
             <Link
-              to="/pros"
+              to={href('/pros')}  /* /pros is unrouted while Practice With Pros is unpublished */
               className="inline-block font-sans font-semibold text-xs tracking-widest uppercase px-12 py-4 border border-border text-foreground hover:bg-background transition-colors duration-200"
             >
               Find Your Pro

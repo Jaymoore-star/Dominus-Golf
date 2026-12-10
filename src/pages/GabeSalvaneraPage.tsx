@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from '@tanstack/react-router';
+import { href } from '../lib/routerLinks';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
@@ -229,7 +230,7 @@ export function GabeSalvaneraPage() {
         <section className="w-full bg-background py-12">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <Link
-              to="/pros"
+              to={href('/pros')}  /* /pros is unrouted while Practice With Pros is unpublished */
               className="inline-block font-sans font-semibold text-xs tracking-widest uppercase px-8 py-3 border border-border text-muted-foreground hover:border-foreground hover:text-foreground transition-colors duration-200"
             >
               ← Back to Pro Directory

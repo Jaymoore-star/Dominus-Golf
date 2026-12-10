@@ -252,6 +252,16 @@ Three things deliberately stayed:
   start; closing the endpoints would instead break a payment already in flight.
 - **Applications already stored in `grant_applications` are untouched.**
 
+### Practice With Pros (`/pros`, `/leroy-bates`, `/gabe-salvanera`) — UNPUBLISHED
+
+⚠️ **Hidden on 2026-12-10: not offered right now** (Jay). Same pattern as the
+grant: the page components are untouched; the routes in `src/App.tsx`, the
+`PAGE_SEO` / `PAGE_SOURCE` entries in `src/lib/pageSeo.ts` (sitemap +
+prerender), and the nav/footer links are commented out. All three URLs 302 to
+`/shop/training-system` via `public/_redirects`. Grep "not offering Practice
+With Pros" to restore. Links to `/pros` inside the hidden pages use `href()`
+so they still type-check while the route is gone.
+
 ### Email list and review requests (added 28 Sep 2026, LIVE and verified 29 Sep)
 
 - **Email list:** signups post to `/api/subscribe` (`backend/subscribers.ts`)
@@ -343,6 +353,19 @@ Three things deliberately stayed:
   the `BLOG_API_AUTO_PUBLISH` secret is `"true"`. External images are copied
   into the `blog-images` bucket, so posts never hotlink. The backend deploys
   separately (`npm run deploy:backend`) - merging to `main` does not ship it.
+
+### Coming-soon pages (`/mycoach`, `/truimpact`, added 10 Dec 2026)
+
+- Beta / early-access sign-ups for MyCoach / My Caddie (the app in the
+  `Dominus-Golf-Performance-Hub` repo) and TruImpact (prototype, provisional
+  patent). Both use `components/ComingSoonLayout.tsx`; the email form is
+  `components/BetaSignup.tsx`.
+- Emails go to Supabase `beta_signups` (`supabase/migrations/0013_beta_signups.sql`),
+  insert-only for the public key. Read the list in the Table Editor. Until the
+  migration is run, the form says sign-ups are not open yet.
+- Copy deliberately has no price, launch date or performance claim. Add them
+  only once they are final. Linked from the Training Systems menu
+  ("Coming Soon" column) and the footer's Training Systems group.
 
 ### Mobile invariants — each of these was a real bug, do not undo them
 
