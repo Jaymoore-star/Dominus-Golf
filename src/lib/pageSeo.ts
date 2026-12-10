@@ -121,6 +121,12 @@ export const PAGE_SEO = {
       'Golf swing drills, swing path basics and practice plans from the Dominus Golf team. Short articles you can take straight to your next session.',
     breadcrumb: [{ name: 'Blog', path: '/blog' }],
   },
+  '/waitlist': {
+    title: 'Tour Pure Restock Waitlist - Golf Swing Trainer',
+    description:
+      "Tour Pure is coming back. Join the restock waitlist for the Men's, Women's or Junior swing trainer and be first to know when it ships.",
+    breadcrumb: [{ name: 'Restock Waitlist', path: '/waitlist' }],
+  },
   '/mycoach': {
     title: 'MyCoach / My Caddie Golf App - Join the Beta',
     description:
@@ -428,6 +434,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
   '/blog': 'src/pages/BlogPage.tsx',
+  '/waitlist': 'src/pages/WaitlistPage.tsx',
   '/mycoach': 'src/pages/MyCoachPage.tsx',
   '/truimpact': 'src/pages/TruImpactPage.tsx',
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above

@@ -367,6 +367,18 @@ so they still type-check while the route is gone.
   only once they are final. Linked from the Training Systems menu
   ("Coming Soon" column) and the footer's Training Systems group.
 
+### Restock waitlist (`/waitlist`, added 10 Dec 2026)
+
+- "Tell me when Tour Pure is back" sign-ups, one list per model, in the same
+  `beta_signups` table (product = `tour-pure-men` / `-women` / `-jr`; migration
+  `0014_restock_waitlist.sql` widens the check constraint). Counts per model are
+  the demand numbers for the next manufacturing order:
+  `select product, count(*) from public.beta_signups group by product;`
+- `?model=women|jr` preselects a model. An out-of-stock Tour Pure product page
+  shows a "Join the Restock Waitlist" button that links there
+  (`ProductInfo.tsx`, `waitlistModel()`). Also in the footer.
+- No email is sent on sign-up; Jay emails the list when stock lands.
+
 ### Mobile invariants — each of these was a real bug, do not undo them
 
 - **Form controls must be ≥16px on phones.** Use `text-base sm:text-sm`, never a
@@ -439,10 +451,10 @@ Payments already run on **Square**, not Blink.
   `docs/DNS-MIGRATION.md`. Two things to know: Cloudflare's import scan found only
   **7 of 28 records** (it missed all three IONOS outbound-DKIM CNAMEs), and Resend's
   SPF/bounce MX had been published at `send.send.dominusgolf.com` rather than `send.`.
-  Both fixed during the move. Still **no DMARC record** — see `docs/HANDOFF.md` §4.
+  Both fixed during the move. DMARC is in place: `_dmarc` TXT `p=none` (monitor only), reports to `dmarc@dominusgolf.com` (created 10 Dec 2026).
 - ⚠️ **A push to `main` deploys only the SITE.** The backend Worker is deployed
   separately with `npm run deploy:backend`; Workers Builds does not touch it.
-- ⚠️ Post-launch TODO: rotate the Square access token (both the old and current tokens were shared in plaintext during setup) and the Resend key.
+- ✅ Square production access token and Resend API key rotated on 10 Dec 2026 (Jay, in the dashboards; both verified live).
 - To run the backend locally: `npm run dev:backend` (reads `.dev.vars`). Use `127.0.0.1`, not `localhost`.
 - ⚠️ Backend `wrangler` commands need `-c wrangler.backend.toml`, including `wrangler secret put`.
   Without it wrangler reads `wrangler.toml` and targets the **frontend** Worker.

@@ -31,7 +31,7 @@ const sections: Section[] = [
       'Saved account information: a shipping address you save, your wishlist, your bag, and your email preferences.',
       'Orders: the items you buy, the amount paid, your email address and your order status. Payment is taken by Square on its own secure checkout page. We never see or store your full card number.',
       'Email list: your email address when you join our list, and the one-time discount code we send you.',
-      'Beta and early-access lists: your email address when you sign up on a product page such as MyCoach / My Caddie or TruImpact. We use it only to contact you about that product, and you can ask us to remove you at any time.',
+      'Beta, early-access and restock waitlists: your email address (and, for a restock waitlist, which model you want) when you sign up on a page such as MyCoach / My Caddie, TruImpact or the Tour Pure restock waitlist. We use it only to contact you about that product, and you can ask us to remove you at any time.',
       'Reviews: the rating, headline and review you write, shown publicly with your display name.',
       'Messages: your name, email address and message when you use our contact form.',
     ],
