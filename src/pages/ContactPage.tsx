@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
-import { Mail, MapPin, Clock, Loader2, CheckCircle2 } from 'lucide-react';
+import { Mail, Phone, MapPin, Clock, Loader2, CheckCircle2 } from 'lucide-react';
 import { BACKEND_URL } from '../lib/backend';
 
 const SUPPORT_EMAIL = 'Customersupport@dominusgolf.com';
@@ -83,13 +83,19 @@ export function ContactPage() {
           Have questions about your order or need tips on integrating the Tour Pure system into your practice routine? Our team is on standby to help you level up.
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-16">
           {[
             {
               icon: <Mail size={20} />,
               label: 'Email',
               value: 'Customersupport@dominusgolf.com',
               sub: 'We respond within 1 business day',
+            },
+            {
+              icon: <Phone size={20} />,
+              label: 'Phone',
+              value: '(480) 602-1666',
+              sub: 'During support hours',
             },
             {
               icon: <MapPin size={20} />,
@@ -115,6 +121,13 @@ export function ContactPage() {
                 <a
                   href={`mailto:${item.value}`}
                   className="font-serif font-semibold text-foreground text-xs sm:text-sm hover:text-accent transition-colors block break-all leading-relaxed"
+                >
+                  {item.value}
+                </a>
+              ) : item.label === 'Phone' ? (
+                <a
+                  href="tel:+14806021666"
+                  className="font-serif font-semibold text-foreground text-base hover:text-accent transition-colors block"
                 >
                   {item.value}
                 </a>
