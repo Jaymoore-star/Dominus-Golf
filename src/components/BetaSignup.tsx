@@ -7,11 +7,19 @@ import { supabase } from '../lib/supabase';
  * which is insert-only for the public key: the list is read in the dashboard.
  */
 
-export type BetaProduct = 'mycoach' | 'truimpact';
+export type BetaProduct = 'mycoach' | 'truimpact' | 'tour-pure-men' | 'tour-pure-women' | 'tour-pure-jr';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export function BetaSignup({ product, buttonLabel = 'Join the beta' }: { product: BetaProduct; buttonLabel?: string }) {
+export function BetaSignup({
+  product,
+  buttonLabel = 'Join the beta',
+  successMessage = "You're on the list. We'll email you when beta spots open.",
+}: {
+  product: BetaProduct;
+  buttonLabel?: string;
+  successMessage?: string;
+}) {
   const [email, setEmail] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [message, setMessage] = useState('');
@@ -29,12 +37,12 @@ export function BetaSignup({ product, buttonLabel = 'Join the beta' }: { product
     // 23505 = already on this list: that is a success from the visitor's side.
     if (!error || error.code === '23505') {
       setState('done');
-      setMessage("You're on the list. We'll email you when beta spots open.");
+      setMessage(successMessage);
       return;
     }
     setState('error');
     setMessage(
-      error.code === '42P01' || error.code === 'PGRST205'
+      error.code === '42P01' || error.code === 'PGRST205' || error.code === '23514'
         ? "Beta sign-ups aren't open yet. Check back soon."
         : 'Something went wrong. Please try again.',
     );

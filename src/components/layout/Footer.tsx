@@ -40,6 +40,7 @@ const footerLinks = {
     { label: 'Feel Right Band Guide', href: '/feel-right-band-guide' },
     { label: 'Training for Beginners', href: '/beginners' },
     { label: 'Blog', href: '/blog' },
+    { label: 'Tour Pure Restock Waitlist', href: '/waitlist' },
     { label: 'MyCoach / My Caddie (Beta)', href: '/mycoach' },
     { label: 'TruImpact (Coming Soon)', href: '/truimpact' },
   ],

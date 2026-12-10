@@ -1,10 +1,20 @@
 import React from 'react';
+import { Link } from '@tanstack/react-router';
+import { href } from '../../../lib/routerLinks';
 import { Star, Minus, Plus, Loader2, Heart } from 'lucide-react';
 import toast from 'react-hot-toast';
 import type { Product } from '../../../data/products';
 import { useWishlist } from '../../../store/wishlistStore';
 import { useProductReviews } from '../../../hooks/useProductReviews';
 import { displayProductName } from '../../../lib/productName';
+
+/** Which /waitlist list an out-of-stock Tour Pure trainer belongs to (null: not a trainer). */
+function waitlistModel(id: string): 'men' | 'women' | 'jr' | null {
+  if (id === 'tour-pure-men') return 'men';
+  if (id === 'tour-pure-women') return 'women';
+  if (id === 'tour-pure-jr') return 'jr';
+  return null;
+}
 
 interface ProductInfoProps {
   product: Product;
@@ -203,6 +213,17 @@ export function ProductInfo({
             ? 'Added to Bag'
             : 'Add to Bag'}
         </button>
+
+        {/* Out of stock: point Tour Pure shoppers at the restock waitlist
+            instead of a dead end. ?model= preselects the matching list. */}
+        {!product.inStock && waitlistModel(product.id) && (
+          <Link
+            to={href(`/waitlist?model=${waitlistModel(product.id)}`)}
+            className="block w-full py-4 font-sans font-semibold text-sm tracking-widest uppercase text-center btn-outline-dark transition-colors duration-200"
+          >
+            Join the Restock Waitlist
+          </Link>
+        )}
 
         {product.inStock && (
           <button
