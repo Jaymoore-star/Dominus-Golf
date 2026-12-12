@@ -63,7 +63,7 @@ export const apparel: Product[] = [
       'Full wordmark + icon print',
       'Vintage look and extreme softness',
       'Great recovery and stretch',
-      'Classic fit',
+      'Athletic fit',
     ],
     specs: [
       "Model: Next Level 6010 Men's Triblend Crew",

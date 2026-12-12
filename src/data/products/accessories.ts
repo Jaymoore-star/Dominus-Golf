@@ -82,7 +82,7 @@ export const accessories: Product[] = [
   {
     id: 'mastering-the-game-book',
     name: 'The Ultimate Guide to Master the Game - Master Edition (Physical Copy)',
-    seoTitle: '90-Day Golf Training Program - Paperback',
+    seoTitle: '90-Day Golf Training Program - Spiral-Bound Book',
     seoDescription:
       'A structured day-by-day golf training curriculum. Ninety days of drills, rep counts and practice plans in a printed paperback.',
     category: 'accessories',
