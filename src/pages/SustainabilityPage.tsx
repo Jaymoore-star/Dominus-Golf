@@ -28,7 +28,7 @@ export function SustainabilityPage() {
           {[
             {
               title: 'Industrial Durability',
-              body: 'Our trainers are built with high-grade materials designed to last a lifetime. When you invest in a Tour Pure system, you are investing in a tool that will outlast trends, seasons, and lesser products.',
+              body: 'Our golf training systems are built with high-grade materials designed to last a lifetime. When you invest in a Tour Pure system, you are investing in a tool that will outlast trends, seasons, and lesser products.',
             },
             {
               title: 'Streamlined Packaging',

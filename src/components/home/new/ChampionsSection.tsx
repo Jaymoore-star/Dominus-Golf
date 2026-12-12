@@ -133,7 +133,7 @@ export const ChampionsSection = () => {
               2x Club Champion · Glen Eagle Senior Men&rsquo;s Division
             </p>
             <p className="font-sans text-base leading-relaxed text-muted-foreground max-w-3xl">
-              Ruben helped us build Tour Pure. His work is part of every trainer we make,
+              Ruben helped us build Tour Pure. His work is part of every Tour Pure we make,
               and we remember him with gratitude.
             </p>
           </div>

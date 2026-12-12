@@ -208,7 +208,7 @@ export function Footer() {
                 DOMINUS GOLF
               </div>
               <p className="font-sans text-xs text-white/40 max-w-xs leading-relaxed">
-                Dominus Golf - premium equipment engineered for serious players.
+                Dominus Golf - golf training systems that teach path, plane and clubface position.
               </p>
             </div>
 

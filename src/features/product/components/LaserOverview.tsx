@@ -18,7 +18,7 @@ const STEPS = [
   },
   {
     word: 'Feel It',
-    text: 'Practice with the exact weight and feel of your weighted Tour Pure handle.',
+    text: 'Practice with the exact weight and feel of your Tour Pure golf training system.',
   },
   {
     word: 'Build It',
@@ -56,8 +56,8 @@ export function LaserOverview() {
         <div className="border border-accent/30 bg-accent/5 p-8">
           <h2 className="font-serif text-2xl font-bold text-foreground mb-3">Built for Tour Pure</h2>
           <p className="font-sans text-base text-muted-foreground leading-relaxed mb-6">
-            Fits the Men's, Women's and Junior trainers, left- or right-handed. Get the laser on its own, or save with
-            the Pro Path Bundle: a Tour Pure trainer, the laser and the free 90-day guide.
+            Fits the Men's, Women's and Junior Tour Pure golf training systems, left- or right-handed. Get the laser on its own, or save with
+            the Pro Path Bundle: a Tour Pure golf training system, the laser and the free 90-day guide.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <Link

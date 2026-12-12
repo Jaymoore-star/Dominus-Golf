@@ -103,7 +103,7 @@ export function WaitlistPage() {
           </div>
           <div className="bg-card p-8 min-w-0">
             <div className="w-10 h-px bg-accent mb-5" aria-hidden="true" />
-            <h3 className="font-serif text-xl font-bold text-foreground mb-3">A plan with every trainer</h3>
+            <h3 className="font-serif text-xl font-bold text-foreground mb-3">A plan with every Tour Pure</h3>
             <p className="font-sans text-base text-muted-foreground leading-relaxed">
               Every Tour Pure comes with the Ultimate Guide to Master the Game, a 90-day training program, as a
               free download.

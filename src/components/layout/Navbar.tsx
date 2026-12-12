@@ -66,6 +66,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
         links: [
           { label: 'Tour Pure Training Guide', href: '/tour-pure-guide' },
           { label: 'Golf Training for Beginners', href: '/beginners' },
+          { label: 'Tour Pure vs Orange Whip', href: '/tour-pure-vs-orange-whip' },
           // { label: 'Practice With Pros', href: '/pros' },  // unpublished - not offering Practice With Pros right now (2026-12-10)
           { label: 'Blog', href: '/blog' },
         ],
@@ -80,7 +81,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
     ],
     shopAll: { label: 'Shop All Training Systems', href: '/shop/training-system' },
     image: '/images/tour-pure-men-women-duo-square__073e6925.webp',
-    imageCaption: 'Tour Pure - Build Your Best Swing',
+    imageCaption: 'Tour Pure Golf Training Systems',
   },
   apparel: {
     columns: [

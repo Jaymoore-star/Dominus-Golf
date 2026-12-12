@@ -5,15 +5,15 @@ import { CartDrawer } from '../components/cart/CartDrawer';
 const sections = [
   {
     title: 'Read Before Use',
-    body: `The Tour Pure weighted training system is a professional-grade golf training system designed for controlled, deliberate practice. It is NOT a standard golf club and must NOT be used as one. Misuse of this product can result in serious personal injury or property damage. By using the Tour Pure system, you agree to the terms and conditions outlined in this safety disclaimer.`,
+    body: `The Tour Pure golf training system is a weighted, professional-grade training system designed for controlled, deliberate practice. It is NOT a standard golf club and must NOT be used as one. Misuse of this product can result in serious personal injury or property damage. By using the Tour Pure system, you agree to the terms and conditions outlined in this safety disclaimer.`,
   },
   {
     title: 'Swing Speed Warning',
-    body: `Do NOT swing Tour Pure at full speed. Use 50-75% of your maximum swing speed at all times during practice. The additional weight of the trainer places significant stress on your muscles, tendons, and joints. Swinging a weighted training system at full speed dramatically increases the risk of strain, sprain, or more serious injury.`,
+    body: `Do NOT swing Tour Pure at full speed. Use 50-75% of your maximum swing speed at all times during practice. The additional weight of Tour Pure places significant stress on your muscles, tendons, and joints. Swinging a weighted training system at full speed dramatically increases the risk of strain, sprain, or more serious injury.`,
   },
   {
     title: 'Warm-Up Required',
-    body: `Always warm up for a minimum of 5-10 minutes before using Tour Pure. Begin with light stretching targeting the shoulders, back, hips, and forearms. Never use the trainer cold or immediately after waking. Begin every session with slow, controlled half-swings before progressing to fuller motions.`,
+    body: `Always warm up for a minimum of 5-10 minutes before using Tour Pure. Begin with light stretching targeting the shoulders, back, hips, and forearms. Never use Tour Pure cold or immediately after waking. Begin every session with slow, controlled half-swings before progressing to fuller motions.`,
   },
   {
     title: 'Clear Your Surroundings',

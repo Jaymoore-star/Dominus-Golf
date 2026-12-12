@@ -77,7 +77,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
           <li>• Step into athletic stance (shoulder-width)</li>
           <li>• Hinge from the hips to approximately 45 degrees</li>
           <li>• Neutral spine maintained</li>
-          <li>• Trainer set parallel to the ground at address (The Tour Pure should not be pointed downward)</li>
+          <li>• Tour Pure set parallel to the ground at address (The Tour Pure should not be pointed downward)</li>
           <li>• Arms hang naturally beneath the shoulders</li>
         </ul>
       )
@@ -91,7 +91,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
           <li>• Initiate the movement with the chest and shoulders.</li>
           <li>• Keep the arms connected to the body.</li>
           <li>• Maintain posture and balance.</li>
-          <li>• The trainer remains in front of the chest.</li>
+          <li>• Tour Pure stays in front of the chest.</li>
           <li>• Avoid lifting the arms independently.</li>
         </ul>
       )
@@ -118,8 +118,8 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
       content: (
         <div className="space-y-3">
           <ul className="space-y-1">
-            <li>• Hands lead the Tour Pure trainer into the strike zone</li>
-            <li>• Trainer remains parallel to the ground</li>
+            <li>• Hands lead Tour Pure into the strike zone</li>
+            <li>• Tour Pure remains parallel to the ground</li>
             <li>• Wrist angles preserved from P3</li>
             <li>• Lower body initiates rotation toward target (Rotate the trail ankle towards the target)</li>
             <li>• Pressure shifting into lead side</li>
@@ -131,7 +131,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
               <li>The hips naturally slide towards target.</li>
               <li>The hands and elbow slides inside not over the top.</li>
             </ol>
-            <p className="text-xs font-medium pt-2 border-t border-accent/10"><strong>Checkpoint:</strong> Trainer is being delivered into impact with structure intact, not released.</p>
+            <p className="text-xs font-medium pt-2 border-t border-accent/10"><strong>Checkpoint:</strong> Tour Pure is being delivered into impact with structure intact, not released.</p>
           </div>
         </div>
       )
@@ -144,14 +144,14 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
         <div className="space-y-4">
           <ul className="space-y-1">
             <li>• Weight fully into lead side</li>
-            <li>• Hands ahead of the trainer</li>
+            <li>• Hands ahead of Tour Pure</li>
             <li>• Lead wrist flat and stable</li>
             <li>• Hips open to target</li>
             <li>• Chest rotating through impact</li>
           </ul>
           <div className="bg-muted border border-accent/30 p-4 rounded-sm">
             <p className="text-accent font-bold text-[10px] uppercase tracking-[0.2em] mb-2">Dominus Logo Check:</p>
-            <p className="text-sm mb-3">At P7, you should be able to clearly see the Dominus Golf logo on the trainer.</p>
+            <p className="text-sm mb-3">At P7, you should be able to clearly see the Dominus Golf logo on Tour Pure.</p>
             <ul className="text-xs space-y-1 opacity-80">
               <li>• <span className="text-green-600 font-bold">Logo visible:</span> Impact position is correct</li>
               <li>• <span className="text-red-600 font-bold">Logo not visible:</span> Early release or loss of structure has occurred</li>
@@ -170,7 +170,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
           <li>• Arms extend down the target line</li>
           <li>• Body continues rotating through impact</li>
           <li>• Posture remains stable</li>
-          <li>• Controlled release of the trainer</li>
+          <li>• Controlled release of Tour Pure</li>
         </ul>
       )
     },
@@ -209,7 +209,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
               Overview
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-              Tour Pure Training System
+              Tour Pure Golf Training System
             </h2>
             <div className="w-20 h-1 bg-accent mb-8" />
           </div>

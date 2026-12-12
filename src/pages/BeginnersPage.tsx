@@ -13,7 +13,7 @@ const steps = [
   {
     number: '02',
     title: 'Train Swing Path First',
-    body: `Your swing path determines everything - ball flight, spin, and direction. The Tour Pure golf training system lets your body to feel the correct path through impact. Train 10-15 minutes daily at 50-60% swing speed. Feel the club tracking on plane.`,
+    body: `Your swing path determines everything - ball flight, spin, and direction. The Tour Pure golf training system lets your body feel the correct path through impact. Train 10-15 minutes daily at 50-60% swing speed. Feel the club tracking on plane.`,
   },
   {
     number: '03',

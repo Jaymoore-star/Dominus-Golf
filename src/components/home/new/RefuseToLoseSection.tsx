@@ -32,7 +32,7 @@ export const RefuseToLoseSection = () => {
         <img
           src={PHOTO}
           {...responsiveImage(PHOTO, '100vw')}
-          alt="Tour Pure trainer lying in the grass on the range"
+          alt="Tour Pure golf training system lying in the grass on the range"
           loading="lazy"
           decoding="async"
           className="absolute inset-0 w-full h-full object-cover"
