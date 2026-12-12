@@ -31,7 +31,7 @@ interface ProductCardProps {
 export function ProductCard({ product, aspectRatio = 'square', priority = false }: ProductCardProps) {
   const { addItem } = useCart();
   const { isWishlisted, toggle } = useWishlist();
-  const { ensureAuth } = useRequireAuth();
+  const { ensureCheckoutAuth } = useRequireAuth();
   const navigate = useNavigate();
   const { summaryFor } = useReviewSummaries();
   const rating = summaryFor(product.id);
@@ -63,7 +63,7 @@ export function ProductCard({ product, aspectRatio = 'square', priority = false 
     e.preventDefault();
     e.stopPropagation();
     if (requiresChoice) return goToProduct(`Choose a ${variantLabel(product).toLowerCase()} first`);
-    if (!ensureAuth()) return;
+    if (!ensureCheckoutAuth()) return;
     setIsBuyingNow(true);
     try {
       trackBeginCheckout([{ product, quantity: 1 }]);

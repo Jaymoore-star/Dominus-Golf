@@ -285,6 +285,12 @@ so they still type-check while the route is gone.
   `GET /api/admin/review-requests` with `Authorization: Bearer <ADMIN_TOKEN>`;
   `POST …/run` sends what is due now. Testers' addresses go in the
   `REVIEW_REQUEST_EXCLUDE` secret.
+- **Guest checkout (12 Dec 2026):** checkout and Buy Now no longer require an
+  account. `ensureCheckoutAuth()` (`hooks/useRequireAuth.ts`) lets anyone through
+  to Square unless a welcome code is stored; then the prompt says "Sign in to use
+  your 10% code" and offers "Check Out as a Guest", which drops the code. Added
+  after a user test where the sign-in wall lost a buyer. Writing a review still
+  needs an account.
 - **Cart and wishlist** record which account they belong to (`basketStorage.ts`).
   Only a signed-out guest's lists are merged into an account on sign-in, never
   another account's.

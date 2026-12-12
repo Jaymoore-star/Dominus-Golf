@@ -33,7 +33,7 @@ const COLOR_ORDER = ['Black', 'White'] as const;
 export function ApparelProductCard({ product, priority = false }: ApparelProductCardProps) {
   const { addItem } = useCart();
   const { isWishlisted, toggle } = useWishlist();
-  const { ensureAuth } = useRequireAuth();
+  const { ensureCheckoutAuth } = useRequireAuth();
   const navigate = useNavigate();
   const { summaryFor } = useReviewSummaries();
   const rating = summaryFor(product.id);
@@ -80,7 +80,7 @@ export function ApparelProductCard({ product, priority = false }: ApparelProduct
     e.preventDefault();
     e.stopPropagation();
     if (requiresChoice) return goToProduct(`Choose a ${variantLabel(product).toLowerCase()} first`);
-    if (!ensureAuth()) return;
+    if (!ensureCheckoutAuth()) return;
     setIsBuyingNow(true);
     try {
       trackBeginCheckout([{ product, quantity: 1 }]);

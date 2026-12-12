@@ -21,7 +21,7 @@ import {
 
 export function CartDrawer() {
   const { state, closeCart, openCart, removeItem, updateQuantity, total, itemCount } = useCart();
-  const { ensureAuth } = useRequireAuth();
+  const { ensureCheckoutAuth } = useRequireAuth();
   const [isCheckingOut, setIsCheckingOut] = useState(false);
   const [checkoutError, setCheckoutError] = useState<string | null>(null);
 
@@ -133,7 +133,7 @@ export function CartDrawer() {
 
   const handleCheckout = async () => {
     if (state.items.length === 0) return;
-    if (!ensureAuth({ type: 'openCart' })) { closeCart(); return; }
+    if (!ensureCheckoutAuth({ type: 'openCart' })) { closeCart(); return; }
     setIsCheckingOut(true);
     setCheckoutError(null);
     trackBeginCheckout(state.items);

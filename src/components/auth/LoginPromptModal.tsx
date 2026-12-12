@@ -1,11 +1,14 @@
 import { useEffect } from 'react';
 import { useNavigate } from '@tanstack/react-router';
 import { X, Lock } from 'lucide-react';
+import { toast } from 'sonner';
 import { useAuthPrompt } from '../../store/authPromptStore';
+import { clearDiscountCode } from '../../lib/discountCode';
+import { clearPendingAction } from '../../lib/pendingAction';
 import { useScrollLock } from '../../hooks/useScrollLock';
 
 export function LoginPromptModal() {
-  const { isOpen, close } = useAuthPrompt();
+  const { isOpen, reason, close } = useAuthPrompt();
   const navigate = useNavigate();
 
   useScrollLock(isOpen);
@@ -26,6 +29,18 @@ export function LoginPromptModal() {
     close();
     navigate({ to });
   };
+
+  /* Only reachable from checkout with a welcome code stored (see
+     ensureCheckoutAuth). Dropping the code is what lets a guest through, so
+     say so plainly: they pay full price and can tap checkout again. */
+  const continueAsGuest = () => {
+    clearDiscountCode();
+    clearPendingAction();
+    close();
+    toast.success('Code removed. Tap checkout again to pay as a guest.');
+  };
+
+  const isCheckout = reason === 'checkout';
 
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
@@ -55,10 +70,12 @@ export function LoginPromptModal() {
         </div>
 
         <h2 id="login-prompt-title" className="font-serif text-2xl font-bold text-foreground tracking-tight">
-          Sign in to continue
+          {isCheckout ? 'Sign in to use your 10% code' : 'Sign in to continue'}
         </h2>
         <p className="mt-3 font-sans text-sm text-muted-foreground leading-relaxed">
-          Please log in or create an account to complete your purchase.
+          {isCheckout
+            ? 'Your welcome code works with the account it was emailed to. Sign in to apply it, or check out as a guest at full price.'
+            : 'Please log in or create an account to continue.'}
         </p>
 
         <div className="mt-8 flex flex-col gap-3">
@@ -74,6 +91,14 @@ export function LoginPromptModal() {
           >
             Create Account
           </button>
+          {isCheckout && (
+            <button
+              onClick={continueAsGuest}
+              className="w-full py-3 font-sans text-xs font-semibold tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Check Out as a Guest
+            </button>
+          )}
         </div>
       </div>
     </div>

@@ -1,6 +1,7 @@
 import { useAuth } from './useAuth';
 import { useAuthPrompt } from '../store/authPromptStore';
 import { type PendingAction, setPendingAction, clearPendingAction } from '../lib/pendingAction';
+import { readDiscountCode } from '../lib/discountCode';
 
 const REDIRECT_KEY = 'postLoginRedirect';
 
@@ -49,7 +50,7 @@ export function useRequireAuth() {
   const { isAuthenticated, isLoading } = useAuth();
   const { open } = useAuthPrompt();
 
-  const ensureAuth = (action?: PendingAction): boolean => {
+  const ensureAuth = (action?: PendingAction, reason?: 'checkout'): boolean => {
     if (isAuthenticated) return true;
     /* Through the helper, not a raw setItem. This used to write the bare path,
        while readStash only accepts the { path, at } entry - so the return trip
@@ -60,14 +61,30 @@ export function useRequireAuth() {
     // after some unrelated one.
     if (action) setPendingAction(action);
     else clearPendingAction();
-    open();
+    open(reason);
     return false;
+  };
+
+  /**
+   * Gate for checkout and Buy Now. GUEST CHECKOUT (12 Dec 2026): a shopper
+   * with no welcome code goes straight to Square - no account needed. Square
+   * collects the email and address, and the order, its emails, the free PDF
+   * and the review request all work from that email (user_id is optional on
+   * orders). A user test showed the old sign-in wall losing a ready buyer.
+   *
+   * Only a stored 10% welcome code still needs sign-in: it is bound to the
+   * account it was emailed to (verifiedShopper in backend/email.ts). The
+   * prompt then also offers to check out as a guest at full price.
+   */
+  const ensureCheckoutAuth = (action?: PendingAction): boolean => {
+    if (!readDiscountCode()) return true;
+    return ensureAuth(action, 'checkout');
   };
 
   // isLoading matters for anything that *renders* differently when signed out:
   // the session restores asynchronously, so gating on `!isAuthenticated` alone
   // flashes a signed-out state at users who are in fact signed in.
-  return { ensureAuth, isAuthenticated, isLoading };
+  return { ensureAuth, ensureCheckoutAuth, isAuthenticated, isLoading };
 }
 
 /**

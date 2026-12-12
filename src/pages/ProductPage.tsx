@@ -28,7 +28,7 @@ export function ProductPage() {
   const { id } = useParams({ from: '/product/$id' });
   const product = products.find((p) => p.id === id);
   const { addItem } = useCart();
-  const { ensureAuth } = useRequireAuth();
+  const { ensureCheckoutAuth } = useRequireAuth();
 
   // If the login gate interrupted a Buy Now on this product, bring the user's
   // quantity and variant back rather than silently resetting their choices.
@@ -115,7 +115,7 @@ export function ProductPage() {
   }
 
   const handleBuyNow = async () => {
-    if (!ensureAuth({ type: 'buyNow', productId: id, quantity, variant: selectedVariant })) return;
+    if (!ensureCheckoutAuth({ type: 'buyNow', productId: id, quantity, variant: selectedVariant })) return;
     // Always generate a Square payment link dynamically from the backend
     // (access token + location ID) so no per-product links are needed.
     setIsBuyingNow(true);
