@@ -37,11 +37,11 @@ const BAR_HALVES: {
 
 /** Tour Pure's five uses, in the order Jay gave them. */
 const FIVE_IN_ONE: { title: string; note?: string }[] = [
+  { title: 'Putting' },
   { title: 'Full swing' },
   { title: 'Chipping' },
-  { title: 'Pitch shots', note: 'Distance control' },
-  { title: 'Putting' },
-  { title: 'Putting rail' },
+  { title: 'Weighted system' },
+  { title: 'Molded grip training' },
 ];
 
 /**
@@ -238,7 +238,9 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
             </div>
           </div>
 
-          {/* 5-in-1 (Jay, 3 Dec 2026; was 3-in-1: full swing, chipping, putting).
+          {/* 5-in-1 (Jay, 12 Dec 2026): putting, full swing, chipping, weighted
+              system, molded grip training. Replaces the 3 Dec list (pitch shots
+              and putting rail), which Jay corrected.
               Renders on every Tour Pure product page and the guide. */}
           <div className="mt-16 pt-12 border-t border-white/10 text-center">
             <p className="font-sans text-[11px] font-semibold tracking-[0.4em] uppercase text-accent mb-4">

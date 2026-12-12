@@ -55,8 +55,8 @@ const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
     orangeWhip: 'Designed for full, continuous swings.',
   },
   {
-    label: 'Short game and putting',
-    tourPure: '5-in-1: full swing, chipping, pitch shots for distance control, putting, and a putting rail.',
+    label: '5-in-1 uses',
+    tourPure: '5-in-1: putting, full swing, chipping, weighted system and molded grip training.',
     orangeWhip: 'Full-swing focused, with separate models for other uses.',
   },
   {
@@ -159,7 +159,7 @@ export function TourPureVsOrangeWhipPage() {
                 <li>• You want to see whether your swing is on plane, steep or flat.</li>
                 <li>• Your clubface is the problem - slices, hooks, or not knowing if it is square.</li>
                 <li>• You are fighting an over-the-top move.</li>
-                <li>• You want one tool for full swing, chipping, pitching and putting.</li>
+                <li>• You want one 5-in-1 system: putting, full swing, chipping, weighted system and molded grip training.</li>
                 <li>• You want a structured plan: the 90-day guide comes free.</li>
               </ul>
             </div>

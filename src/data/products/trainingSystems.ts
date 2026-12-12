@@ -6,7 +6,7 @@ export const trainingSystems: Product[] = [
     name: 'Tour Pure Men',
     seoTitle: "Tour Pure Men's Golf Training System",
     seoDescription:
-      'Golf training system that teaches swing path, plane and clubface position, with feedback on every rep. 5-in-1: full swing, chipping, pitching and putting.',
+      'Teaches swing path, plane and clubface position. 5-in-1: putting, full swing, chipping, weighted system and molded grip training.',
     category: 'training-system',
     audience: 'men',
     subcategory: 'Performance',
@@ -20,7 +20,7 @@ export const trainingSystems: Product[] = [
       'Most golfers spend hundreds on new equipment hoping something changes.\n\nNothing changes.\n\nBecause the problem was never the club. It was never the shaft flex, the loft angle, or the grip size. It was the swing path. It was the plane. It was the one thing no equipment purchase has ever fixed - and the one thing every elite golfer has spent thousands of hours learning to master.\n\nTour Pure was built for the golfer who is done guessing.\n\nEvery rep delivers immediate feedback on your swing path, swing plane and clubface position - the fundamentals that separate a consistent, powerful golf swing from everything else. Not after the round. Not after the lesson. Right now. On that rep.\n\nYou feel it when it\'s wrong. You feel it when it\'s right. And over time, right becomes automatic.\n\nThis is not practice. This is training.\n\nEvery order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
-      '5-in-1: full swing, chipping, pitch shots (distance control), putting and putting rail',
+      '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
       'Improves tempo and sequencing',
       'Teaches swing path, swing plane and clubface position',
       'Builds golf-specific strength',
@@ -55,7 +55,7 @@ export const trainingSystems: Product[] = [
       'Women\'s golf training system that teaches swing path, swing plane and clubface position, with smooth tempo, proper sequencing and a consistent swing motion. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
-      '5-in-1: full swing, chipping, pitch shots (distance control), putting and putting rail',
+      '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
       'Smooth weighted feel',
       'Improves rhythm and control',
       'Teaches swing path, swing plane and clubface position',
@@ -87,7 +87,7 @@ export const trainingSystems: Product[] = [
       'Junior golf training system that teaches swing path, swing plane and clubface position early, and builds balance and sequencing without overwhelming weight. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
-      '5-in-1: full swing, chipping, pitch shots (distance control), putting and putting rail',
+      '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
       'Junior-friendly weight',
       'Builds balance and timing',
       'Teaches swing path, swing plane and clubface position',
