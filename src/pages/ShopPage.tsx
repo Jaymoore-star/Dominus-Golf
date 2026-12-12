@@ -123,6 +123,11 @@ export function ShopPage() {
           .concat([...list].filter((p) => p.badge !== 'New'));
         break;
       default:
+        /* Featured: in-stock first, out-of-stock last (Jay, 12 Dec 2026). A
+           user test read the grid as "a number of things out of stock" when
+           sold-out items sat between buyable ones. Stable, so the catalogue
+           order holds within each group. Pre-orders count as buyable. */
+        list = [...list.filter((p) => p.inStock), ...list.filter((p) => !p.inStock)];
         break;
     }
 

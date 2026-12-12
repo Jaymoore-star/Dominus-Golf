@@ -43,6 +43,8 @@ export function ProductInfo({
 }: ProductInfoProps) {
   const { isWishlisted, toggle } = useWishlist();
   const wishlisted = isWishlisted(product.id);
+  // Tour Pure models and bundles (all physical; the free PDF comes with each).
+  const isTrainingSystem = product.category === 'training-system';
 
   const { summary } = useProductReviews(product.id);
   const ratingValue = summary?.average;
@@ -110,7 +112,7 @@ export function ProductInfo({
       )}
 
       {/* Price */}
-      <div className="flex items-baseline gap-3 mb-6 pb-6 border-b border-border">
+      <div className={`flex items-baseline gap-3 ${isTrainingSystem ? 'mb-3' : 'mb-6 pb-6 border-b border-border'}`}>
         <span className="font-sans text-2xl font-bold text-foreground">
           ${product.price.toFixed(2)}
         </span>
@@ -125,6 +127,15 @@ export function ProductInfo({
           </span>
         )}
       </div>
+
+      {/* A user test (12 Dec 2026) asked "is this in person or not in person?" -
+          "training system" can read as coaching. Say plainly it is a product
+          that ships, right under the price. */}
+      {isTrainingSystem && (
+        <p className="font-sans text-sm text-muted-foreground mb-6 pb-6 border-b border-border">
+          Physical product · Ships to your door · Free 90-day PDF guide included
+        </p>
+      )}
 
       {/* Variants - new shape: { label, options[] } */}
       {product.variants && product.variants.length > 0 && (
