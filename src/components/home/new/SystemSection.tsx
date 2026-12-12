@@ -40,7 +40,7 @@ export const SystemSection = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground font-sans uppercase tracking-[0.3em] font-medium"
           >
-            One system. Three tools. One purpose. Build a swing you can trust under pressure.
+            One system. 5-in-1 training. One purpose. Build a swing you can trust under pressure.
           </motion.p>
         </div>
 

@@ -940,7 +940,7 @@ data at all.
 
 - **`/images/*` should be `immutable`** (the performance pass said so). No: those
   filenames are not content-hashed; see `public/_headers`.
-- **"One system. Three tools." lists two.** No: `SystemSection` has three cards.
+- **"One system. Three tools."** Changed 12 Dec 2026 to "One system. 5-in-1 training." (Jay: Tour Pure is 5-in-1, not three tools).
 - **"Feel Right Band targets the wrong query."** Already handled: its
   `seoTitle` is "Golf Arm Connection and Wrist Training Band".
 - **`three.js` bundle weight.** Not imported anywhere in `src`.
