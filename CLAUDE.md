@@ -308,9 +308,10 @@ so they still type-check while the route is gone.
     4. **When they land, remove `preorder` and `shipsIn` from both**, which also
     puts them in the Merchant feed.
   - `tour-pure-pro-path-bundle-women` ($69.99) and `-jr` ($49.99, was $59.98):
-    also say 5-7 business days (Jeet's call), although both trainers show out
-    of stock and Jay's email put the women's manufacturing run at 300
-    pre-orders. Keep these two as pre-orders until the trainers are in hand.
+    **on the restock waitlist, not pre-order** (Jay, 12 Dec 2026): both
+    trainers are out of stock, so `inStock: false` and the product page shows
+    "Join the Restock Waitlist" (`waitlistModel()` maps them to `women`/`jr`).
+    When stock lands, set `inStock: true` on the trainer and its bundle.
     The Jr bundle image uses the other bundles' layout with the Tour Pure Jr
     product photo on top, since there is no cutout of the Jr trainer.
 - **There is no bundle system:** a bundle is an ordinary catalogue product.

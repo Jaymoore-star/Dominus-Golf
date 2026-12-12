@@ -8,11 +8,11 @@ import { useWishlist } from '../../../store/wishlistStore';
 import { useProductReviews } from '../../../hooks/useProductReviews';
 import { displayProductName } from '../../../lib/productName';
 
-/** Which /waitlist list an out-of-stock Tour Pure trainer belongs to (null: not a trainer). */
+/** Which /waitlist list an out-of-stock Tour Pure model or bundle belongs to (null: neither). */
 function waitlistModel(id: string): 'men' | 'women' | 'jr' | null {
   if (id === 'tour-pure-men') return 'men';
-  if (id === 'tour-pure-women') return 'women';
-  if (id === 'tour-pure-jr') return 'jr';
+  if (id === 'tour-pure-women' || id === 'tour-pure-pro-path-bundle-women') return 'women';
+  if (id === 'tour-pure-jr' || id === 'tour-pure-pro-path-bundle-jr') return 'jr';
   return null;
 }
 

@@ -49,7 +49,7 @@ const CHAMPIONS: Champion[] = [
     name: 'Brent',
     credential: '2010 Club Champion',
     detail: 'Ben Lomond Club',
-    headline: 'From inconsistent to club champion in one week.',
+    headline: 'My ball flight straightened out in one week.',
     quote:
       'I was struggling with serious inconsistency using my driver and long irons. I put the Tour Pure system to work for just a single week and the results were immediate—my ball flight straightened out, and my shot dispersion got incredibly tight. This tool delivers exactly what it promises.',
     initials: 'B',

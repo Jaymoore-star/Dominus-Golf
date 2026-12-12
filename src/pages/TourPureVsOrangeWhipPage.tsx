@@ -61,7 +61,7 @@ const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
   },
   {
     label: 'Size',
-    tourPure: "Men's 18 in, 3.8 lbs. Women's 16 in, 2.9 lbs. A junior model too.",
+    tourPure: "Men's 18 in, 3.8 lbs. Women's 16 in, 2.9 lbs. Junior 12 in, 1.8 lbs.",
     orangeWhip: 'Several lengths and models. Check the maker for current specs.',
   },
   {
