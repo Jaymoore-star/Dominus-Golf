@@ -32,13 +32,9 @@ export const PrincipleSection = () => {
             </motion.p>
           </div>
           
-          <div className="w-px h-64 bg-white/10 hidden md:block" />
-          
-          <div className="flex flex-col items-center md:items-start gap-6 relative z-10">
-            <div className="text-xs font-bold tracking-[0.5em] uppercase text-muted-foreground mb-2">ACCELERATION</div>
-            <div className="text-5xl sm:text-6xl font-bold font-serif leading-none tracking-tighter">10X</div>
-            <div className="text-xs font-bold tracking-[0.5em] uppercase text-muted-foreground">FEEDBACK LOOP</div>
-          </div>
+          {/* The "10X / Acceleration / Feedback loop" stat was removed (Jay,
+              12 Dec 2026): no source backs the number, and an unsupported
+              performance figure is an advertising-claims risk. */}
 
           {/* Depth elements */}
           <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-white/10 -mr-64 -mt-64 rounded-full blur-[120px]" />

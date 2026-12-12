@@ -15,9 +15,8 @@ import { Link } from '@tanstack/react-router';
  *
  * The checks are the only section on both URLs - they are the product.
  *
- * TO FINISH THE ELBOW CHECK: fill in `title` and `body` on the elbow entry
- * below. Until both are set it stays off the live site and the heading reads
- * "One band. Three checks." Once it's filled, the heading updates on its own.
+ * A check with no `title` or `body` stays off the live site, and the heading
+ * counts only the live ones ("One band. Four checks." as of 12 Dec 2026).
  *
  * PHOTOS: set `image` on any check (a /images/... path) and it renders above
  * that card. Leave it unset and the card shows no photo slot.
@@ -77,16 +76,21 @@ const CHECKS: Check[] = [
     ],
   },
   {
+    // Jay, 12 Dec 2026: the band works anywhere on the arm (replaces the
+    // elbow-only check that never got its copy).
     number: '04',
-    where: 'Elbow',
-    // Pending final copy: which elbow, what the golfer feels or sees, and the fault it fixes.
-    title: null,
-    body: null,
+    where: 'Anywhere on the arm',
+    title: 'Your Reference Point',
+    body: [
+      {
+        text: 'The band works anywhere on the arm. Slide it to the spot you want to check, turn the logo to the target, and use it as your reference for that position.',
+      },
+    ],
   },
 ];
 
 const SETUP_STEPS = [
-  'Pick the fault you’re working on and slide the band to that spot - under the arm, forearm, wrist or elbow.',
+  'Pick the fault you’re working on and slide the band to that spot - under the arm, on the forearm or wrist, or anywhere else on the arm.',
   'Turn the band so the Dominus logo points at your target. Snug, not tight.',
   'Make slow rehearsal swings first. Feel the position, check the band.',
   'Then hit balls with it on. Reps are the unit - build to 100 a day.',
