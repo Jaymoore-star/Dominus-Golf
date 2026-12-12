@@ -369,8 +369,8 @@ export const SHOP_CATEGORIES = {
     seoTitle: 'Golf Training Systems and Training Aids',
     description:
       // No "tempo bands": the Feel Right Band is in accessories, so this page
-      // lists none. No "indoor" either - the safety page rules Tour Pure out
-      // indoors except in a dedicated training facility.
+      // lists none. (Indoor use is allowed since 12 Dec 2026: Jay set the
+      // space rule to a 4 x 4 ft clear area, indoors or out.)
       'Golf training systems that teach swing path, plane and clubface position. Tour Pure training systems and Pro Path laser bundles for focused practice.',
     intro:
       "Tour Pure is a weighted golf training system that teaches swing path, swing plane and clubface position. Its crossbar gives immediate feedback on every rep and is 5-in-1: putting, full swing, chipping, weighted system and molded grip training. It comes in three sizes: Men's (3.8 lbs, 18 in), Women's (2.9 lbs, 16 in) and Junior, which builds balance and sequencing without overwhelming weight. The Pro Path bundles pair each Tour Pure with the Laser Path Trainer, which screws into the grip and shows your path on the mat as you swing. Every Tour Pure and bundle includes the 90-day Ultimate Guide PDF.",

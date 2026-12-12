@@ -131,7 +131,7 @@ Link to these where they genuinely help the reader:
 | Tour Pure Men / Women / Jr | `/product/tour-pure-men`, `/product/tour-pure-women`, `/product/tour-pure-jr` |
 | Feel Right Band | `/product/feel-right-band` |
 | Laser Path Trainer | `/product/laser-path-trainer` |
-| Practice with the pros | `/pros` |
+| Tour Pure vs Orange Whip | `/tour-pure-vs-orange-whip` |
 | Safety disclaimer | `/safety-disclaimer` |
 
 Every post already ends with a "Train with Tour Pure" link to the shop, so you
@@ -153,9 +153,15 @@ without rewriting, so write what you'd be comfortable seeing live.
 - **Product facts only from the site.** Prices, sizes, weights, what's in a
   bundle and what a product does: check the product page. Prices and stock
   change, so prefer not to quote prices at all.
-- **Safety.** Tour Pure is a weighted trainer: say to use it at controlled
-  speed, warm up first, and use it outdoors or in a training facility with room
-  to swing. Link to `/safety-disclaimer` when a post has someone swing a trainer.
+- **Safety.** Tour Pure is weighted: say to use it at controlled speed
+  (50-75%), warm up first, and clear a space of at least 4 x 4 feet, indoors or
+  out. Link to `/safety-disclaimer` when a post has someone swing Tour Pure.
+- **How to describe Tour Pure** (Jay, 12 Dec 2026). It is a *golf training
+  system*, never a "trainer", "swing trainer" or "weighted club". It teaches
+  swing path, swing plane and clubface position. It is **5-in-1: putting, full
+  swing, chipping, weighted system and molded grip training** - list all five
+  or none. The crossbar reads TOUR for the clubface (square, open, closed) and
+  PURE for the swing **plane** (on plane, steep, flat) - not the swing path.
 - **Not medical advice.** For pain or injury, tell readers to see a qualified
   professional. Don't diagnose or prescribe.
 - **Be useful first.** Answer the reader's question in the first paragraph, then

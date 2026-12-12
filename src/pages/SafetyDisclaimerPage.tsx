@@ -17,7 +17,7 @@ const sections = [
   },
   {
     title: 'Clear Your Surroundings',
-    body: `Before each practice session, ensure you have at least 10 feet of clear space in every direction, including overhead clearance. Never use Tour Pure indoors unless in a dedicated training facility with proper clearances. Check for bystanders, pets, and property before every swing.`,
+    body: `Before each practice session, make sure you have a clear space of at least 4 x 4 feet, with nothing overhead in the way of your swing. Tour Pure can be used indoors or outdoors in that space. Check for bystanders, pets, and property before every swing.`,
   },
   {
     title: 'Laser Safety',
