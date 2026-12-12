@@ -9,7 +9,7 @@ const sections = [
   },
   {
     title: 'Swing Speed Warning',
-    body: `Do NOT swing Tour Pure at full speed. Use 50-75% of your maximum swing speed at all times during practice. The additional weight of the trainer places significant stress on your muscles, tendons, and joints. Swinging at full speed with a weighted trainer dramatically increases the risk of strain, sprain, or more serious injury.`,
+    body: `Do NOT swing Tour Pure at full speed. Use 50-75% of your maximum swing speed at all times during practice. The additional weight of the trainer places significant stress on your muscles, tendons, and joints. Swinging a weighted training system at full speed dramatically increases the risk of strain, sprain, or more serious injury.`,
   },
   {
     title: 'Warm-Up Required',

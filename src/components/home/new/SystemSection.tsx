@@ -4,13 +4,13 @@ import { motion } from 'framer-motion';
 const SYSTEM_CARDS = [
   {
     image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
-    title: 'THE TOUR PURE TRAINING SYSTEM',
-    text: 'A feedback-based training tool designed to reinforce proper sequencing, improve tempo, and help golfers feel correct swing positions through resistance training.'
+    title: 'THE TOUR PURE GOLF TRAINING SYSTEM',
+    text: 'A weighted golf training system that teaches swing path, swing plane and clubface position. The crossbar shows you on every rep: TOUR reads the clubface, PURE reads the plane.'
   },
   {
     image: '/images/book-master-edition__c87c548e.webp',
-    title: 'THE TOUR PURE BLUEPRINT',
-    text: 'A structured training manual that removes guesswork and provides a clear step-by-step system for developing swing mechanics, sequencing, and consistency.'
+    title: 'THE ULTIMATE GUIDE TO MASTER THE GAME',
+    text: 'A 90-day, step-by-step training program, free with every Tour Pure, that takes the guesswork out of building your path, plane, clubface position and consistency.'
   },
   {
     image: '/images/05e7c204-d2a6-4a57-bd3e-b27b347a8ccb__e06f2841.webp',
