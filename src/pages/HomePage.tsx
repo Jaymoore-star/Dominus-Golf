@@ -15,12 +15,12 @@ export function HomePage() {
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
       <main>
-        {/* The "Your at-home and on-range golf workout" hero block came off the
-            page (Jay, 3 Dec 2026); NewHeroSection.tsx is kept for a restore.
-            Its headline stays as a visually hidden H1: the page still needs
-            one for search engines and screen readers, and changing it would
-            be an SEO change on its own (docs/SEO.md). */}
-        <h1 className="sr-only">Your at-home and on-range golf workout</h1>
+        {/* The page's one H1 is now VISIBLE and carries the positioning line
+            (Jay, 12 Dec 2026): "Golf training systems that teach path, plane
+            and clubface position." It sits at the top of WhySection, the first
+            text band under the video. The old sr-only H1 ("Your at-home and
+            on-range golf workout") was hidden text that shared no words with
+            the title - see docs/SEO.md §3f. */}
         <HomeVideo
           priority
           poster="/images/swing-sequence-poster.webp"

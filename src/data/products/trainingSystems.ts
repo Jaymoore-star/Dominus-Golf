@@ -4,9 +4,9 @@ export const trainingSystems: Product[] = [
   {
     id: 'tour-pure-men',
     name: 'Tour Pure Men',
-    seoTitle: "Tour Pure Training System - Men's",
+    seoTitle: "Tour Pure Men's Golf Training System",
     seoDescription:
-      'Weighted training system that teaches swing path and plane with immediate feedback on every rep. 5-in-1: full swing, chipping, pitch shots, putting and a putting rail.',
+      'Golf training system that teaches swing path, plane and clubface position, with feedback on every rep. 5-in-1: full swing, chipping, pitching and putting.',
     category: 'training-system',
     audience: 'men',
     subcategory: 'Performance',
@@ -39,9 +39,9 @@ export const trainingSystems: Product[] = [
   {
     id: 'tour-pure-women',
     name: 'Tour Pure Women',
-    seoTitle: "Tour Pure Training System - Women's",
+    seoTitle: "Tour Pure Women's Golf Training System",
     seoDescription:
-      "Women's weighted training system for tempo, sequencing and a repeatable swing path. Includes the free Ultimate Guide to Master the Game.",
+      "Women's golf training system that teaches swing path, plane and clubface position. 2.9 lbs, 16 in. Includes the free 90-day Ultimate Guide.",
     category: 'training-system',
     audience: 'women',
     subcategory: 'Performance',
@@ -73,9 +73,9 @@ export const trainingSystems: Product[] = [
   {
     id: 'tour-pure-jr',
     name: 'Tour Pure Jr',
-    seoTitle: 'Tour Pure Junior Training System',
+    seoTitle: 'Tour Pure Junior Golf Training System',
     seoDescription:
-      'Junior training system that builds balance, sequencing and mechanics early, without overwhelming weight. Includes the free 90-day manual.',
+      'Junior golf training system that teaches swing path, plane and clubface position early, without overwhelming weight. Includes the free 90-day guide.',
     category: 'training-system',
     audience: 'junior',
     subcategory: 'Junior Performance',
@@ -98,9 +98,9 @@ export const trainingSystems: Product[] = [
   {
     id: 'tour-pure-pro-path-bundle-men',
     name: "Tour Pure Pro Path Bundle (Men's)",
-    seoTitle: "Training System and Laser Bundle (Men's)",
+    seoTitle: "Tour Pure Men's Golf Training System + Laser",
     seoDescription:
-      "The Tour Pure Men's Training System, the laser that screws into its grip, and the free 90-day training guide PDF, in one bundle.",
+      "The Tour Pure Men's Golf Training System (3.8 lbs, 18 in) with the Laser Path Trainer, to train path, plane and clubface. Free 90-day guide PDF.",
     category: 'training-system',
     subcategory: "Men's Bundle",
     audience: 'men',
@@ -111,7 +111,7 @@ export const trainingSystems: Product[] = [
     '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Pre-Order',
     description:
-      "Everything you need to build your swing path, in one box. The Tour Pure Men's Training System builds the positions; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
+      "Everything you need to build your swing path, in one box. The Tour Pure Men's Golf Training System - the 3.8 lb, 18-inch men's model - teaches path, plane and clubface position; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
     features: [
       "Tour Pure Men's Training System",
       'Tour Pure Laser Path Trainer, batteries included',
@@ -129,9 +129,9 @@ export const trainingSystems: Product[] = [
   {
     id: 'tour-pure-pro-path-bundle-women',
     name: "Tour Pure Pro Path Bundle (Women's)",
-    seoTitle: "Training System and Laser Bundle (Women's)",
+    seoTitle: "Tour Pure Women's Golf Training System + Laser",
     seoDescription:
-      "The Tour Pure Women's Training System, the laser that screws into its grip, and the free 90-day training guide PDF, in one bundle.",
+      "The Tour Pure Women's Golf Training System (2.9 lbs, 16 in) with the Laser Path Trainer, to train path, plane and clubface. Free 90-day guide PDF.",
     category: 'training-system',
     subcategory: "Women's Bundle",
     audience: 'women',
@@ -141,7 +141,7 @@ export const trainingSystems: Product[] = [
     gallery: ['/images/bundle-women-v3__8de13545.webp', '/images/tour-pure-women-closed-flat-square__0707cd34.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Pre-Order',
     description:
-      "Everything you need to build your swing path, in one box. The Tour Pure Women's Training System builds the positions; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
+      "Built for women golfers: the Tour Pure Women's Golf Training System is the 2.9 lb, 16-inch model, lighter and shorter than the men's, so tempo and sequencing come without strain. It teaches path, plane and clubface position, and the Tour Pure Laser Path Trainer screws into its grip and traces your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
     features: [
       "Tour Pure Women's Training System",
       'Tour Pure Laser Path Trainer, batteries included',
@@ -160,9 +160,9 @@ export const trainingSystems: Product[] = [
   {
     id: 'tour-pure-pro-path-bundle-jr',
     name: 'Tour Pure Pro Path Bundle (Jr)',
-    seoTitle: 'Junior Training System and Laser Bundle',
+    seoTitle: 'Tour Pure Junior Golf Training System + Laser',
     seoDescription:
-      'The Tour Pure Jr Training System, the laser that screws into its grip, and the free 90-day training guide PDF, in one bundle for junior golfers.',
+      'The Tour Pure Junior Golf Training System with the Laser Path Trainer, to train path, plane and clubface at a junior-friendly weight. Free 90-day guide PDF.',
     category: 'training-system',
     subcategory: 'Junior Bundle',
     audience: 'junior',

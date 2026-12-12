@@ -2,6 +2,7 @@ import { Link } from '@tanstack/react-router';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
+import { YouTubeCta } from '../components/YouTubeCta';
 
 const steps = [
   {
@@ -12,7 +13,7 @@ const steps = [
   {
     number: '02',
     title: 'Train Swing Path First',
-    body: `Your swing path determines everything - ball flight, spin, and direction. The Tour Pure weighted trainer forces your body to feel the correct path through impact. Train 10-15 minutes daily at 50-60% swing speed. Feel the club tracking on plane.`,
+    body: `Your swing path determines everything - ball flight, spin, and direction. The Tour Pure golf training system lets your body to feel the correct path through impact. Train 10-15 minutes daily at 50-60% swing speed. Feel the club tracking on plane.`,
   },
   {
     number: '03',
@@ -57,7 +58,7 @@ export function BeginnersPage() {
             New to Golf
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl font-bold text-foreground leading-tight mb-6">
-            The Beginner's Guide<br />to Dominus Golf
+            Golf Training for Beginners:<br />Where to Start
           </h1>
           <p className="font-sans text-base text-muted-foreground leading-relaxed max-w-xl mx-auto">
             You don't need to spend thousands to get better. You need the right system, the right fundamentals, and 30 minutes of practice a day.
@@ -120,6 +121,11 @@ export function BeginnersPage() {
         </div>
       </section>
 
+      <YouTubeCta
+        title="Watch a beginner session"
+        body="See the fundamentals on this page performed with Tour Pure on the Dominus Golf YouTube channel."
+      />
+
       {/* Safety note */}
       <section className="w-full bg-background border-b border-border py-10">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -146,7 +152,7 @@ export function BeginnersPage() {
             Your First Step Starts Here
           </h2>
           <p className="font-sans text-sm text-muted-foreground leading-relaxed mb-10 max-w-md mx-auto">
-            Pick up the Tour Pure Men's or Women's trainer and start building the swing that holds up when it counts.
+            Pick up the Tour Pure Men's or Women's golf training system and start building the swing that holds up when it counts.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link

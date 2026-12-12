@@ -57,6 +57,7 @@ const ShippingPolicyPage = lazyRouteComponent(
 const TermsPage = lazyRouteComponent(() => import('./pages/TermsPage'), 'TermsPage');
 const PrivacyPolicyPage = lazyRouteComponent(() => import('./pages/PrivacyPolicyPage'), 'PrivacyPolicyPage');
 const BeginnersPage = lazyRouteComponent(() => import('./pages/BeginnersPage'), 'BeginnersPage');
+const TourPureVsOrangeWhipPage = lazyRouteComponent(() => import('./pages/TourPureVsOrangeWhipPage'), 'TourPureVsOrangeWhipPage');
 const TourPureGuidePage = lazyRouteComponent(
   () => import('./pages/TourPureGuidePage'),
   'TourPureGuidePage',
@@ -79,7 +80,7 @@ const DominusHerPage = lazyRouteComponent(
 /* The Development Grant is unpublished (2026-09-02) - hidden from customers, not
    removed. GrantPage.tsx is untouched; only its route, its PAGE_SEO entry and
    the links to it are withdrawn, so /grant leaves the sitemap and the
-   prerendered output and 302s to the home page via public/_redirects.
+   prerendered output and 301s to the home page via public/_redirects.
    /grant/success deliberately STAYS routed: it is the return URL Square sends a
    payer back to, and it is what calls /api/grant/complete to record the
    application and send the confirmation email. Unrouting it would drop an
@@ -259,6 +260,7 @@ const shippingRoute = createRoute({ getParentRoute: () => rootRoute, path: '/shi
 const termsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/terms', head: pageHead('/terms'), component: TermsPage });
 const privacyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/privacy-policy', head: pageHead('/privacy-policy'), component: PrivacyPolicyPage });
 const beginnersRoute = createRoute({ getParentRoute: () => rootRoute, path: '/beginners', head: pageHead('/beginners'), component: BeginnersPage });
+const tourPureVsOrangeWhipRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-vs-orange-whip', head: pageHead('/tour-pure-vs-orange-whip'), component: TourPureVsOrangeWhipPage });
 const tourPureGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-guide', head: pageHead('/tour-pure-guide'), component: TourPureGuidePage });
 const waitlistRoute = createRoute({ getParentRoute: () => rootRoute, path: '/waitlist', head: pageHead('/waitlist'), component: WaitlistPage });
 const myCoachRoute = createRoute({ getParentRoute: () => rootRoute, path: '/mycoach', head: pageHead('/mycoach'), component: MyCoachPage });
@@ -339,6 +341,7 @@ export const routeTree = rootRoute.addChildren([
   termsRoute,
   privacyRoute,
   beginnersRoute,
+  tourPureVsOrangeWhipRoute,
   tourPureGuideRoute,
   feelRightBandGuideRoute,
   blogRoute,

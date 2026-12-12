@@ -46,6 +46,10 @@ const CHECKS: Check[] = [
         label: 'Tucked:',
         text: 'under the arm like a towel, for slow practice swings. If it drops early, you disconnected.',
       },
+      {
+        label: 'Why it works:',
+        text: 'this is the classic towel drill. Holding something under the arm keeps the upper arm pinned to the chest, so the arms and body turn together instead of the arms swinging on their own. That syncs the arm swing with your body rotation, keeps the club on plane, and stops the lead arm flying away from the body - the "chicken wing" - and the over-the-top move that comes from it. The band does the towel\'s job, and you can strap it on and keep hitting balls.',
+      },
     ],
   },
   {

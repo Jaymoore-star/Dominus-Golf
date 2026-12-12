@@ -5,7 +5,7 @@ import { CartDrawer } from '../components/cart/CartDrawer';
 const sections = [
   {
     title: 'Read Before Use',
-    body: `The Tour Pure weighted training system is a professional-grade swing trainer designed for controlled, deliberate practice. It is NOT a standard golf club and must NOT be used as one. Misuse of this product can result in serious personal injury or property damage. By using the Tour Pure system, you agree to the terms and conditions outlined in this safety disclaimer.`,
+    body: `The Tour Pure weighted training system is a professional-grade golf training system designed for controlled, deliberate practice. It is NOT a standard golf club and must NOT be used as one. Misuse of this product can result in serious personal injury or property damage. By using the Tour Pure system, you agree to the terms and conditions outlined in this safety disclaimer.`,
   },
   {
     title: 'Swing Speed Warning',

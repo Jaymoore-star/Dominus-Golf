@@ -3,6 +3,7 @@ import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
 import { FeelRightBandOverview } from '../features/product/components/FeelRightBandOverview';
 import { Link } from '@tanstack/react-router';
+import { YouTubeCta } from '../components/YouTubeCta';
 
 export function FeelRightBandGuidePage() {
   return (
@@ -23,7 +24,7 @@ export function FeelRightBandGuidePage() {
 
           <div className="text-center mb-12">
             <h1 className="font-serif text-4xl sm:text-5xl font-bold text-foreground mb-4">
-              Feel Right Band Training Guide
+              Golf Arm Connection and Wrist Drills: The Feel Right Band Guide
             </h1>
             <p className="font-sans text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               Feel the position. See the fault. Where to wear the band for each check, and the setup that makes it read true.
@@ -31,6 +32,11 @@ export function FeelRightBandGuidePage() {
           </div>
           
           <FeelRightBandOverview />
+
+          <YouTubeCta
+            title="Watch the Feel Right Band drills"
+            body="See where to wear the band for each check, and the towel-drill connection swing, on the Dominus Golf YouTube channel."
+          />
         </div>
       </main>
 

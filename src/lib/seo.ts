@@ -27,7 +27,7 @@ export const SITE = {
    */
   ogImage: '/og-default.jpg',
   description:
-    'Golf training systems, apparel, and accessories from Dominus Golf. Train swing path and plane with equipment built for a repeatable swing.',
+    'Golf training systems that teach swing path, plane and clubface position, plus apparel and accessories. Train a repeatable swing with Dominus Golf.',
 } as const;
 
 /** Resolve a site-relative path to an absolute URL; passes through absolute URLs. */
@@ -189,6 +189,10 @@ export function organizationJsonLd(): Record<string, unknown> {
     email: 'Customersupport@dominusgolf.com',
     telephone: '+1-480-602-1666',
     address: BUSINESS_ADDRESS,
+    // Ties the brand to its founder for the knowledge panel (12 Dec 2026).
+    // Stated on the site: /truimpact and /waitlist name Jay Moore as the
+    // inventor of Tour Pure. No foundingDate until a page states one.
+    founder: { '@type': 'Person', name: 'Jay Moore', jobTitle: 'Founder & CEO' },
     sameAs: SOCIAL_PROFILES,
   };
 }

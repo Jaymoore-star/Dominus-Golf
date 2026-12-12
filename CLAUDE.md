@@ -235,7 +235,7 @@ page means dropping it from the top bar again.
 is untouched, and what came out is the route in `src/App.tsx`, the `PAGE_SEO`
 entry in `src/lib/pageSeo.ts` (which removes it from `sitemap.xml` and the
 prerendered HTML), the nav/footer links, and the announcement-bar item (which
-advertised a deadline that had already passed). The URL 302s to `/` via
+advertised a deadline that had already passed). The URL 301s (since 12 Dec 2026) to `/` via
 `public/_redirects`. Grep "unpublished - hidden from customers" to restore it.
 
 Three things deliberately stayed:
@@ -257,7 +257,7 @@ Three things deliberately stayed:
 ⚠️ **Hidden on 2026-12-10: not offered right now** (Jay). Same pattern as the
 grant: the page components are untouched; the routes in `src/App.tsx`, the
 `PAGE_SEO` / `PAGE_SOURCE` entries in `src/lib/pageSeo.ts` (sitemap +
-prerender), and the nav/footer links are commented out. All three URLs 302 to
+prerender), and the nav/footer links are commented out. All three URLs 301 (since 12 Dec 2026) to
 `/shop/training-system` via `public/_redirects`. Grep "not offering Practice
 With Pros" to restore. Links to `/pros` inside the hidden pages use `href()`
 so they still type-check while the route is gone.

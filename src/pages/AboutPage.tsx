@@ -61,7 +61,7 @@ export function AboutPage() {
                 <tr>
                   <td className="p-5 font-bold bg-muted/20">Structure</td>
                   <td className="p-5 text-muted-foreground italic">A standalone tool with no direction on how, when, or why to use it to see lasting change.</td>
-                  <td className="p-5 font-medium border-l-2 border-accent/20">The 13-to-3 Protocol. Guided by a step-by-step training manual designed to systematically rebuild your mechanics.</td>
+                  <td className="p-5 font-medium border-l-2 border-accent/20">The 9 o’clock-to-3 o’clock Method. Guided by a step-by-step training manual designed to systematically rebuild your mechanics.</td>
                 </tr>
               </tbody>
             </table>
@@ -80,21 +80,21 @@ export function AboutPage() {
               <span className="text-5xl font-serif font-black text-accent/20">01</span>
               <h3 className="font-serif text-xl font-bold uppercase">Resistance-Driven Tempo</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                The Tour Pure Weighted Club uses calibrated weight distribution to naturally slow down a quick transition. It forces your upper body and lower body to sequence correctly. If you rush the downswing, the club physically resists, forcing an immediate mechanical adjustment.
+                The Tour Pure golf training system uses calibrated weight distribution to naturally slow down a quick transition. It forces your upper body and lower body to sequence correctly. If you rush the downswing, the club physically resists, forcing an immediate mechanical adjustment.
               </p>
             </div>
             <div className="space-y-4">
               <span className="text-5xl font-serif font-black text-accent/20">02</span>
               <h3 className="font-serif text-xl font-bold uppercase">Complete Synchronization</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Our ecosystem doesn't just look at one part of the swing. While the weighted club builds sequencing, the upcoming Feel Right Band targets absolute arm-to-body connection. The moment your arms disconnect from your torso during the rotational cycle, you get an immediate alert.
+                Our ecosystem doesn't just look at one part of the swing. While Tour Pure builds sequencing, the Feel Right Band targets arm-to-body connection. The moment your arms disconnect from your torso during the rotational cycle, you get an immediate alert.
               </p>
             </div>
             <div className="space-y-4">
               <span className="text-5xl font-serif font-black text-accent/20">03</span>
               <h3 className="font-serif text-xl font-bold uppercase">A Repeatable Blueprint</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Hardware is useless without a plan. The included Tour Pure Blueprint Manual takes the guesswork out of your range sessions. It provides a structured, metrics-driven regimen that ensures every single practice ball you hit is actively ingraining a connected, consistent swing.
+                Hardware is useless without a plan. The included Ultimate Guide to Master the Game, a 90-day program, takes the guesswork out of your range sessions. It provides a structured, metrics-driven regimen that ensures every single practice ball you hit is actively ingraining a connected, consistent swing.
               </p>
             </div>
           </div>

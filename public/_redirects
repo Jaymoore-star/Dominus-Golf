@@ -24,20 +24,31 @@
 # The Development Grant is unpublished (2026-09-02) - hidden from customers, not
 # removed. Same reasoning as above: without a rule the URL renders the not-found
 # page, which is a soft 404 Google leaves indexed, and anyone holding the link
-# hits a dead end. 302 for the same reason too - the page is expected back.
+# hits a dead end.
+#
+# 301 since 12 Dec 2026 (Jay): it is not coming back soon, so search engines
+# should pass the old URL's value to the target. If it does return, delete
+# these lines; browsers that cached the 301 will need a hard refresh.
 #
 # These are exact paths, so they do NOT catch /grant/success. That route is
 # still live and still needed: it is where Square returns a payer, and it is
 # what records the application and sends the confirmation email.
-/grant /  302
-/grant/ /  302
+/grant /  301
+/grant/ /  301
 
 # Practice With Pros is unpublished (2026-12-10): not offered right now. The
 # pages are still in the codebase, just unrouted - grep "not offering Practice
-# With Pros". 302 for the same reason as above: the program may come back.
-/pros /shop/training-system 302
-/pros/ /shop/training-system 302
-/leroy-bates /shop/training-system 302
-/leroy-bates/ /shop/training-system 302
-/gabe-salvanera /shop/training-system 302
-/gabe-salvanera/ /shop/training-system 302
+# With Pros". 301 since 12 Dec 2026, same reasoning as /grant above.
+/pros /shop/training-system 301
+/pros/ /shop/training-system 301
+/leroy-bates /shop/training-system 301
+/leroy-bates/ /shop/training-system 301
+/gabe-salvanera /shop/training-system 301
+/gabe-salvanera/ /shop/training-system 301
+
+# Old store URLs (12 Dec 2026). Bing still lists /collections from the site
+# before the rebuild; send it, and anything under it, to the shop. The splat
+# is scoped to /collections only - never add a site-wide /* rule (see top).
+/collections /shop/all 301
+/collections/ /shop/all 301
+/collections/* /shop/all 301

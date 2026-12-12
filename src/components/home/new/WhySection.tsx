@@ -17,7 +17,13 @@ export const WhySection = () => {
 
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          <motion.h2 
+          {/* The home page's only H1 (see HomePage.tsx). A plain element, not
+              motion: this band can sit above the fold under the video, and the
+              prerenderer bakes `initial={{ opacity: 0 }}` in as invisible text. */}
+          <h1 className="font-sans text-xs sm:text-sm font-semibold tracking-[0.3em] uppercase text-foreground/80 mb-6">
+            Golf training systems that teach path, plane and clubface position
+          </h1>
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

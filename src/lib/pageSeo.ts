@@ -55,7 +55,7 @@ export const PAGE_SEO = {
   '/': {
     // No title — the home page uses the sitewide default from seo().
     description:
-      'Golf training systems, apparel, and accessories from Dominus Golf. Train swing path and plane with equipment built for a repeatable swing.',
+      'Golf training systems that teach swing path, plane and clubface position, plus apparel and accessories. Train a repeatable swing with Dominus Golf.',
   },
 
   '/about': {
@@ -110,10 +110,16 @@ export const PAGE_SEO = {
     breadcrumb: [{ name: 'Training for Beginners', path: '/beginners' }],
   },
   '/tour-pure-guide': {
-    title: 'Golf Swing Path Drills - Tour Pure Guide',
+    title: 'Golf Swing Path and Plane Drills - Tour Pure Guide',
     description:
-      'How to fix an over-the-top swing and train a repeatable path. Drills, rep counts and a practice structure using the Tour Pure Training System.',
+      'Drills for swing path, plane and clubface position, how to fix an over-the-top swing, and a practice plan using the Tour Pure golf training system.',
     breadcrumb: [{ name: 'Tour Pure Training Guide', path: '/tour-pure-guide' }],
+  },
+  '/tour-pure-vs-orange-whip': {
+    title: 'Tour Pure vs Orange Whip Comparison',
+    description:
+      'Tour Pure vs Orange Whip: a golf training system for path, plane and clubface against a tempo trainer. What each does, side by side, and which to choose.',
+    breadcrumb: [{ name: 'Tour Pure vs Orange Whip', path: '/tour-pure-vs-orange-whip' }],
   },
   '/blog': {
     title: 'Golf Swing Drills and Practice Guides - Blog',
@@ -122,9 +128,9 @@ export const PAGE_SEO = {
     breadcrumb: [{ name: 'Blog', path: '/blog' }],
   },
   '/waitlist': {
-    title: 'Tour Pure Restock Waitlist - Golf Swing Trainer',
+    title: 'Tour Pure Restock Waitlist - Golf Training System',
     description:
-      "Tour Pure Women's and Junior are coming back. Join the restock waitlist for your swing trainer and be first to know when it ships.",
+      "Tour Pure Women's and Junior are coming back. Join the restock waitlist for your golf training system and be first to know when it ships.",
     breadcrumb: [{ name: 'Restock Waitlist', path: '/waitlist' }],
   },
   '/mycoach': {
@@ -140,9 +146,9 @@ export const PAGE_SEO = {
     breadcrumb: [{ name: 'TruImpact', path: '/truimpact' }],
   },
   '/feel-right-band-guide': {
-    title: 'Arm Connection and Wrist Drills - Band Guide',
+    title: 'Golf Arm Connection and Wrist Drills - Band Guide',
     description:
-      'Where to wear the Feel Right Band for each check - arm connection, a forearm reference line, cupped or bowed wrist - and how to set it up before you hit balls.',
+      'The towel drill, upgraded: where to wear the Feel Right Band for arm connection, a forearm reference line and a cupped or bowed wrist, and how to set it up.',
     breadcrumb: [{ name: 'Feel Right Band Guide', path: '/feel-right-band-guide' }],
   },
 
@@ -263,7 +269,7 @@ export const PAGE_SEO = {
   '/safety-disclaimer': {
     title: 'Safety Disclaimer',
     description:
-      'Safety guidance for training with Dominus Golf equipment. Read this before using a weighted swing trainer or a resistance band.',
+      'Safety guidance for training with Dominus Golf equipment. Read this before using a weighted golf training system or a training band.',
     breadcrumb: [{ name: 'Safety Disclaimer', path: '/safety-disclaimer' }],
   },
 
@@ -360,14 +366,14 @@ export const SHOP_CATEGORIES = {
   },
   'training-system': {
     label: 'Training Systems',
-    seoTitle: 'Golf Swing Trainers and Training Aids',
+    seoTitle: 'Golf Training Systems and Training Aids',
     description:
       // No "tempo bands": the Feel Right Band is in accessories, so this page
       // lists none. No "indoor" either - the safety page rules Tour Pure out
       // indoors except in a dedicated training facility.
-      'Swing path and swing plane training aids built for repeatable mechanics. Weighted Tour Pure trainers and Pro Path bundles for focused range practice.',
+      'Golf training systems that teach swing path, plane and clubface position. Tour Pure training systems and Pro Path laser bundles for focused practice.',
     intro:
-      "Tour Pure is a weighted training system built to teach one thing: a repeatable swing path and swing plane. It gives immediate feedback on every rep and works five ways: full swing, chipping, pitch shots for distance control, putting, and as a putting rail. It comes in three sizes: Men's (3.8 lbs, 18 in), Women's (2.9 lbs, 16 in) and Junior, which builds balance and sequencing without overwhelming weight. The Pro Path bundles pair each trainer with the Laser Path Trainer, which screws into the grip and shows your path on the mat as you swing. Every trainer and bundle includes the 90-day Ultimate Guide PDF.",
+      "Tour Pure is a weighted golf training system that teaches swing path, swing plane and clubface position. Its crossbar gives immediate feedback on every rep and works five ways: full swing, chipping, pitch shots for distance control, putting, and as a putting rail. It comes in three sizes: Men's (3.8 lbs, 18 in), Women's (2.9 lbs, 16 in) and Junior, which builds balance and sequencing without overwhelming weight. The Pro Path bundles pair each trainer with the Laser Path Trainer, which screws into the grip and shows your path on the mat as you swing. Every trainer and bundle includes the 90-day Ultimate Guide PDF.",
   },
   apparel: {
     label: 'Dominus Golf Apparel',
@@ -395,7 +401,7 @@ export const SHOP_CATEGORIES = {
     description:
       "Men's golf t-shirts and apparel from Dominus Golf. Premium cotton and moisture-wicking triblend in icon, wordmark and performance cuts.",
     intro:
-      "Men's Dominus Golf t-shirts in three designs: the minimalist Icon tee, the Wordmark tee with arched lettering and the D logo, and the Performance tee. All three are Next Level 6010 men's triblend crews with an athletic fit, in sizes S to XXL. Looking for training gear? The Tour Pure swing trainers are in Training Systems.",
+      "Men's Dominus Golf t-shirts in three designs: the minimalist Icon tee, the Wordmark tee with arched lettering and the D logo, and the Performance tee. All three are Next Level 6010 men's triblend crews with an athletic fit, in sizes S to XXL. Looking for training gear? The Tour Pure golf training systems are in Training Systems.",
   },
   'womens-gear': {
     label: "Women's Gear",
@@ -403,7 +409,7 @@ export const SHOP_CATEGORIES = {
     description:
       "Women's golf t-shirts and apparel from Dominus Golf. Premium cotton and moisture-wicking triblend in icon and performance cuts.",
     intro:
-      "Women's Dominus Golf t-shirts: the Icon tee in black or white, and the Performance tee in black. All are Next Level 6010 women's triblend crews with an athletic fit, in sizes S to XXL. The women's Tour Pure swing trainer is in Training Systems.",
+      "Women's Dominus Golf t-shirts: the Icon tee in black or white, and the Performance tee in black. All are Next Level 6010 women's triblend crews with an athletic fit, in sizes S to XXL. The women's Tour Pure golf training system is in Training Systems.",
   },
 } satisfies Record<string, { label: string; seoTitle: string; description: string; intro?: string }>;
 
@@ -433,6 +439,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/beginners': 'src/pages/BeginnersPage.tsx',
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
+  '/tour-pure-vs-orange-whip': 'src/pages/TourPureVsOrangeWhipPage.tsx',
   '/blog': 'src/pages/BlogPage.tsx',
   '/waitlist': 'src/pages/WaitlistPage.tsx',
   '/mycoach': 'src/pages/MyCoachPage.tsx',

@@ -180,7 +180,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
       icon: <Check className="w-5 h-5 text-accent" />,
       content: (
         <ul className="space-y-1">
-          <li>• Lead arm parallel to the ground</li>
+          <li>• Trail arm parallel to the ground</li>
           <li>• Club shaft vertical</li>
           <li>• Chest fully facing target</li>
           <li>• Weight fully stacked on lead side</li>
@@ -219,7 +219,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
               <div className="flex justify-center"><Info className="text-accent" size={24} /></div>
               <h3 className="font-serif text-xl font-bold italic underline decoration-accent/30 underline-offset-8 decoration-2">What it is</h3>
               <p className="font-sans text-sm text-muted-foreground leading-relaxed">
-                Dominus Golf's patented multifunctional weighted golf trainer, the Tour Pure, is an all-in-one swing mechanics tool, putting aid, and fitness trainer.
+                The Tour Pure is Dominus Golf's weighted golf training system: it teaches swing path, swing plane and clubface position, and doubles as a putting aid and a golf fitness tool.
               </p>
             </div>
             <div className="space-y-4">

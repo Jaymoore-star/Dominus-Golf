@@ -4,6 +4,7 @@ import { CartDrawer } from '../components/cart/CartDrawer';
 import { TourPureOverview } from '../features/product/components/TourPureOverview';
 import { ProductCard } from '../components/ui/ProductCard';
 import { products } from '../data/products';
+import { YouTubeCta } from '../components/YouTubeCta';
 
 /* Derived from the catalogue rather than listed by hand, so a fourth Tour Pure
    appears here the day it is added and a discontinued one leaves. */
@@ -18,14 +19,19 @@ export function TourPureGuidePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="text-center mb-12">
             <h1 className="font-serif text-4xl sm:text-5xl font-bold text-foreground mb-4">
-              Tour Pure Training System Guide
+              Golf Swing Path and Plane Drills: The Tour Pure Guide
             </h1>
             <p className="font-sans text-lg text-muted-foreground max-w-2xl mx-auto">
-              Master your mechanics, tempo, and strength with our comprehensive guide to the Dominus Golf Tour Pure Training System.
+              Train swing path, swing plane and clubface position, step by step, with the Tour Pure golf training system.
             </p>
           </div>
           
           <TourPureOverview />
+
+          <YouTubeCta
+            title="Watch the Tour Pure drills"
+            body="See each position, P1 to P9, and the 9 o'clock-to-3 o'clock method performed on the Dominus Golf YouTube channel."
+          />
 
           {/* The guide is the page that answers an informational search — "how to
               fix an over the top swing", "swing path drills". Until now it named
