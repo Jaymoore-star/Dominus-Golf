@@ -21,7 +21,7 @@ export const WhySection = () => {
               motion: this band can sit above the fold under the video, and the
               prerenderer bakes `initial={{ opacity: 0 }}` in as invisible text. */}
           <h1 className="font-sans text-xs sm:text-sm font-semibold tracking-[0.3em] uppercase text-foreground/80 mb-6">
-            Golf training systems that teach path, plane and clubface position
+            Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position
           </h1>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}

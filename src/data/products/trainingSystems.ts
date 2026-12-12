@@ -6,7 +6,7 @@ export const trainingSystems: Product[] = [
     name: 'Tour Pure Men',
     seoTitle: "Tour Pure Men's Golf Training System",
     seoDescription:
-      'Teaches swing path, plane and clubface position. 5-in-1: putting, full swing, chipping, weighted system and molded grip training.',
+      '5-in-1 golf training system: putting, full swing, chipping, weighted system and molded grip training. Also teaches swing path, plane and clubface position.',
     category: 'training-system',
     audience: 'men',
     subcategory: 'Performance',
@@ -22,7 +22,7 @@ export const trainingSystems: Product[] = [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
       'Improves tempo and sequencing',
-      'Teaches swing path, swing plane and clubface position',
+      'Also teaches swing path, swing plane and clubface position',
       'Builds golf-specific strength',
       'Training anywhere, anytime',
     ],
@@ -41,7 +41,7 @@ export const trainingSystems: Product[] = [
     name: 'Tour Pure Women',
     seoTitle: "Tour Pure Women's Golf Training System",
     seoDescription:
-      "Women's golf training system that teaches swing path, plane and clubface position. 2.9 lbs, 16 in. Includes the free 90-day Ultimate Guide.",
+      "Women's 5-in-1 golf training system that also teaches swing path, plane and clubface position. 2.9 lbs, 16 in. Includes the free 90-day guide.",
     category: 'training-system',
     audience: 'women',
     subcategory: 'Performance',
@@ -52,13 +52,13 @@ export const trainingSystems: Product[] = [
     badge: 'Sold Out',
     paymentUrl: 'https://square.link/u/MwoinSDb',
     description:
-      'Women\'s golf training system that teaches swing path, swing plane and clubface position, with smooth tempo, proper sequencing and a consistent swing motion. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Women\'s 5-in-1 golf training system (putting, full swing, chipping, weighted system and molded grip training) that also teaches swing path, swing plane and clubface position, with smooth tempo, proper sequencing and a consistent swing motion. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
       'Smooth weighted feel',
       'Improves rhythm and control',
-      'Teaches swing path, swing plane and clubface position',
+      'Also teaches swing path, swing plane and clubface position',
       'Built for repeatability',
     ],
     specs: [
@@ -75,7 +75,7 @@ export const trainingSystems: Product[] = [
     name: 'Tour Pure Jr',
     seoTitle: 'Tour Pure Junior Golf Training System',
     seoDescription:
-      'Junior golf training system that teaches swing path, plane and clubface position early, without overwhelming weight. Includes the free 90-day guide.',
+      'Junior 5-in-1 golf training system that also teaches swing path, plane and clubface position, at 1.8 lbs and 12 in. Includes the free 90-day guide.',
     category: 'training-system',
     audience: 'junior',
     subcategory: 'Junior Performance',
@@ -84,13 +84,13 @@ export const trainingSystems: Product[] = [
     badge: 'Out of Stock',
     paymentUrl: 'https://square.link/u/CRNoOrPM',
     description:
-      'Junior golf training system that teaches swing path, swing plane and clubface position early, and builds balance and sequencing without overwhelming weight. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Junior 5-in-1 golf training system (putting, full swing, chipping, weighted system and molded grip training) that also teaches swing path, swing plane and clubface position early, and builds balance and sequencing without overwhelming weight. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
       'Junior-friendly weight',
       'Builds balance and timing',
-      'Teaches swing path, swing plane and clubface position',
+      'Also teaches swing path, swing plane and clubface position',
       'Confidence builder',
     ],
     specs: [
@@ -115,7 +115,7 @@ export const trainingSystems: Product[] = [
     '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Pre-Order',
     description:
-      "Everything you need to build your swing path, in one box. The Tour Pure Men's Golf Training System - the 3.8 lb, 18-inch men's model - teaches path, plane and clubface position; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
+      "Everything you need to build your swing path, in one box. The Tour Pure Men's Golf Training System - the 3.8 lb, 18-inch men's model - is 5-in-1 and also teaches path, plane and clubface position; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
     features: [
       "Tour Pure Men's Golf Training System",
       'Tour Pure Laser Path Trainer, batteries included',
@@ -145,7 +145,7 @@ export const trainingSystems: Product[] = [
     gallery: ['/images/bundle-women-v3__8de13545.webp', '/images/tour-pure-women-closed-flat-square__0707cd34.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Sold Out',
     description:
-      "Built for women golfers: the Tour Pure Women's Golf Training System is the 2.9 lb, 16-inch model, lighter and shorter than the men's, so tempo and sequencing come without strain. It teaches path, plane and clubface position, and the Tour Pure Laser Path Trainer screws into its grip and traces your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
+      "Built for women golfers: the Tour Pure Women's Golf Training System is the 2.9 lb, 16-inch model, lighter and shorter than the men's, so tempo and sequencing come without strain. It is 5-in-1 and also teaches path, plane and clubface position, and the Tour Pure Laser Path Trainer screws into its grip and traces your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
     features: [
       "Tour Pure Women's Golf Training System",
       'Tour Pure Laser Path Trainer, batteries included',
@@ -174,7 +174,7 @@ export const trainingSystems: Product[] = [
     gallery: ['/images/bundle-jr-v2__ba0f0f65.webp', '/images/R-square__5f0049bb.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Out of Stock',
     description:
-      'Everything a junior golfer needs to build their swing path, in one box. The Tour Pure Junior Golf Training System teaches path, plane and clubface position at a junior-friendly weight; the Tour Pure Laser Path Trainer screws into its grip and shows the path on the mat with every swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Everything a junior golfer needs to build their swing path, in one box. The 5-in-1 Tour Pure Junior Golf Training System also teaches path, plane and clubface position at a junior-friendly weight; the Tour Pure Laser Path Trainer screws into its grip and shows the path on the mat with every swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'Tour Pure Junior Golf Training System',
       'Tour Pure Laser Path Trainer, batteries included',

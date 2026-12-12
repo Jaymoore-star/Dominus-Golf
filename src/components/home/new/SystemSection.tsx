@@ -5,7 +5,7 @@ const SYSTEM_CARDS = [
   {
     image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
     title: 'THE TOUR PURE GOLF TRAINING SYSTEM',
-    text: 'A weighted golf training system that teaches swing path, swing plane and clubface position. The crossbar shows you on every rep: TOUR reads the clubface, PURE reads the plane.'
+    text: 'A weighted, 5-in-1 golf training system: putting, full swing, chipping, weighted system and molded grip training. It also teaches swing path, swing plane and clubface position - the crossbar shows you on every rep: TOUR reads the clubface, PURE reads the plane.'
   },
   {
     image: '/images/book-master-edition__c87c548e.webp',

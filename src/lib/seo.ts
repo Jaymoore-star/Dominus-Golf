@@ -27,7 +27,7 @@ export const SITE = {
    */
   ogImage: '/og-default.jpg',
   description:
-    'Golf training systems that teach swing path, plane and clubface position, plus apparel and accessories. Train a repeatable swing with Dominus Golf.',
+    'Tour Pure is a 5-in-1 golf training system that also teaches swing path, plane and clubface position. Plus apparel and accessories from Dominus Golf.',
 } as const;
 
 /** Resolve a site-relative path to an absolute URL; passes through absolute URLs. */

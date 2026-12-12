@@ -16,7 +16,7 @@ export function HomePage() {
       <Navbar />
       <main>
         {/* The page's one H1 is now VISIBLE and carries the positioning line
-            (Jay, 12 Dec 2026): "Golf training systems that teach path, plane
+            (Jay, 12 Dec 2026): "Tour Pure: the 5-in-1 golf training system that also teaches path, plane
             and clubface position." It sits at the top of WhySection, the first
             text band under the video. The old sr-only H1 ("Your at-home and
             on-range golf workout") was hidden text that shared no words with

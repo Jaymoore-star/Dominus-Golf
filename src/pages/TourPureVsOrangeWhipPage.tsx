@@ -35,7 +35,7 @@ const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
   },
   {
     label: 'Main job',
-    tourPure: 'Teaches swing path, swing plane and clubface position, one position at a time.',
+    tourPure: '5-in-1 training that also teaches swing path, swing plane and clubface position, one position at a time.',
     orangeWhip: 'Builds tempo, rhythm and balance through continuous, flowing swings.',
   },
   {
@@ -120,8 +120,8 @@ export function TourPureVsOrangeWhipPage() {
             </h1>
             <p className="font-sans text-base sm:text-lg text-muted-foreground leading-relaxed">
               Both are weighted training aids, but they are built for different jobs. The Orange Whip trains
-              tempo and rhythm. Tour Pure is a golf training system that teaches path, plane and clubface
-              position. Here is how they compare, and which fits what you are working on.
+              tempo and rhythm. Tour Pure is a 5-in-1 golf training system that also teaches path, plane and
+              clubface position. Here is how they compare, and which fits what you are working on.
             </p>
           </div>
         </section>
