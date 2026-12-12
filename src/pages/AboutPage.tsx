@@ -25,7 +25,7 @@ export function AboutPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-20">
         <div className="space-y-8 font-sans text-lg leading-relaxed text-foreground/80 mb-20">
           <p className="text-xl text-foreground font-medium">
-            Most golf training aids are designed around a flaw: they try to force your body into a static position using restrictive harnesses, tracks, or gimmicks. They treat the symptoms of a bad swing rather than training the athlete to feel and correct the root cause.
+            Most golf training aids are designed around a flaw: they try to force your body into a static position using restrictive bands, tracks, or gimmicks. They treat the symptoms of a bad swing rather than training the athlete to feel and correct the root cause.
           </p>
           <p>
             At Dominus Golf, we build our systems on a fundamental truth: <span className="text-accent font-bold">Feel is a lie.</span>
