@@ -23,6 +23,7 @@ import { ProductReviews } from '../features/product/components/ProductReviews';
 import { TourPureOverview } from '../features/product/components/TourPureOverview';
 import { FeelRightBandOverview } from '../features/product/components/FeelRightBandOverview';
 import { LaserOverview } from '../features/product/components/LaserOverview';
+import { GuidePreview } from '../components/GuidePreview';
 
 export function ProductPage() {
   const { id } = useParams({ from: '/product/$id' });
@@ -210,6 +211,15 @@ export function ProductPage() {
         {product.id.startsWith('tour-pure') && <TourPureOverview variant="summary" />}
         {product.id === 'feel-right-band' && <FeelRightBandOverview variant="summary" />}
         {product.id === 'laser-path-trainer' && <LaserOverview />}
+        {/* Look Inside: the guide's own pages, and every Tour Pure page, since
+            the guide comes free with each one (Jay, 12 Dec 2026). */}
+        {(product.id === 'training-manual-pdf' || product.id === 'mastering-the-game-book') && <GuidePreview />}
+        {product.category === 'training-system' && (
+          <GuidePreview
+            title="Look Inside the Free 90-Day Guide"
+            intro="Every Tour Pure comes with The Ultimate Guide to Master the Game as a PDF. Here are a few of its pages: nine chapters, a day-by-day 90-day program, and logs and scorecards to track your progress."
+          />
+        )}
 
         {/* Points at the guide page that owns this method. The block above is
             the same component the guide renders, so without a link the two URLs
