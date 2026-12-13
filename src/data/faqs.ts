@@ -72,7 +72,7 @@ export const FAQS: Faq[] = [
     id: 'returns',
     question: 'What is your return policy?',
     answer:
-      'You can return unopened products in their original condition within 30 days of delivery for a full refund. Email Customersupport@dominusgolf.com with your order number. Return shipping is paid by you, unless the item was defective or we shipped the wrong one. Refunds are processed within 5-7 business days of receiving the return.',
+      'Tour Pure comes with a 30-day money-back guarantee. If you are not satisfied, return it within 30 days of delivery for a full refund, even if you have used it. Other products can be returned unopened, in original condition, within 30 days of delivery. Email Customersupport@dominusgolf.com with your order number. Return shipping is paid by you, unless the item was defective or we shipped the wrong one. Refunds are processed within 5-7 business days of receiving the return.',
     link: { label: 'Shipping and returns policy', to: '/shipping-policy' },
     onProductPage: true,
   },

@@ -37,7 +37,7 @@ const sections = [
   },
   {
     title: 'Returns & Exchanges',
-    body: `Unopened products in original condition may be returned within 30 days of delivery for a full refund. To initiate a return, email Customersupport@dominusgolf.com with your order number and reason for return. Customers are responsible for return shipping costs unless the item was defective or incorrectly shipped. Refunds are processed within 5-7 business days of receiving the returned item.`,
+    body: `Tour Pure training systems and bundles carry a 30-day money-back guarantee: if you are not satisfied, return it within 30 days of delivery for a full refund, even if you have used it. Other products may be returned unopened, in original condition, within 30 days of delivery for a full refund. To initiate a return, email Customersupport@dominusgolf.com with your order number and reason for return. Customers are responsible for return shipping costs unless the item was defective or incorrectly shipped. Refunds are processed within 5-7 business days of receiving the returned item.`,
   },
 ];
 
