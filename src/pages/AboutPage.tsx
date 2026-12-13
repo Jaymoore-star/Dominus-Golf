@@ -23,6 +23,15 @@ export function AboutPage() {
 
       {/* Body */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-20">
+        {/* Founder story and the SKLZ question: Jay's wording, 13 Dec 2026.
+            Keep it verbatim; it was written with the SKLZ trademark in mind. */}
+        <section className="mb-20 border-l-2 border-accent pl-6">
+          <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight mb-4">Our Story</h2>
+          <p className="font-sans text-lg leading-relaxed text-foreground/80">
+            Dominus Golf was founded by Jay Moore, the inventor of the weighted swing-path trainer design that was licensed to Pro Performance Sports, LLC (SKLZ) in 2012 and sold as the SKLZ Power Position Swing Trainer. The Tour Pure is Dominus Golf's own trainer, built on that original idea. It adds a longer, weighted design, sizing for men, women and juniors, and the Laser Path Trainer. Every Tour Pure includes our 90-day training guide.
+          </p>
+        </section>
+
         <div className="space-y-8 font-sans text-lg leading-relaxed text-foreground/80 mb-20">
           <p className="text-xl text-foreground font-medium">
             Most golf training aids are designed around a flaw: they try to force your body into a static position using restrictive bands, tracks, or gimmicks. They treat the symptoms of a bad swing rather than training the athlete to feel and correct the root cause.
@@ -99,6 +108,18 @@ export function AboutPage() {
             </div>
           </div>
         </div>
+
+        {/* FAQ. Plain, always-rendered markup so crawlers read it (CLAUDE.md:
+            no conditionally mounted content). */}
+        <section className="mt-24">
+          <h2 className="font-serif text-3xl font-bold mb-8 text-center uppercase tracking-tight">Questions</h2>
+          <div className="border-t border-border py-6">
+            <h3 className="font-serif text-lg font-semibold text-foreground mb-2">Is the Tour Pure the same as the SKLZ Power Position?</h3>
+            <p className="font-sans text-base text-muted-foreground leading-relaxed">
+              No. Both come from the same inventor's swing-trainer design, but they are separate products with different specifications. The Tour Pure is made and sold by Dominus Golf. SKLZ is a trademark of its owner, and Dominus Golf is not affiliated with or endorsed by SKLZ.
+            </p>
+          </div>
+        </section>
 
         {/* Final Statement */}
         <div className="mt-32 p-12 bg-accent/5 border border-accent/20 text-center rounded-sm">
