@@ -50,13 +50,13 @@ export function AboutPage() {
               <tbody className="divide-y divide-border">
                 <tr>
                   <td className="p-5 font-bold bg-muted/20">Feedback Loop</td>
-                  <td className="p-5 text-muted-foreground italic">Delayed or Visual (Requires filming your swing or analyzing trackman numbers after the fact).</td>
-                  <td className="p-5 font-medium border-l-2 border-accent/20">Instantaneous & Kinetic. You receive physical data the exact millisecond a mechanic breaks down.</td>
+                  <td className="p-5 text-muted-foreground italic">Delayed. You film your swing or read launch monitor numbers after the fact.</td>
+                  <td className="p-5 font-medium border-l-2 border-accent/20">Instant and Visual. The crossbar shows you on every rep: TOUR reads the clubface (square, open, closed) and PURE reads the swing plane (on plane, steep, flat). The weight lets you feel it at the same time.</td>
                 </tr>
                 <tr>
                   <td className="p-5 font-bold bg-muted/20">Muscle Memory</td>
                   <td className="p-5 text-muted-foreground italic">Forces mechanical positions artificially, which disappears the moment you take the aid off.</td>
-                  <td className="p-5 font-medium border-l-2 border-accent/20">Resistance-Based Sequencing. Trains your core musculature to naturally find and hold elite swing positions.</td>
+                  <td className="p-5 font-medium border-l-2 border-accent/20">See It, Then Build It. Once the crossbar reads on plane, the weighted system builds the strength and tempo to hold that position on your own.</td>
                 </tr>
                 <tr>
                   <td className="p-5 font-bold bg-muted/20">Structure</td>
@@ -78,9 +78,9 @@ export function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
             <div className="space-y-4">
               <span className="text-5xl font-serif font-black text-accent/20">01</span>
-              <h3 className="font-serif text-xl font-bold uppercase">Resistance-Driven Tempo</h3>
+              <h3 className="font-serif text-xl font-bold uppercase">See Your Plane on Every Rep</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                The Tour Pure golf training system uses calibrated weight distribution to naturally slow down a quick transition. It forces your upper body and lower body to sequence correctly. If you rush the downswing, Tour Pure physically resists, forcing an immediate mechanical adjustment.
+                Tour Pure is a 5-in-1 golf training system: putting, full swing, chipping, weighted system and molded grip training. It also teaches swing path, plane and clubface position. The crossbar shows whether you are on plane, steep or flat, and whether the face is square, open or closed. Once you can see it, the weight builds the tempo and sequencing to repeat it: rush the downswing and you will feel it.
               </p>
             </div>
             <div className="space-y-4">

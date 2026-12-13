@@ -13,7 +13,7 @@ const steps = [
   {
     number: '02',
     title: 'Train Swing Path First',
-    body: `Your swing path determines everything - ball flight, spin, and direction. The Tour Pure golf training system lets your body feel the correct path through impact. Train 10-15 minutes daily at 50-60% swing speed. Feel the club tracking on plane.`,
+    body: `Your swing path determines everything - ball flight, spin, and direction. Tour Pure shows you where you are on every rep: TOUR on the crossbar reads the clubface (square, open, closed) and PURE reads the swing plane (on plane, steep, flat). Train 10-15 minutes daily at 50-60% swing speed until it reads on plane, then feel the weight hold you there.`,
   },
   {
     number: '03',
@@ -38,7 +38,7 @@ const myths = [
   },
   {
     myth: '"Training aids are just gimmicks."',
-    truth: 'The right training aid trains movement patterns. Tour Pure does exactly that - weighted repetitions that transfer.',
+    truth: 'The right training aid trains movement patterns. Tour Pure does exactly that - you see your plane and clubface on every rep, and the weight builds the strength to repeat it.',
   },
   {
     myth: '"I need expensive equipment to improve."',
