@@ -64,6 +64,7 @@ const footerLinks = {
     { label: 'About Dominus Golf', href: '/about' },
     { label: 'Team Dominus Golf', href: '/about/team' },
     { label: 'Contact Us', href: '/about/contact' },
+    { label: 'FAQ', href: '/faq' },
     { label: 'Careers', href: '/about/careers' },
     // { label: 'Development Grant', href: '/grant' },  // unpublished - hidden from customers
     // { label: 'DOMINUS HER', href: '/dominus-her' },  // unpublished pending legal review

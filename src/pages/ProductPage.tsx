@@ -21,6 +21,8 @@ import { ProductInfo } from '../features/product/components/ProductInfo';
 import { ProductAccordion } from '../features/product/components/ProductAccordion';
 import { ProductReviews } from '../features/product/components/ProductReviews';
 import { TourPureOverview } from '../features/product/components/TourPureOverview';
+import { FaqList } from '../components/FaqList';
+import { FAQS } from '../data/faqs';
 import { FeelRightBandOverview } from '../features/product/components/FeelRightBandOverview';
 import { LaserOverview } from '../features/product/components/LaserOverview';
 import { GuidePreview } from '../components/GuidePreview';
@@ -234,6 +236,27 @@ export function ProductPage() {
               <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
             </Link>
           </div>
+        )}
+
+        {/* FAQ on every Tour Pure model and bundle (Jay, 13 Dec 2026). */}
+        {product.category === 'training-system' && (
+          <section className="mt-20 pt-12 border-t border-border">
+            <div className="mb-6">
+              <p className="font-sans text-[11px] font-semibold tracking-[0.35em] uppercase text-accent mb-2">
+                Questions
+              </p>
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground">
+                Before You Buy
+              </h2>
+            </div>
+            <FaqList items={FAQS.filter((f) => f.onProductPage)} />
+            <Link
+              to="/faq"
+              className="mt-6 inline-block font-sans text-[11px] font-semibold tracking-widest uppercase text-foreground hover:text-accent transition-colors"
+            >
+              See all questions →
+            </Link>
+          </section>
         )}
 
         {/* Related Products */}

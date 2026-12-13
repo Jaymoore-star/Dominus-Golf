@@ -266,6 +266,12 @@ export const PAGE_SEO = {
       'How Dominus Golf collects, uses and shares personal information: accounts, orders, the email list, analytics and advertising, and your choices.',
     breadcrumb: [{ name: 'Privacy Policy', path: '/privacy-policy' }],
   },
+  '/faq': {
+    title: 'Frequently Asked Questions',
+    description:
+      "Answers about Tour Pure: which model to choose, how much space you need, the crossbar, the Laser Path Trainer, shipping and returns.",
+    breadcrumb: [{ name: 'FAQ', path: '/faq' }],
+  },
   '/safety-disclaimer': {
     title: 'Safety Disclaimer',
     description:
@@ -454,6 +460,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/terms': 'src/pages/TermsPage.tsx',
   '/privacy-policy': 'src/pages/PrivacyPolicyPage.tsx',
   '/safety-disclaimer': 'src/pages/SafetyDisclaimerPage.tsx',
+  '/faq': 'src/data/faqs.ts',
 };
 
 /** Catalog files, in the order products.ts concatenates them. */

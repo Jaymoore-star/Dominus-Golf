@@ -46,6 +46,10 @@ const SustainabilityPage = lazyRouteComponent(
   () => import('./pages/SustainabilityPage'),
   'SustainabilityPage',
 );
+const FaqPage = lazyRouteComponent(
+  () => import('./pages/FaqPage'),
+  'FaqPage',
+);
 const SafetyDisclaimerPage = lazyRouteComponent(
   () => import('./pages/SafetyDisclaimerPage'),
   'SafetyDisclaimerPage',
@@ -256,6 +260,7 @@ const contactRoute = createRoute({ getParentRoute: () => rootRoute, path: '/abou
 const careersRoute = createRoute({ getParentRoute: () => rootRoute, path: '/about/careers', head: pageHead('/about/careers'), component: CareersPage });
 const sustainabilityRoute = createRoute({ getParentRoute: () => rootRoute, path: '/about/sustainability', head: pageHead('/about/sustainability'), component: SustainabilityPage });
 const safetyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/safety-disclaimer', head: pageHead('/safety-disclaimer'), component: SafetyDisclaimerPage });
+const faqRoute = createRoute({ getParentRoute: () => rootRoute, path: '/faq', head: pageHead('/faq'), component: FaqPage });
 const shippingRoute = createRoute({ getParentRoute: () => rootRoute, path: '/shipping-policy', head: pageHead('/shipping-policy'), component: ShippingPolicyPage });
 const termsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/terms', head: pageHead('/terms'), component: TermsPage });
 const privacyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/privacy-policy', head: pageHead('/privacy-policy'), component: PrivacyPolicyPage });
@@ -337,6 +342,7 @@ export const routeTree = rootRoute.addChildren([
   careersRoute,
   sustainabilityRoute,
   safetyRoute,
+  faqRoute,
   shippingRoute,
   termsRoute,
   privacyRoute,
