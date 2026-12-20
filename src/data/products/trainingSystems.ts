@@ -45,7 +45,8 @@ export const trainingSystems: Product[] = [
     category: 'training-system',
     audience: 'women',
     subcategory: 'Performance',
-    price: 59.99,
+    // Women's products are priced below men's (Jay, 20 Dec 2026).
+    price: 49.99,
     image: '/images/tour-pure-women-closed-flat-square__0707cd34.webp',
     hoverImage: '/images/tour-pure-men-women-duo-square__073e6925.webp',
     gallery: ['/images/tour-pure-women-closed-flat-square__0707cd34.webp', '/images/tour-pure-men-women-duo-square__073e6925.webp'],
@@ -139,8 +140,9 @@ export const trainingSystems: Product[] = [
     category: 'training-system',
     subcategory: "Women's Bundle",
     audience: 'women',
-    price: 69.99,
-    compareAtPrice: 79.98,
+    // $49.99 trainer + $19.99 laser bought separately (Jay, 20 Dec 2026).
+    price: 59.99,
+    compareAtPrice: 69.98,
     image: '/images/bundle-women-v3__8de13545.webp',
     gallery: ['/images/bundle-women-v3__8de13545.webp', '/images/tour-pure-women-closed-flat-square__0707cd34.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
     badge: 'Sold Out',
