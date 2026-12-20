@@ -131,6 +131,75 @@ export const trainingSystems: Product[] = [
     shipsIn: '5-7 business days',
   },
   {
+    // Tour Pure Men's + TruImpact Short Game Trainer, $79.99 (Jay, 20 Dec 2026).
+    // Pre-order because the Short Game Trainer is.
+    id: 'tour-pure-short-game-bundle-men',
+    name: "Tour Pure Short Game Bundle (Men's)",
+    seoTitle: "Tour Pure Men's Golf Training System + Putting and Chipping Trainer",
+    seoDescription:
+      "The Tour Pure Men's Golf Training System with the TruImpact Short Game Trainer for putting and chipping. Free 90-day guide PDF.",
+    category: 'training-system',
+    subcategory: "Men's Bundle",
+    audience: 'men',
+    price: 79.99,
+    compareAtPrice: 84.98,
+    image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp', // TODO: bundle image
+    gallery: ['/images/tour-pure-men-open-steep-square__e4fb9a62.webp', '/images/truimpact-short-game-trainer.webp', '/images/book-master-edition__c87c548e.webp'],
+    badge: 'Pre-Order',
+    description:
+      "Full swing and short game in one box. The Tour Pure Men's Golf Training System (3.8 lb, 18 in) is 5-in-1 and also teaches path, plane and clubface position. The TruImpact Short Game Trainer clips onto your putter or wedge, with a logo disc behind the blade that shows your start line at address and where the face pointed at your finish. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
+    features: [
+      "Tour Pure Men's Golf Training System",
+      'TruImpact Short Game Trainer for putting and chipping',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
+    ],
+    specs: [
+      "In the box: the Tour Pure Men's Golf Training System and the TruImpact Short Game Trainer (collar, snap clip, three liners, drill card)",
+      'Pre-order: ships within TODO ship time',
+    ],
+    inStock: true,
+    preorder: true,
+    shipsIn: 'TODO ship time',
+  },
+  {
+    // Tour Pure Men's + Short Game Trainer + Feel Right Band + towel, $99.99 (Jay, 20 Dec 2026).
+    id: 'tour-pure-complete-kit-men',
+    name: "Tour Pure Complete Kit (Men's)",
+    seoTitle: "Tour Pure Men's Golf Training Kit with Short Game Trainer, Band and Towel",
+    seoDescription:
+      "The Tour Pure Men's Golf Training System, TruImpact Short Game Trainer, Feel Right Band and Dominus Golf towel. Free 90-day guide PDF.",
+    category: 'training-system',
+    subcategory: "Men's Bundle",
+    audience: 'men',
+    price: 99.99,
+    compareAtPrice: 117.96,
+    image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp', // TODO: kit image
+    gallery: [
+      '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
+      '/images/truimpact-short-game-trainer.webp',
+      '/images/FeelRightBand-studio-square__42876ffb.webp',
+      '/images/ChatGPTImageMar24202607_40_17PM-square__5ebd200e.webp',
+      '/images/book-master-edition__c87c548e.webp',
+    ],
+    badge: 'Pre-Order',
+    description:
+      "Everything in one box. The Tour Pure Men's Golf Training System for the full swing, the TruImpact Short Game Trainer for putting and chipping, the Feel Right Band for arm connection and wrist position, and a Dominus Golf towel. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
+    features: [
+      "Tour Pure Men's Golf Training System",
+      'TruImpact Short Game Trainer for putting and chipping',
+      'Feel Right Band',
+      'Dominus Golf towel',
+      'FREE Ultimate Guide to Master the Game (90-day PDF program)',
+    ],
+    specs: [
+      "In the box: the Tour Pure Men's Golf Training System, the TruImpact Short Game Trainer, the Feel Right Band and a Dominus Golf towel",
+      'Pre-order: ships within TODO ship time',
+    ],
+    inStock: true,
+    preorder: true,
+    shipsIn: 'TODO ship time',
+  },
+  {
     id: 'tour-pure-pro-path-bundle-women',
     name: "Tour Pure Pro Path Bundle (Women's)",
     seoTitle: "Tour Pure Women's Golf Training System + Laser",
