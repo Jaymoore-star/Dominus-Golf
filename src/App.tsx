@@ -62,6 +62,7 @@ const TermsPage = lazyRouteComponent(() => import('./pages/TermsPage'), 'TermsPa
 const PrivacyPolicyPage = lazyRouteComponent(() => import('./pages/PrivacyPolicyPage'), 'PrivacyPolicyPage');
 const BeginnersPage = lazyRouteComponent(() => import('./pages/BeginnersPage'), 'BeginnersPage');
 const TourPureVsOrangeWhipPage = lazyRouteComponent(() => import('./pages/TourPureVsOrangeWhipPage'), 'TourPureVsOrangeWhipPage');
+const TourPureReadingsPage = lazyRouteComponent(() => import('./pages/TourPureReadingsPage'), 'TourPureReadingsPage');
 const TourPureGuidePage = lazyRouteComponent(
   () => import('./pages/TourPureGuidePage'),
   'TourPureGuidePage',
@@ -266,6 +267,7 @@ const termsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/terms'
 const privacyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/privacy-policy', head: pageHead('/privacy-policy'), component: PrivacyPolicyPage });
 const beginnersRoute = createRoute({ getParentRoute: () => rootRoute, path: '/beginners', head: pageHead('/beginners'), component: BeginnersPage });
 const tourPureVsOrangeWhipRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-vs-orange-whip', head: pageHead('/tour-pure-vs-orange-whip'), component: TourPureVsOrangeWhipPage });
+const tourPureReadingsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-readings', head: pageHead('/tour-pure-readings'), component: TourPureReadingsPage });
 const tourPureGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-guide', head: pageHead('/tour-pure-guide'), component: TourPureGuidePage });
 const waitlistRoute = createRoute({ getParentRoute: () => rootRoute, path: '/waitlist', head: pageHead('/waitlist'), component: WaitlistPage });
 const myCoachRoute = createRoute({ getParentRoute: () => rootRoute, path: '/mycoach', head: pageHead('/mycoach'), component: MyCoachPage });
@@ -349,6 +351,7 @@ export const routeTree = rootRoute.addChildren([
   beginnersRoute,
   tourPureVsOrangeWhipRoute,
   tourPureGuideRoute,
+  tourPureReadingsRoute,
   feelRightBandGuideRoute,
   blogRoute,
   waitlistRoute,

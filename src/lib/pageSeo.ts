@@ -109,6 +109,12 @@ export const PAGE_SEO = {
        than inventing a parent that returns a 404. */
     breadcrumb: [{ name: 'Training for Beginners', path: '/beginners' }],
   },
+  '/tour-pure-readings': {
+    title: 'Open, Closed, Steep or Flat? What Tour Pure Shows',
+    description:
+      'What an open or closed clubface and a steep or flat swing plane look like, what the ball does, and how Tour Pure shows each one in your hands.',
+    breadcrumb: [{ name: 'What Tour Pure Shows', path: '/tour-pure-readings' }],
+  },
   '/tour-pure-guide': {
     title: 'Golf Swing Path and Plane Drills - Tour Pure Guide',
     description:
@@ -444,6 +450,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/about/sustainability': 'src/pages/SustainabilityPage.tsx',
   '/beginners': 'src/pages/BeginnersPage.tsx',
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
+  '/tour-pure-readings': 'src/pages/TourPureReadingsPage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
   '/tour-pure-vs-orange-whip': 'src/pages/TourPureVsOrangeWhipPage.tsx',
   '/blog': 'src/pages/BlogPage.tsx',
