@@ -396,19 +396,25 @@ export function MyCoachBand() {
           Join the Beta
         </Link>
       </div>
-      {/* Jay's own screenshot of the app (924px wide), cropped above the app's own
-          Join the beta / Sign in buttons so the section has one button. Shown at
-          its real size, never stretched: stretched to full width it went soft. */}
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      {/* The app's welcome screen, full page width (Jay, 23 Dec 2026). His screenshot is
+          924px wide, so its lettering went soft when stretched: only the course photo
+          is stretched, and the same words are live text on top. */}
+      <div className="relative">
         <img
-          src="/images/mycoach-welcome-screen__a7c45b7c.webp"
-          alt="MyCoach / My Caddie app welcome screen over a golf course"
-          width={924}
-          height={407}
+          src="/images/mycoach-course-wide__4e995689.webp"
+          {...responsiveImage('/images/mycoach-course-wide__4e995689.webp', '(min-width: 640px) 100vw, 960px')}
+          alt=""
           loading="lazy"
           decoding="async"
-          className="w-full max-w-[924px] h-auto block rounded-lg border border-white/10"
+          className="w-full h-[420px] sm:h-[520px] object-cover object-bottom block"
         />
+        <div className="absolute inset-x-0 bottom-0 px-4 pb-10 sm:pb-12 text-center font-serif text-white">
+          <p className="text-xs sm:text-base font-bold tracking-[0.18em] text-[#FFD02F]">DOMINUS GOLF · ELITE ACADEMY</p>
+          <p className="text-[9vw] sm:text-6xl lg:text-7xl font-bold leading-tight mt-3 sm:mt-5">
+            MyCoach / <span className="text-[#FFD02F]">MyCaddie</span>
+          </p>
+          <p className="text-base sm:text-xl lg:text-2xl mt-3 sm:mt-5">Your AI coach and on-course caddie, in one app.</p>
+        </div>
       </div>
     </section>
   );
