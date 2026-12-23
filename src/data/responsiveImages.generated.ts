@@ -53,6 +53,7 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/guide-day-90-results.webp": { width: 1080, copies: [640] },
   "/images/laser-length__a28d8e71.webp": { width: 1000, copies: [640] },
   "/images/laser-on-grip__ead9a20d.webp": { width: 1000, copies: [640] },
+  "/images/mycoach-course-wide__4e995689.webp": { width: 1848, copies: [640, 1080] },
   "/images/mycoach-welcome-screen__a7c45b7c.webp": { width: 924, copies: [640] },
   "/images/ninjapod_11843683_f_4980_00_f__c9a61eee.webp": { width: 1920, copies: [640, 1080] },
   "/images/swing-sequence-poster.webp": { width: 1280, copies: [640] },
