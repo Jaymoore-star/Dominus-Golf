@@ -66,7 +66,7 @@ export const accessories: Product[] = [
       'Microfiber golf towel built for the bag. Durable, quick-drying and sized to clip on and stay put through a full round.',
     category: 'accessories',
     subcategory: 'Accessories',
-    price: 19.99,
+    price: 24.99,
     image: '/images/ChatGPTImageMar24202607_40_17PM-square__5ebd200e.webp',
     hoverImage: '/images/ChatGPTImageMar24202607_39_41PM-square__8f545786.webp',
     gallery: [

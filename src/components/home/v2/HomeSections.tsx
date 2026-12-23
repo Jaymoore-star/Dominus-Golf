@@ -485,7 +485,7 @@ export function MyCoachBand() {
 /* ─── 10. Wear it ─────────────────────────────────────────────────────── */
 const TEES = [
   { id: 'dominus-tee-wordmark-white', label: "Men's Tees, White", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
-  { id: 'dominus-tee-black-icon', label: "Men's Tees, Black", img: '/images/tee-mens-black-icon__81788279.webp' },
+  { id: 'dominus-tee-black-performance', label: "Men's Tees, Black", img: '/images/tee-mens-black-icon__81788279.webp' },
   { id: 'dominus-womens-tee-black-icon', label: "Women's Tees, Black", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
   { id: 'dominus-womens-tee-white-icon', label: "Women's Tees, White", img: '/images/tee-womens-white-front-clean__68ed6cd9.webp' },
 ];
