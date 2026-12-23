@@ -447,17 +447,37 @@ export function MyCoachBand() {
           Join the Beta
         </Link>
       </div>
-      {/* Jay's own picture of the app, whole and untouched, across the full page
-          (Jay, 23 Dec 2026). Not cropped, not rebuilt: he asked for his image. */}
-      <img
-        src="/images/mycoach-jay-original__b24f4221.jpg"
-        alt="MyCoach / My Caddie app welcome screen over a golf course: your AI coach and on-course caddie, in one app"
-        width={924}
-        height={407}
-        loading="lazy"
-        decoding="async"
-        className="w-full h-auto block"
-      />
+      {/* The app's own welcome photo (hero-course.jpg in the Mycoach-Mycaddie repo),
+          top cropped so the fairway and green lead, not the sky (Jay, 23 Dec 2026).
+          The words are the app's welcome screen, kept in the sky above the course. */}
+      <div className="relative">
+        <img
+          src="/images/mycoach-course-fairway__889ffa2f.webp"
+          {...responsiveImage('/images/mycoach-course-fairway__889ffa2f.webp', '100vw')}
+          alt="Golf course with a green, bunkers, fairway and water: the MyCoach / My Caddie app welcome screen"
+          width={1365}
+          height={638}
+          loading="lazy"
+          decoding="async"
+          className="w-full h-[380px] sm:h-auto object-cover block"
+          style={{ objectPosition: '62% center' }}
+        />
+        <div
+          className="absolute inset-0"
+          style={{ background: 'linear-gradient(to bottom, rgba(0,0,0,0.66) 0%, rgba(0,0,0,0.5) 30%, rgba(0,0,0,0.08) 58%, rgba(0,0,0,0) 100%)' }}
+        />
+        <div className="absolute inset-x-0 top-0 px-4 pt-6 sm:pt-[2.6vw] text-center">
+          <p className="font-serif font-semibold uppercase tracking-[0.2em] text-[#FFD22E] text-[11px] sm:text-[1.3vw]">
+            Dominus Golf &middot; Elite Academy
+          </p>
+          <p className="font-serif font-bold leading-tight text-white text-[34px] sm:text-[5.2vw]">
+            MyCoach / <span className="text-[#FFD22E]">MyCaddie</span>
+          </p>
+          <p className="font-serif text-white text-sm sm:text-[1.7vw] leading-snug">
+            Your AI coach and on-course caddie, in one app.
+          </p>
+        </div>
+      </div>
     </section>
   );
 }

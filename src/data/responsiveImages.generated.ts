@@ -57,6 +57,7 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/manual-page-chipping__c01a18e7.webp": { width: 1080, copies: [640] },
   "/images/manual-page-clock-drill__6fc40344.webp": { width: 1080, copies: [640] },
   "/images/manual-page-putting__5dbff005.webp": { width: 1080, copies: [640] },
+  "/images/mycoach-course-fairway__889ffa2f.webp": { width: 1365, copies: [640, 1080] },
   "/images/mycoach-jay-original__b24f4221.jpg": { width: 924, copies: [640] },
   "/images/mycoach-welcome-screen__a7c45b7c.webp": { width: 924, copies: [640] },
   "/images/ninjapod_11843683_f_4980_00_f__c9a61eee.webp": { width: 1920, copies: [640, 1080] },
