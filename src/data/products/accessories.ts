@@ -59,6 +59,41 @@ export const accessories: Product[] = [
     shipsIn: '5-7 business days',
   },
   {
+    // TruImpact Short Game Trainer (Jay, 20 Dec 2026). The putter piece was renamed
+    // because it works for chipping too. 30 mm collar, 3/4" logo disc.
+    id: 'truimpact-short-game-trainer',
+    name: 'TruImpact Short Game Trainer',
+    seoTitle: 'Putting and Chipping Alignment Trainer',
+    seoDescription:
+      'A clip-on putting and chipping trainer. A logo disc sits behind the blade so you can line up your start line and see where the face pointed at your finish.',
+    category: 'accessories',
+    subcategory: 'Training Aid',
+    price: 24.99,
+    image: '/images/truimpact-short-game-trainer.webp',
+    gallery: ['/images/truimpact-short-game-trainer.webp'],
+    badge: 'Pre-Order',
+    description:
+      "Did you miss the putt because of the read or because of the stroke? The TruImpact Short Game Trainer shows you. It clips onto the shaft, and a disc with the Dominus Golf logo sits just behind the blade. At address, line the logo up with the line you want the ball to start on. Make your stroke and hold your finish, then look at the logo: still on your line, or turned left or right of it. Use it the same way on chips. It goes on and comes off in seconds.",
+    features: [
+      'A logo disc behind the blade to line up your start line',
+      'Shows where the face pointed at your finish',
+      'For putting and chipping',
+      'Snap clip: on and off the club in seconds',
+      'Fits right- and left-handed golfers',
+      'Three liner sizes to fit your shaft',
+    ],
+    specs: [
+      'In the box: collar with logo disc, snap clip, three TPU liners (0.7, 1.3 and 1.9 mm) and a drill card',
+      'Collar height: 30 mm',
+      'Logo disc: 3/4 in',
+      'For practice and casual rounds. Take it off for any round you score or play in competition',
+      'Pre-order: ships within TODO ship time',
+    ],
+    inStock: true,
+    preorder: true,
+    shipsIn: 'TODO ship time',
+  },
+  {
     id: 'dominus-towel',
     name: 'Dominus Golf Towel',
     seoTitle: 'Premium Microfiber Golf Towel',
