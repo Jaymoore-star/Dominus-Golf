@@ -1,4 +1,5 @@
 import { ComingSoonLayout } from '../components/ComingSoonLayout';
+import { MYCOACH_TIERS } from '../data/mycoachTiers';
 
 /**
  * /mycoach - beta tester sign-up for the MyCoach / My Caddie app.
@@ -11,14 +12,11 @@ export function MyCoachPage() {
       product="mycoach"
       eyebrow="Now in beta · Testers wanted"
       title="MyCoach / My Caddie"
-      lede="Your coach for practice and your caddie on the course, in one app. Built around the Tour Pure 90-day program, so every session has a plan."
+      lede="Your coach for practice and your caddie on the course, in one app. There are four tiers, and each one has its own coach and caddie. Built around the Tour Pure 90-day program, so every session has a plan."
       buttonLabel="Join the beta"
       featuresHeading="What's inside"
       features={[
-        {
-          title: 'Four coaches, one for every stage',
-          body: 'Que keeps the basics simple. Mason fixes ball striking at the root. Sam works the short game and putting. Dom covers the whole game. Each one answers with your progress, rounds and practice already in view.',
-        },
+        ...MYCOACH_TIERS,
         {
           title: 'The 90-day program',
           body: '31 modules across 13 weeks, from setup fundamentals to a final assessment. Every module has step-by-step instructions and a clear finish line, so you know when it is done.',
