@@ -30,7 +30,7 @@ const tourPurePrice = men ? `$${men.price.toFixed(2)}` : 'See the shop';
 const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
   {
     label: 'What it is',
-    tourPure: 'A short, weighted golf training system with feedback markings printed on its crossbar.',
+    tourPure: 'A short, weighted golf training system with feedback markings printed on its visual aid.',
     orangeWhip: 'A swing trainer with a flexible shaft and a weighted orange ball on the end.',
   },
   {
@@ -41,7 +41,7 @@ const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
   {
     label: 'How it gives feedback',
     tourPure:
-      'Visual and physical. The TOUR side of the bar reads the clubface (square, open, closed); the PURE side reads the plane (on plane, steep, flat).',
+      'Visual and physical. The TOUR side of the visual aid reads the clubface (square, open, closed); the PURE side reads the plane (on plane, steep, flat).',
     orangeWhip: 'Feel. The flexible shaft loads and unloads, so a rushed or jerky swing is felt immediately.',
   },
   {
@@ -84,11 +84,11 @@ const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
 const FAQ: { q: string; a: string }[] = [
   {
     q: 'Is Tour Pure a swing trainer like the Orange Whip?',
-    a: 'No. Tour Pure is a golf training system: you use it to build and check positions - path, plane and clubface - at controlled speed, with the answer printed on the bar. The Orange Whip is a tempo trainer you swing continuously. They train different things.',
+    a: 'No. Tour Pure is a golf training system: you use it to build and check positions - path, plane and clubface - at controlled speed, with the answer printed on the visual aid. The Orange Whip is a tempo trainer you swing continuously. They train different things.',
   },
   {
     q: 'Which is better for fixing an over-the-top swing?',
-    a: 'Tour Pure, because it shows you the plane. The PURE side of the crossbar reads on plane, steep or flat, so you can see the steep move that causes over-the-top and rehearse the delivery position that replaces it. See the Tour Pure guide for the drill.',
+    a: 'Tour Pure, because it shows you the plane. The PURE side of the visual aid reads on plane, steep or flat, so you can see the steep move that causes over-the-top and rehearse the delivery position that replaces it. See the Tour Pure guide for the drill.',
   },
   {
     q: 'Which is better for tempo?',

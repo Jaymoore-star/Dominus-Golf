@@ -264,7 +264,7 @@ export function FeelRightBandOverview({ variant = 'full' }: { variant?: 'full' |
           <ArrowRight className="w-4 h-4" />
         </Link>
         <p className="mt-10 font-sans text-xs font-semibold tracking-[0.3em] uppercase text-muted-foreground">
-          Refuse to lose, dominate the competition.
+          Refuse to Lose! Dominate.
         </p>
       </section>
     </div>

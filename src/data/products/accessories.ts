@@ -99,7 +99,7 @@ export const accessories: Product[] = [
     features: [
       'The 90-Day Transformation: A step-by-step daily calendar of drills to build permanent muscle memory',
       '"Feel vs. Real" Breakdown: Learn how to interpret feedback from your Tour Pure golf training system to fix your swing path in real-time',
-      'Progress Tracking: Dedicated sections to log your stats and watch your handicap drop',
+      'Progress Tracking: Dedicated sections to log your stats and see where your game stands',
       'Complements the Tour Pure training system',
     ],
     specs: [

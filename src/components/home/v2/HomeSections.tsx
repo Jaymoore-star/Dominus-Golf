@@ -91,6 +91,7 @@ export function SeeItReadings() {
         <p className="font-sans text-base text-neutral-600 mt-3 max-w-xl">
           Tour Pure shows your plane, path and clubface, right in your hands, on every rep.
         </p>
+        <p className="font-serif text-xl font-bold mt-4">Tour Pure is the coach in your hands.</p>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
           {READINGS.map((r) => (
             <div key={r.word} className="min-w-0">
@@ -114,15 +115,16 @@ export function SeeItReadings() {
 const SHOP_IDS: { id: string; note?: string }[] = [
   { id: 'tour-pure-men' },
   { id: 'tour-pure-pro-path-bundle-men', note: 'Tour Pure + Laser Path Trainer' },
-  { id: 'tour-pure-women' },
-  { id: 'tour-pure-jr' },
+  // Not a restock: neither has gone on sale yet (Jay, 23 Dec 2026). Drop the note when it does.
+  { id: 'tour-pure-women', note: 'Coming Q1 2027' },
+  { id: 'tour-pure-jr', note: 'Coming Q2 2027' },
 ];
 
 function stockNote(id: string, fallback?: string) {
   const p = findProduct(id);
   if (!p) return '';
   if (fallback) return fallback;
-  if (p.inStock === false) return 'Join the restock waitlist';
+  if (p.inStock === false) return 'Join the waitlist';
   if (p.preorder) return 'Pre-order';
   return 'Available now';
 }
@@ -153,6 +155,36 @@ export function ShopTourPure() {
               </Link>
             );
           })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 3b. Where are you starting? ─────────────────────────────────────── */
+// One line per golfer, wording approved by Jay 23 Dec 2026.
+const STARTS = [
+  { who: 'New to golf', line: 'Start on the green. Build out from there.', to: '/beginners' },
+  { who: 'Short on time', line: 'Train at home. No range, no net.', to: '/tour-pure-guide' },
+  { who: 'Tired of guessing', line: 'See your plane and clubface on every rep.', to: '/tour-pure-readings' },
+  { who: 'Competing', line: 'Club champions have trained with it.', to: '/product/tour-pure-men' },
+  { who: 'Women', line: 'A Tour Pure made for you. Coming Q1 2027.', to: '/waitlist?model=women' },
+  { who: 'Parents', line: 'Start them on the green. Tour Pure Jr, coming Q2 2027.', to: '/waitlist?model=jr' },
+  { who: 'Instructors', line: 'Homework your students can see.', to: '/affiliates' },
+];
+
+export function WhereStarting() {
+  return (
+    <section className="bg-[#131417] py-16 sm:py-20">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className={H2}>Where are you starting?</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
+          {STARTS.map((s) => (
+            <a key={s.who} href={s.to} className="bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0 sm:first:col-span-2">
+              <p className={`font-serif text-xl font-bold ${GOLD}`}>{s.who}</p>
+              <p className="font-sans text-base text-foreground mt-2">{s.line}</p>
+            </a>
+          ))}
         </div>
       </div>
     </section>

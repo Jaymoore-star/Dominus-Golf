@@ -232,7 +232,7 @@ export function ProductInfo({
             to={href(`/waitlist?model=${waitlistModel(product.id)}`)}
             className="block w-full py-4 font-sans font-semibold text-sm tracking-widest uppercase text-center btn-outline-dark transition-colors duration-200"
           >
-            Join the Restock Waitlist
+            Join the Waitlist
           </Link>
         )}
 

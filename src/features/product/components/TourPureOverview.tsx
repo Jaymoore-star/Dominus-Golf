@@ -14,7 +14,7 @@ const BAR_HALVES: {
     reads: 'TOUR side · The clubface',
     image: '/images/tour-pure-bar-mens__f6a96ebc.webp',
     caption: "Tour Pure Men's: TOUR · Square with OPEN, PURE · On plane with STEEP",
-    alt: "Tour Pure Men's crossbar: TOUR Square and OPEN on one half, PURE On plane and STEEP on the other",
+    alt: "Tour Pure Men's visual aid: TOUR Square and OPEN on one half, PURE On plane and STEEP on the other",
     marks: [
       { label: 'Tour · Square', meaning: 'The clubface is square.', target: true },
       { label: 'Open', meaning: 'The clubface is open.' },
@@ -26,7 +26,7 @@ const BAR_HALVES: {
     reads: 'PURE side · The swing plane',
     image: '/images/tour-pure-bar-womens__48d16289.webp',
     caption: "Tour Pure Women's: TOUR with CLOSED, PURE with FLAT",
-    alt: "Tour Pure Women's crossbar: TOUR and CLOSED on one half, PURE and FLAT on the other",
+    alt: "Tour Pure Women's visual aid: TOUR and CLOSED on one half, PURE and FLAT on the other",
     marks: [
       { label: 'Pure · On plane', meaning: 'The club is on plane.', target: true },
       { label: 'Steep', meaning: 'The swing plane is too steep.' },
@@ -196,7 +196,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
     'Extend through P8 and finish at P9.',
     'Focus on structure, balance, and repeatability rather than speed.',
     'Do not swing fast. The objective is building a repeatable impact position.',
-    'Build consistent contact and compression through proper sequencing.'
+    'Slow, controlled reps. Hold each position and check it.'
   ];
 
   return (
@@ -231,9 +231,9 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
             </div>
             <div className="space-y-4">
               <div className="flex justify-center"><Zap className="text-accent" size={24} /></div>
-              <h3 className="font-serif text-xl font-bold italic underline decoration-accent/30 underline-offset-8 decoration-2">The Promise</h3>
+              <h3 className="font-serif text-xl font-bold italic underline decoration-accent/30 underline-offset-8 decoration-2">What it shows</h3>
               <p className="font-sans text-sm text-muted-foreground leading-relaxed">
-                Designed to build a more consistent, repeatable swing with 30 minutes of practice per day - for golfers serious about developing real mechanics, better tempo, and lasting improvement on the course.
+                Your plane, path and clubface, right in your hands, on every rep.
               </p>
             </div>
           </div>
@@ -269,11 +269,11 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
           <div className="mt-16 pt-12 border-t border-white/10">
             <div className="text-center mb-10">
               <p className="font-sans text-[11px] font-semibold tracking-[0.4em] uppercase text-accent mb-4">
-                Read the Bar
+                Read the visual aid
               </p>
               <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-3">The feedback is printed on it.</h3>
               <p className="font-sans text-base text-muted-foreground max-w-2xl mx-auto">
-                Tour Pure's crossbar reads in two halves: <span className="text-foreground font-semibold">TOUR</span> for
+                Tour Pure's visual aid reads in two halves: <span className="text-foreground font-semibold">TOUR</span> for
                 the clubface and <span className="text-foreground font-semibold">PURE</span> for the swing plane.
               </p>
             </div>
