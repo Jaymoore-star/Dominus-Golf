@@ -400,7 +400,7 @@ export function MyCoachBand() {
           (Jay, 23 Dec 2026). Not cropped, not rebuilt: he asked for his image. */}
       <img
         src="/images/mycoach-jay-original__b24f4221.jpg"
-        alt="MyCoach / MyCaddie app welcome screen over a golf course: your AI coach and on-course caddie, in one app"
+        alt="MyCoach / My Caddie app welcome screen over a golf course: your AI coach and on-course caddie, in one app"
         width={924}
         height={407}
         loading="lazy"
