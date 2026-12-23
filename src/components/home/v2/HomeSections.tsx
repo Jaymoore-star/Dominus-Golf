@@ -91,6 +91,7 @@ export function SeeItReadings() {
         <p className="font-sans text-base text-neutral-600 mt-3 max-w-xl">
           Tour Pure shows your plane, path and clubface, right in your hands, on every rep.
         </p>
+        <p className="font-serif text-xl font-bold mt-4">Tour Pure is the coach in your hands.</p>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
           {READINGS.map((r) => (
             <div key={r.word} className="min-w-0">
@@ -114,15 +115,16 @@ export function SeeItReadings() {
 const SHOP_IDS: { id: string; note?: string }[] = [
   { id: 'tour-pure-men' },
   { id: 'tour-pure-pro-path-bundle-men', note: 'Tour Pure + Laser Path Trainer' },
-  { id: 'tour-pure-women' },
-  { id: 'tour-pure-jr' },
+  // Not a restock: neither has gone on sale yet (Jay, 23 Dec 2026). Drop the note when it does.
+  { id: 'tour-pure-women', note: 'Coming Q1 2027' },
+  { id: 'tour-pure-jr', note: 'Coming Q2 2027' },
 ];
 
 function stockNote(id: string, fallback?: string) {
   const p = findProduct(id);
   if (!p) return '';
   if (fallback) return fallback;
-  if (p.inStock === false) return 'Join the restock waitlist';
+  if (p.inStock === false) return 'Join the waitlist';
   if (p.preorder) return 'Pre-order';
   return 'Available now';
 }
@@ -153,6 +155,36 @@ export function ShopTourPure() {
               </Link>
             );
           })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 3b. Where are you starting? ─────────────────────────────────────── */
+// One line per golfer, wording approved by Jay 23 Dec 2026.
+const STARTS = [
+  { who: 'New to golf', line: 'Start on the green. Build out from there.', to: '/beginners' },
+  { who: 'Short on time', line: 'Train at home. No range, no net.', to: '/tour-pure-guide' },
+  { who: 'Tired of guessing', line: 'See your plane and clubface on every rep.', to: '/tour-pure-readings' },
+  { who: 'Competing', line: 'Club champions have trained with it.', to: '/product/tour-pure-men' },
+  { who: 'Women', line: 'A Tour Pure made for you. Coming Q1 2027.', to: '/waitlist?model=women' },
+  { who: 'Parents', line: 'Start them on the green. Tour Pure Jr, coming Q2 2027.', to: '/waitlist?model=jr' },
+  { who: 'Instructors', line: 'Homework your students can see.', to: '/affiliates' },
+];
+
+export function WhereStarting() {
+  return (
+    <section className="bg-[#131417] py-16 sm:py-20">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className={H2}>Where are you starting?</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
+          {STARTS.map((s) => (
+            <a key={s.who} href={s.to} className="bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0 sm:first:col-span-2">
+              <p className={`font-serif text-xl font-bold ${GOLD}`}>{s.who}</p>
+              <p className="font-sans text-base text-foreground mt-2">{s.line}</p>
+            </a>
+          ))}
         </div>
       </div>
     </section>
@@ -329,7 +361,7 @@ const CHAMPIONS = [
     quote: "My struggle before using the Tour Pure was thin shots. It really helped me control the clubface much better, which stopped me from flipping my hands through the ball. The specific change I’ve seen is consistently striking the center of the face, resulting in more distance. I would say it took about 30 reps to get the feel and start seeing the results. Now, it's a staple in my routine.",
   },
   {
-    name: 'Brent', initials: 'B', credential: '2010 Club Champion', detail: 'Ben Lomond Club',
+    name: 'Brent', initials: 'B', credential: '2010 Club Champion', detail: 'El Monte Golf Course',
     headline: 'My ball flight straightened out in one week.',
     quote: 'I was struggling with serious inconsistency using my driver and long irons. I put the Tour Pure system to work for just a single week and the results were immediate—my ball flight straightened out, and my shot dispersion got incredibly tight. This tool delivers exactly what it promises.',
   },
@@ -396,26 +428,17 @@ export function MyCoachBand() {
           Join the Beta
         </Link>
       </div>
-      {/* The app's welcome screen, full page width (Jay, 23 Dec 2026). His screenshot is
-          924px wide, so its lettering went soft when stretched: only the course photo
-          is stretched, and the same words are live text on top. */}
-      <div className="relative">
-        <img
-          src="/images/mycoach-course-wide__4e995689.webp"
-          {...responsiveImage('/images/mycoach-course-wide__4e995689.webp', '(min-width: 640px) 100vw, 960px')}
-          alt=""
-          loading="lazy"
-          decoding="async"
-          className="w-full h-[420px] sm:h-[520px] object-cover object-bottom block"
-        />
-        <div className="absolute inset-x-0 bottom-0 px-4 pb-10 sm:pb-12 text-center font-serif text-white">
-          <p className="text-xs sm:text-base font-bold tracking-[0.18em] text-[#FFD02F]">DOMINUS GOLF · ELITE ACADEMY</p>
-          <p className="text-[9vw] sm:text-6xl lg:text-7xl font-bold leading-tight mt-3 sm:mt-5">
-            MyCoach / <span className="text-[#FFD02F]">MyCaddie</span>
-          </p>
-          <p className="text-base sm:text-xl lg:text-2xl mt-3 sm:mt-5">Your AI coach and on-course caddie, in one app.</p>
-        </div>
-      </div>
+      {/* Jay's own picture of the app, whole and untouched, across the full page
+          (Jay, 23 Dec 2026). Not cropped, not rebuilt: he asked for his image. */}
+      <img
+        src="/images/mycoach-jay-original__b24f4221.jpg"
+        alt="MyCoach / My Caddie app welcome screen over a golf course: your AI coach and on-course caddie, in one app"
+        width={924}
+        height={407}
+        loading="lazy"
+        decoding="async"
+        className="w-full h-auto block"
+      />
     </section>
   );
 }

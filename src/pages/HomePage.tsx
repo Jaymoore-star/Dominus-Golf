@@ -5,6 +5,7 @@ import {
   HeroRange,
   SeeItReadings,
   ShopTourPure,
+  WhereStarting,
   TruImpactBand,
   ShortGameBand,
   TaughtBackwards,
@@ -28,6 +29,7 @@ export function HomePage() {
         <HeroRange />
         <SeeItReadings />
         <ShopTourPure />
+        <WhereStarting />
         <TruImpactBand />
         <ShortGameBand />
         <TaughtBackwards />

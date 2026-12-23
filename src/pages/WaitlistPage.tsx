@@ -42,13 +42,13 @@ export function WaitlistPage() {
       <section className="band-dark bg-muted py-20 sm:py-28 border-b border-border">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="font-sans text-[11px] font-semibold tracking-[0.35em] uppercase text-accent mb-5">
-            Restock waitlist
+            Tour Pure waitlist
           </p>
-          <h1 className="font-serif text-4xl sm:text-6xl font-bold text-foreground leading-[1.08] mb-6">
-            Be first when Tour Pure is back.
+          <h1 className="font-serif text-3xl sm:text-4xl font-bold text-foreground leading-[1.08] mb-6">
+            Be first when yours is ready.
           </h1>
           <p className="font-sans text-lg text-muted-foreground leading-relaxed mb-10 max-w-2xl">
-            The next run is being planned now. Pick your model and leave your email. You'll hear from us
+            Women's is coming Q1 2027. Jr is coming Q2 2027. Pick your model and leave your email. You'll hear from us
             the moment it's ready to ship, before anyone else.
           </p>
 
@@ -84,7 +84,7 @@ export function WaitlistPage() {
               key={model.id}
               product={model.id}
               buttonLabel="Join the waitlist"
-              successMessage={`You're on the ${model.label} Tour Pure waitlist. We'll email you as soon as it's back.`}
+              successMessage={`You're on the ${model.label} Tour Pure waitlist. We'll email you as soon as it's ready.`}
             />
           </div>
         </div>
@@ -97,7 +97,7 @@ export function WaitlistPage() {
             <div className="w-10 h-px bg-accent mb-5" aria-hidden="true" />
             <h3 className="font-serif text-xl font-bold text-foreground mb-3">See what's wrong</h3>
             <p className="font-sans text-base text-muted-foreground leading-relaxed">
-              The visual aids on the bar read Open or Closed and Steep or Flat on every rep, so you know what to
+              The visual aid reads Open or Closed and Steep or Flat on every rep, so you know what to
               fix instead of guessing.
             </p>
           </div>

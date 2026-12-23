@@ -41,7 +41,7 @@ const footerLinks = {
     { label: 'Training for Beginners', href: '/beginners' },
     { label: 'Tour Pure vs Orange Whip', href: '/tour-pure-vs-orange-whip' },
     { label: 'Blog', href: '/blog' },
-    { label: 'Tour Pure Restock Waitlist', href: '/waitlist' },
+    { label: 'Tour Pure Waitlist', href: '/waitlist' },
     { label: 'MyCoach / My Caddie (Beta)', href: '/mycoach' },
     { label: 'TruImpact (Coming Soon)', href: '/truimpact' },
   ],

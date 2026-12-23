@@ -33,8 +33,8 @@ export const FAQS: Faq[] = [
     id: 'which-model',
     question: "Which model is right for me: Men's, Women's or Jr?",
     answer:
-      "Choose by the weight you can swing under control, not by the name on the label. Men's is 3.8 lbs and 18 in, Women's is 2.9 lbs and 16 in, and Jr is 1.8 lbs and 12 in. Many older men prefer the lighter Women's model, and many older women prefer the Jr. If the model you want shows Sold Out, join the restock waitlist and we will email you when it is back.",
-    link: { label: 'Join the restock waitlist', to: '/waitlist' },
+      "Choose by the weight you can swing under control, not by the name on the label. Men's is 3.8 lbs and 18 in, Women's is 2.9 lbs and 16 in, and Jr is 1.8 lbs and 12 in. Many older men prefer the lighter Women's model, and many older women prefer the Jr. Women's is coming Q1 2027 and Jr Q2 2027. Join the waitlist and we will email you when yours is ready.",
+    link: { label: 'Join the waitlist', to: '/waitlist' },
     onProductPage: true,
   },
   {
@@ -47,9 +47,9 @@ export const FAQS: Faq[] = [
   },
   {
     id: 'crossbar',
-    question: 'What does the crossbar show me?',
+    question: 'What does the visual aid show me?',
     answer:
-      'The crossbar shows you on every rep. TOUR reads the clubface: square, open or closed. PURE reads the swing plane: on plane, steep or flat.',
+      'The visual aid shows you on every rep. TOUR reads the clubface: square, open or closed. PURE reads the swing plane: on plane, steep or flat.',
     onProductPage: true,
   },
   {

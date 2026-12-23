@@ -4,33 +4,18 @@ import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
 import { YouTubeCta } from '../components/YouTubeCta';
 
+// Wording approved by Jay, 23 Dec 2026: green first, then back to the tee.
 const steps = [
-  {
-    number: '01',
-    title: 'Start with the Fundamentals',
-    body: `Before you think about distance, think about control. The biggest mistake beginners make is trying to swing hard. Slow, controlled repetitions with the Tour Pure system build the muscle memory that creates a repeatable, consistent swing.`,
-  },
-  {
-    number: '02',
-    title: 'Train Swing Path First',
-    body: `Your swing path determines everything - ball flight, spin, and direction. Tour Pure shows you where you are on every rep: TOUR on the crossbar reads the clubface (square, open, closed) and PURE reads the swing plane (on plane, steep, flat). Train 10-15 minutes daily at 50-60% swing speed until it reads on plane, then feel the weight hold you there.`,
-  },
-  {
-    number: '03',
-    title: 'Build Tempo, Not Power',
-    body: `Power is a by-product of tempo. Tempo is the rhythm of your swing - the pace from takeaway to follow-through. Golfers who prioritize tempo over power consistently outperform those who try to muscle the ball. Use Tour Pure to develop a smooth, rhythmic motion.`,
-  },
-  {
-    number: '04',
-    title: 'Take Your Training Further',
-    body: `Once your swing path and tempo feel consistent, start integrating advanced feedback-based drills. Move beyond the basics and start focusing on specific performance outcomes to build a swing that lasts.`,
-  },
+  { number: '01', title: 'Putt', body: 'The shortest motion in golf. Learn to repeat it first.' },
+  { number: '02', title: 'Chip', body: 'The same idea, a little longer.' },
+  { number: '03', title: 'Build the swing on the clock', body: 'One position at a time, slowly.' },
+  { number: '04', title: 'Full swing', body: 'Now take it back to the tee.' },
 ];
 
 const myths = [
   {
     myth: '"I need to swing harder to hit farther."',
-    truth: 'Speed comes from proper sequencing and centrifugal force - not brute strength. Train the path first.',
+    truth: 'Slow is the point. Tour Pure is made for slow, controlled reps, so you can see what the club is doing.',
   },
   {
     myth: '"Standard range lessons will fix my game."',
@@ -42,7 +27,7 @@ const myths = [
   },
   {
     myth: '"I need expensive equipment to improve."',
-    truth: 'A $59.99 Tour Pure system and 30 minutes of practice a day will do more for your game than a $500 driver.',
+    truth: 'A new driver can\'t show you your swing. Tour Pure shows your plane and clubface on every rep.',
   },
 ];
 
@@ -55,13 +40,13 @@ export function BeginnersPage() {
       <section className="bg-muted py-24 px-4">
         <div className="max-w-3xl mx-auto text-center">
           <p className="font-sans text-[11px] font-semibold tracking-[0.35em] uppercase text-accent mb-4">
-            New to Golf
+            Golf Training for Beginners
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl font-bold text-foreground leading-tight mb-6">
-            Golf Training for Beginners:<br />Where to Start
+            New to golf?<br />Start on the green.
           </h1>
           <p className="font-sans text-base text-muted-foreground leading-relaxed max-w-xl mx-auto">
-            You don't need to spend thousands to get better. You need the right system, the right fundamentals, and 30 minutes of practice a day.
+            Most beginners get sent to the range to work on their swing. That's backwards. Start with the shortest stroke and work back to the tee.
           </p>
         </div>
       </section>
@@ -152,7 +137,7 @@ export function BeginnersPage() {
             Your First Step Starts Here
           </h2>
           <p className="font-sans text-sm text-muted-foreground leading-relaxed mb-10 max-w-md mx-auto">
-            Pick up the Tour Pure Men's or Women's golf training system and start building the swing that holds up when it counts.
+            Tour Pure Men's is available now. Women's is coming Q1 2027.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
@@ -163,11 +148,10 @@ export function BeginnersPage() {
               Shop Tour Pure Men
             </Link>
             <Link
-              to="/product/$id"
-              params={{ id: 'tour-pure-women' }}
+              to="/waitlist"
               className="inline-block font-sans font-semibold text-xs tracking-widest uppercase px-10 py-4 border border-border text-muted-foreground hover:border-foreground hover:text-foreground transition-colors duration-200"
             >
-              Shop Tour Pure Women
+              Tour Pure Women waitlist
             </Link>
           </div>
 

@@ -61,7 +61,7 @@ export const PAGE_SEO = {
   '/about': {
     title: 'About Dominus Golf',
     description:
-      'How the Tour Pure system redefines practice - and why Dominus Golf builds training equipment rather than another set of clubs.',
+      'Golf is taught backwards. Since 2011 Dominus Golf has trained golfers from the green back to the tee. Veteran-owned, Florence, Arizona.',
     breadcrumb: [{ name: 'About', path: '/about' }],
   },
   '/about/team': {
@@ -104,7 +104,7 @@ export const PAGE_SEO = {
   '/beginners': {
     title: 'Golf Training Aids for Beginners',
     description:
-      'New to golf? What to practise first, how to build a swing that repeats, and which training aid actually helps a beginner improve.',
+      'New to golf? Start on the green. Putt, chip, build the swing on the clock, then take it back to the tee.',
     /* No /guides index exists, so the guides sit directly under Home rather
        than inventing a parent that returns a 404. */
     breadcrumb: [{ name: 'Training for Beginners', path: '/beginners' }],
@@ -134,10 +134,10 @@ export const PAGE_SEO = {
     breadcrumb: [{ name: 'Blog', path: '/blog' }],
   },
   '/waitlist': {
-    title: 'Tour Pure Restock Waitlist - Golf Training System',
+    title: 'Tour Pure Waitlist - Golf Training System',
     description:
-      "Tour Pure Women's and Junior are coming back. Join the restock waitlist for your golf training system and be first to know when it ships.",
-    breadcrumb: [{ name: 'Restock Waitlist', path: '/waitlist' }],
+      "Tour Pure Women's is coming Q1 2027 and Tour Pure Jr Q2 2027. Join the waitlist and be first to know when yours is ready.",
+    breadcrumb: [{ name: 'Waitlist', path: '/waitlist' }],
   },
   '/mycoach': {
     title: 'MyCoach / My Caddie Golf App - Join the Beta',
@@ -275,7 +275,7 @@ export const PAGE_SEO = {
   '/faq': {
     title: 'Frequently Asked Questions',
     description:
-      "Answers about Tour Pure: which model to choose, how much space you need, the crossbar, the Laser Path Trainer, shipping and returns.",
+      "Answers about Tour Pure: which model to choose, how much space you need, the visual aid, the Laser Path Trainer, shipping and returns.",
     breadcrumb: [{ name: 'FAQ', path: '/faq' }],
   },
   '/safety-disclaimer': {
@@ -385,7 +385,7 @@ export const SHOP_CATEGORIES = {
       // space rule to a 4 x 4 ft clear area, indoors or out.)
       'Tour Pure is a 5-in-1 golf training system that also teaches swing path, plane and clubface position. Shop the models and Pro Path laser bundles.',
     intro:
-      "Tour Pure is a weighted, 5-in-1 golf training system: putting, full swing, chipping, weighted system and molded grip training. It also teaches swing path, swing plane and clubface position, and its crossbar gives immediate feedback on every rep. It comes in three sizes: Men's (3.8 lbs, 18 in), Women's (2.9 lbs, 16 in) and Junior (1.8 lbs, 12 in), which builds balance and sequencing without overwhelming weight. The Pro Path bundles pair each Tour Pure with the Laser Path Trainer, which screws into the grip and shows your path on the mat as you swing. Every Tour Pure and bundle includes the 90-day Ultimate Guide PDF.",
+      "Tour Pure is a weighted, 5-in-1 golf training system: putting, full swing, chipping, weighted system and molded grip training. It also teaches swing path, swing plane and clubface position, and its visual aid gives immediate feedback on every rep. It comes in three sizes: Men's (3.8 lbs, 18 in), Women's (2.9 lbs, 16 in) and Junior (1.8 lbs, 12 in). The Pro Path bundles pair each Tour Pure with the Laser Path Trainer, which screws into the grip and shows your path on the mat as you swing. Every Tour Pure and bundle includes the 90-day Ultimate Guide PDF.",
   },
   apparel: {
     label: 'Dominus Golf Apparel',
