@@ -415,13 +415,32 @@ export function ChampionsCompact() {
 }
 
 /* ─── 9. MyCoach / My Caddie ──────────────────────────────────────────── */
+// What the app does, in the same words /mycoach uses.
+const MYCOACH_DOES = [
+  { title: 'Coaches your practice', body: 'Four AI coaches cover the basics, ball striking, the short game and the whole game.' },
+  { title: 'Gives you a plan', body: 'The 90-day program, one module at a time, with steps to follow and a clear finish line.' },
+  { title: 'Caddies your short game', body: 'Enter the distance, lie and conditions. Get the club, swing length, landing spot and roll.' },
+  { title: 'Tracks your rounds', body: 'Log your practice and your rounds, and see where you are losing shots.' },
+];
+
 export function MyCoachBand() {
   return (
     <section className="bg-[#131417]">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <p className={EYEBROW}>MyCoach / My Caddie · Beta</p>
         <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
-        <p className="font-sans text-base text-muted-foreground mt-3 mb-5">
+        <p className="font-sans text-base text-foreground mt-3 max-w-2xl">
+          MyCoach / My Caddie is your coach for practice and your caddie on the course, in one app.
+        </p>
+        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-8 mb-8">
+          {MYCOACH_DOES.map((d) => (
+            <li key={d.title} className="border-t border-accent/50 pt-4">
+              <p className="font-sans text-base font-semibold text-foreground mb-1">{d.title}</p>
+              <p className="font-sans text-sm text-muted-foreground leading-relaxed">{d.body}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="font-sans text-base text-muted-foreground mb-5">
           We&rsquo;re looking for beta testers. Be one of the first golfers in.
         </p>
         <Link to="/mycoach" className="inline-flex items-center rounded-full bg-accent text-neutral-900 px-6 py-3 font-sans text-base font-bold hover:opacity-90 transition-opacity">
@@ -445,8 +464,9 @@ export function MyCoachBand() {
 
 /* ─── 10. Wear it ─────────────────────────────────────────────────────── */
 const TEES = [
-  { id: 'dominus-tee-wordmark-white', label: "Men's Tees", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
-  { id: 'dominus-womens-tee-black-icon', label: "Women's Tees", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
+  { id: 'dominus-tee-wordmark-white', label: "Men's Tees, White", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
+  { id: 'dominus-womens-tee-black-icon', label: "Women's Tees, Black", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
+  { id: 'dominus-womens-tee-white-icon', label: "Women's Tees, White", img: '/images/tee-womens-white-icon-clean__20ed0a66.webp' },
 ];
 
 export function WearIt() {
@@ -459,13 +479,13 @@ export function WearIt() {
             Shop all apparel
           </Link>
         </div>
-        <div className="grid grid-cols-2 gap-4 mt-8 max-w-3xl">
+        <div className="grid grid-cols-3 gap-3 sm:gap-4 mt-8">
           {TEES.map((t) => (
             <Link key={t.id} to="/product/$id" params={{ id: t.id }} className="group min-w-0">
               <div className="bg-white aspect-square overflow-hidden">
                 <img src={t.img} alt={t.label} loading="lazy" decoding="async" className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform" />
               </div>
-              <p className="font-sans text-base font-semibold text-foreground mt-3">{t.label}</p>
+              <p className="font-sans text-sm sm:text-base font-semibold text-foreground mt-3">{t.label}</p>
             </Link>
           ))}
         </div>
