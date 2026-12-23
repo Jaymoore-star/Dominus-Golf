@@ -35,7 +35,8 @@ function findProduct(id: string) {
 
 /* ─── 1. Hero ─────────────────────────────────────────────────────────── */
 export function HeroRange() {
-  const photo = '/images/tour-pure-on-range__8a0a2aaa.webp';
+  // Copy of the range photo with the creases in Tour Pure's white wrap smoothed out.
+  const photo = '/images/tour-pure-on-range-clean__79d980ed.webp';
   return (
     <section className="relative bg-black">
       <img
@@ -230,17 +231,19 @@ export function TaughtBackwards() {
 export function SeeFeelRepeat() {
   const photo = '/images/swing-sequence-poster.webp';
   return (
-    <section className="relative bg-[#08090A]">
+    <section className="relative bg-[#050505]">
       <img
         src={photo}
         {...responsiveImage(photo, '100vw')}
         alt="Golf swing sequence shown as a circle of club positions"
         loading="lazy"
         decoding="async"
-        className={BAND}
-        style={{ objectPosition: '30% center' }}
+        /* Desktop: the whole photo (head included) sits on the left of the black
+           band, with the words just to its right. Phones: anchored to the top so the
+           head is never cut off, golfer left of centre so the words don't cover him. */
+        className={`${BAND} object-[78%_top] sm:object-contain sm:object-left`}
       />
-      <div className="absolute inset-y-0 right-0 w-1/2 sm:w-[38%] flex flex-col justify-center items-end text-right px-4 sm:px-12 bg-gradient-to-r from-transparent via-[#08090A]/90 to-[#08090A]">
+      <div className="absolute inset-y-0 left-[58%] sm:left-[57%] right-0 flex flex-col justify-center items-start text-left px-2 sm:px-6" style={{ textShadow: '0 2px 12px rgba(0,0,0,0.9)' }}>
         <p className={`${H2} text-white`}>See it.</p>
         <p className={`${H2} text-white`}>Feel it.</p>
         <p className={`${H2} ${GOLD}`}>Repeat it.</p>
