@@ -196,7 +196,7 @@ export function TruImpactBand() {
   return (
     <section className="bg-[#08090A]">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
-        <p className={EYEBROW}>TruImpact · Coming soon</p>
+        <p className={EYEBROW}>TruImpact · Patent pending · Coming soon</p>
         <h2 className={H2}>Each club meets the ball in a different spot.</h2>
         <p className={`font-serif text-lg font-semibold mt-3 ${GOLD}`}>
           TruImpact points to it for each group of clubs, driver to wedges.
