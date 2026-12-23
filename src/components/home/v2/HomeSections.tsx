@@ -396,26 +396,17 @@ export function MyCoachBand() {
           Join the Beta
         </Link>
       </div>
-      {/* The app's welcome screen, full page width (Jay, 23 Dec 2026). His screenshot is
-          924px wide, so its lettering went soft when stretched: only the course photo
-          is stretched, and the same words are live text on top. */}
-      <div className="relative">
-        <img
-          src="/images/mycoach-course-wide__4e995689.webp"
-          {...responsiveImage('/images/mycoach-course-wide__4e995689.webp', '(min-width: 640px) 100vw, 960px')}
-          alt=""
-          loading="lazy"
-          decoding="async"
-          className="w-full h-[420px] sm:h-[520px] object-cover object-bottom block"
-        />
-        <div className="absolute inset-x-0 bottom-0 px-4 pb-10 sm:pb-12 text-center font-serif text-white">
-          <p className="text-xs sm:text-base font-bold tracking-[0.18em] text-[#FFD02F]">DOMINUS GOLF · ELITE ACADEMY</p>
-          <p className="text-[9vw] sm:text-6xl lg:text-7xl font-bold leading-tight mt-3 sm:mt-5">
-            MyCoach / <span className="text-[#FFD02F]">MyCaddie</span>
-          </p>
-          <p className="text-base sm:text-xl lg:text-2xl mt-3 sm:mt-5">Your AI coach and on-course caddie, in one app.</p>
-        </div>
-      </div>
+      {/* Jay's own picture of the app, whole and untouched, across the full page
+          (Jay, 23 Dec 2026). Not cropped, not rebuilt: he asked for his image. */}
+      <img
+        src="/images/mycoach-jay-original__b24f4221.jpg"
+        alt="MyCoach / MyCaddie app welcome screen over a golf course: your AI coach and on-course caddie, in one app"
+        width={924}
+        height={407}
+        loading="lazy"
+        decoding="async"
+        className="w-full h-auto block"
+      />
     </section>
   );
 }
