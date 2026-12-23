@@ -1,0 +1,392 @@
+import { Link } from '@tanstack/react-router';
+import { products } from '../../../data/products';
+import { responsiveImage } from '../../../lib/responsiveImage';
+
+/*
+ * Homepage, rebuilt from the approved design (Jay, 22 Dec 2026 - the
+ * "Dominus Golf homepage rework" canvas). Rules that came out of the review:
+ *
+ *  - Headings are one calm size everywhere (text-3xl, sentence case, no
+ *    all-caps) - Jay asked twice for nothing that "yells".
+ *  - Every section puts its heading ABOVE its picture, the way the live site
+ *    always has.
+ *  - A button on every second section, not every section.
+ *  - Big picture sections share one height (~the hero) so the page reads evenly.
+ *  - No prices on the homepage; they live on product pages.
+ *  - No claims: copy says what Tour Pure shows, never a promised result.
+ *  - No photos with another company's brand name in them (the two tee photos
+ *    here are copies with the neck label / watermark removed).
+ *
+ * Everything is static (no Framer Motion): the prerenderer bakes
+ * `initial={{ opacity: 0 }}` in as invisible text, and most of this is near
+ * the fold.
+ */
+
+const GOLD = 'text-accent';
+const H2 = 'font-serif text-3xl font-bold leading-tight';
+const EYEBROW = 'font-sans text-xs font-semibold tracking-[0.2em] uppercase text-accent mb-3';
+const BUTTON =
+  'inline-flex items-center rounded-full bg-primary text-primary-foreground px-6 py-3 font-sans text-base font-semibold hover:opacity-90 transition-opacity';
+const BAND = 'w-full h-[420px] sm:h-[520px] object-cover block';
+
+function findProduct(id: string) {
+  return products.find((p) => p.id === id);
+}
+
+/* ─── 1. Hero ─────────────────────────────────────────────────────────── */
+export function HeroRange() {
+  const photo = '/images/tour-pure-on-range__8a0a2aaa.webp';
+  return (
+    <section className="relative bg-black">
+      <img
+        src={photo}
+        {...responsiveImage(photo, '100vw')}
+        alt="Tour Pure lying on the range grass beside a ball and a basket of balls"
+        fetchPriority="high"
+        decoding="async"
+        className="w-full h-[480px] sm:h-[600px] lg:h-[680px] object-cover"
+        style={{ objectPosition: 'center 60%' }}
+      />
+      <div
+        className="absolute inset-0"
+        style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 38%, rgba(0,0,0,0) 70%)' }}
+      />
+      <div className="absolute inset-x-0 bottom-0 max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
+        {/* The page's only H1 (positioning line, Jay 12 Dec 2026; docs/SEO.md §3f). */}
+        <h1 className="font-sans text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-white/80 mb-4 max-w-2xl">
+          Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position
+        </h1>
+        <p className={`${H2} text-white`}>
+          Hours on the range.
+          <br />
+          Same miss on the course.
+        </p>
+        <p className="font-sans text-base text-white/85 mt-3 mb-6">
+          Every bucket, the same question. What did I just do?
+        </p>
+        <Link to="/tour-pure-readings" className={BUTTON}>
+          See yours
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 2. See it - the four readings ───────────────────────────────────── */
+const READINGS = [
+  { word: 'Open', img: '/images/reading-open__edafcd25.webp', means: 'TOUR side: the clubface is open.' },
+  { word: 'Closed', img: '/images/reading-closed__8521a3c5.webp', means: 'TOUR side: the clubface is closed.' },
+  { word: 'Steep', img: '/images/reading-steep__653953e4.webp', means: 'PURE side: the swing plane is too steep.' },
+  { word: 'Flat', img: '/images/reading-flat__ed12c411.webp', means: 'PURE side: the swing plane is too flat.' },
+];
+
+export function SeeItReadings() {
+  return (
+    <section className="bg-white text-neutral-900 py-16 sm:py-20">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className={H2}>See it.</h2>
+        <p className="font-sans text-base text-neutral-600 mt-3 max-w-xl">
+          Tour Pure shows your plane, path and clubface, right in your hands, on every rep.
+        </p>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+          {READINGS.map((r) => (
+            <div key={r.word} className="min-w-0">
+              <img src={r.img} alt={`Tour Pure showing ${r.word.toUpperCase()}`} loading="lazy" decoding="async" className="w-full aspect-square object-cover" />
+              <p className="font-serif text-xl font-bold mt-4">{r.word}</p>
+              <p className="font-sans text-sm text-neutral-600 mt-1">{r.means}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-8">
+          <Link to="/tour-pure-readings" className="font-sans text-base font-bold underline underline-offset-4 text-neutral-900">
+            What each reading means, and what went wrong &rarr;
+          </Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 3. Shop Tour Pure ───────────────────────────────────────────────── */
+const SHOP_IDS: { id: string; note?: string }[] = [
+  { id: 'tour-pure-men' },
+  { id: 'tour-pure-pro-path-bundle-men', note: 'Tour Pure + Laser Path Trainer' },
+  { id: 'tour-pure-women' },
+  { id: 'tour-pure-jr' },
+];
+
+function stockNote(id: string, fallback?: string) {
+  const p = findProduct(id);
+  if (!p) return '';
+  if (fallback) return fallback;
+  if (p.inStock === false) return 'Join the restock waitlist';
+  if (p.preorder) return 'Pre-order';
+  return 'Available now';
+}
+
+export function ShopTourPure() {
+  return (
+    <section id="training" className="bg-background py-14 sm:py-16">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className={H2}>Shop Tour Pure</h2>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+          {SHOP_IDS.map(({ id, note }) => {
+            const p = findProduct(id);
+            if (!p) return null;
+            return (
+              <Link key={id} to="/product/$id" params={{ id }} className="group min-w-0">
+                <div className="bg-white aspect-square overflow-hidden">
+                  <img
+                    src={p.image}
+                    {...responsiveImage(p.image, '(min-width: 1024px) 25vw, 50vw')}
+                    alt={p.name}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform"
+                  />
+                </div>
+                <p className="font-sans text-base font-semibold text-foreground mt-3 truncate">{p.name}</p>
+                <p className="font-sans text-sm text-muted-foreground">{stockNote(id, note)}</p>
+              </Link>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 4. TruImpact ────────────────────────────────────────────────────── */
+export function TruImpactBand() {
+  return (
+    <section className="bg-[#08090A]">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+        <p className={EYEBROW}>TruImpact · Coming soon</p>
+        <h2 className={H2}>Each club meets the ball in a different spot.</h2>
+        <p className={`font-serif text-lg font-semibold mt-3 ${GOLD}`}>
+          TruImpact points to it for each group of clubs, driver to wedges.
+        </p>
+      </div>
+      <img
+        src="/images/truimpact-lineup__6ee1ccce.webp"
+        alt="Four TruImpact trainers on club shafts: PW, mid irons, long irons and driver"
+        loading="lazy"
+        decoding="async"
+        className="w-full h-auto sm:h-[520px] object-contain bg-[#1A1A1A] block"
+      />
+    </section>
+  );
+}
+
+/* ─── 5. Short game trainer ───────────────────────────────────────────── */
+export function ShortGameBand() {
+  return (
+    <section className="bg-[#0E0F11]">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
+        <div className="min-w-0">
+          <p className={EYEBROW}>TruImpact Short Game Trainer · Coming soon</p>
+          <h2 className={H2}>One trainer for putting and chipping.</h2>
+          <p className="font-sans text-base text-muted-foreground mt-3">Clips on 8 inches below the grip.</p>
+        </div>
+        <Link to="/truimpact" className={`${BUTTON} self-start sm:self-auto`}>
+          Get Notified
+        </Link>
+      </div>
+      <img
+        src="/images/truimpact-short-game-left-on-right__1125c1a0.webp"
+        {...responsiveImage('/images/truimpact-short-game-left-on-right__1125c1a0.webp', '100vw')}
+        alt="Three photos of the short game trainer on a putter: the logo line aimed left of the pin, on the pin, and right of the pin"
+        loading="lazy"
+        decoding="async"
+        className="w-full h-auto sm:h-[520px] object-contain bg-[#0E0F11] block"
+      />
+    </section>
+  );
+}
+
+/* ─── 6. Golf is taught backwards ─────────────────────────────────────── */
+export function TaughtBackwards() {
+  const photo = '/images/tour-pure-putting-green__2d8e79cf.webp';
+  return (
+    <section className="bg-[#08090A]">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+        <h2 className={H2}>Golf is taught backwards.</h2>
+        <p className="font-sans text-base text-muted-foreground mt-3">Start on the green. Work back to the tee.</p>
+      </div>
+      <img
+        src={photo}
+        {...responsiveImage(photo, '100vw')}
+        alt="Tour Pure lying on a putting green below the pin"
+        loading="lazy"
+        decoding="async"
+        className={BAND}
+        style={{ objectPosition: 'center 88%' }}
+      />
+    </section>
+  );
+}
+
+/* ─── 7. See it. Feel it. Repeat it. ──────────────────────────────────── */
+export function SeeFeelRepeat() {
+  const photo = '/images/swing-sequence-poster.webp';
+  return (
+    <section className="relative bg-[#08090A]">
+      <img
+        src={photo}
+        {...responsiveImage(photo, '100vw')}
+        alt="Golf swing sequence shown as a circle of club positions"
+        loading="lazy"
+        decoding="async"
+        className={BAND}
+        style={{ objectPosition: '30% center' }}
+      />
+      <div className="absolute inset-y-0 right-0 w-1/2 sm:w-[38%] flex flex-col justify-center items-end text-right px-4 sm:px-12 bg-gradient-to-r from-transparent via-[#08090A]/90 to-[#08090A]">
+        <p className={`${H2} text-white`}>See it.</p>
+        <p className={`${H2} text-white`}>Feel it.</p>
+        <p className={`${H2} ${GOLD}`}>Repeat it.</p>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 8. Where champions train ────────────────────────────────────────── */
+/* Quotes are the players' own words exactly as on the live site (do not edit;
+   see the header of home/new/ChampionsSection.tsx). Name first, so it is clear
+   whose statement it is; the full statement sits in a <details>, which keeps
+   the text in the prerendered HTML for crawlers. */
+const CHAMPIONS = [
+  {
+    name: 'Derek K.', initials: 'DK', credential: '8-Time Club Champion',
+    detail: '5x Riverside Golf Course · 3x The Bluff Golf Course',
+    headline: 'The change was immediate. After two sessions, I was dialed in.',
+    quote: "Before using the Tour Pure, my primary miss was a high slice off the toe. Once I started training with it, I was able to find a much more comfortable, relaxed grip and just let the clubface do the work. Now, I'm hitting it straighter and on plane. The Tour Pure has actually allowed me to shape my shots—draw or fade—at will. The change was immediate, but after just two sessions, I was completely dialed in. I now use it before every single practice session and tournament.",
+  },
+  {
+    name: 'Nate N.', initials: 'NN', credential: '7-Time Club Champion',
+    detail: '4x Logan River · 2x Glen Eagle · 1x Birch Creek',
+    headline: 'It took about 30 reps to get the feel and start seeing results.',
+    quote: "My struggle before using the Tour Pure was thin shots. It really helped me control the clubface much better, which stopped me from flipping my hands through the ball. The specific change I’ve seen is consistently striking the center of the face, resulting in more distance. I would say it took about 30 reps to get the feel and start seeing the results. Now, it's a staple in my routine.",
+  },
+  {
+    name: 'Brent', initials: 'B', credential: '2010 Club Champion', detail: 'Ben Lomond Club',
+    headline: 'My ball flight straightened out in one week.',
+    quote: 'I was struggling with serious inconsistency using my driver and long irons. I put the Tour Pure system to work for just a single week and the results were immediate—my ball flight straightened out, and my shot dispersion got incredibly tight. This tool delivers exactly what it promises.',
+  },
+];
+
+export function ChampionsCompact() {
+  return (
+    <section id="champions" aria-labelledby="champions-heading" className="bg-[#0E0F11] py-10 sm:py-12">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 id="champions-heading" className={`${H2} text-center mb-6`}>
+          Where <span className={GOLD}>champions train.</span>
+        </h2>
+        <div className="grid grid-cols-1 lg:grid-cols-3 bg-card border border-white/10 rounded-lg">
+          {CHAMPIONS.map((c, i) => (
+            <figure key={c.name} className={`m-0 p-5 flex flex-col ${i < 2 ? 'lg:border-r border-b lg:border-b-0 border-white/10' : ''}`}>
+              <figcaption className="flex items-start gap-4 pb-3 mb-3 border-b border-white/10">
+                <span aria-hidden="true" className="w-11 h-11 rounded-full border border-accent/60 flex items-center justify-center font-serif font-bold text-accent shrink-0">
+                  {c.initials}
+                </span>
+                <span className="min-w-0">
+                  <span className="block font-sans font-bold text-foreground">{c.name}</span>
+                  <span className={`block font-sans text-sm font-semibold ${GOLD}`}>{c.credential}</span>
+                  <span className="block font-sans text-sm text-muted-foreground">{c.detail}</span>
+                </span>
+              </figcaption>
+              <p className={`font-serif italic font-bold text-base leading-snug mb-3 ${GOLD}`}>{c.headline}</p>
+              <details className="font-sans text-sm text-muted-foreground">
+                <summary className="cursor-pointer text-foreground font-semibold">Read his statement</summary>
+                <blockquote className="mt-2 leading-relaxed">
+                  <p>&ldquo;{c.quote}&rdquo;</p>
+                </blockquote>
+              </details>
+            </figure>
+          ))}
+        </div>
+        <aside aria-label="In memory of Ruben Escobedo" className="mt-1 bg-card border border-white/10 rounded-lg px-5 py-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 font-sans text-sm text-muted-foreground">
+          <span className="text-[11px] tracking-[0.24em] font-bold uppercase text-accent">In Memory</span>
+          <span className="font-serif font-bold text-base text-foreground">Ruben Escobedo</span>
+          <span className={`font-semibold ${GOLD}`}>2x Club Champion · Glen Eagle Senior Men&rsquo;s Division</span>
+          <span>Ruben helped us build Tour Pure. His work is part of every Tour Pure we make, and we remember him with gratitude.</span>
+        </aside>
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
+          <p className={`font-serif text-xl font-bold ${GOLD}`}>Are you next?</p>
+          <Link to="/shop/$category" params={{ category: 'training-system' }} className={BUTTON}>
+            Shop Tour Pure
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 9. MyCoach / My Caddie ──────────────────────────────────────────── */
+export function MyCoachBand() {
+  return (
+    <section className="bg-[#131417]">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+        <p className={EYEBROW}>MyCoach / My Caddie · Beta</p>
+        <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
+        <p className="font-sans text-base text-muted-foreground mt-3 mb-5">
+          We&rsquo;re looking for beta testers. Be one of the first golfers in.
+        </p>
+        <Link to="/mycoach" className="inline-flex items-center rounded-full bg-accent text-neutral-900 px-6 py-3 font-sans text-base font-bold hover:opacity-90 transition-opacity">
+          Join the Beta
+        </Link>
+      </div>
+      <img
+        src="/images/mycoach-welcome-screen__a7c45b7c.webp"
+        alt="MyCoach / My Caddie app welcome screen over a golf course"
+        loading="lazy"
+        decoding="async"
+        className="w-full h-auto sm:h-[520px] object-cover block"
+        style={{ objectPosition: 'center 100%' }}
+      />
+    </section>
+  );
+}
+
+/* ─── 10. Wear it ─────────────────────────────────────────────────────── */
+const TEES = [
+  { id: 'dominus-tee-wordmark-white', label: "Men's Tees", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
+  { id: 'dominus-womens-tee-black-icon', label: "Women's Tees", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
+];
+
+export function WearIt() {
+  return (
+    <section id="apparel" className="bg-background py-16 sm:py-20">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-baseline justify-between gap-4">
+          <h2 className={H2}>Wear it.</h2>
+          <Link to="/shop/$category" params={{ category: 'apparel' }} className="font-sans text-sm font-semibold text-accent underline underline-offset-4">
+            Shop all apparel
+          </Link>
+        </div>
+        <div className="grid grid-cols-2 gap-4 mt-8 max-w-3xl">
+          {TEES.map((t) => (
+            <Link key={t.id} to="/product/$id" params={{ id: t.id }} className="group min-w-0">
+              <div className="bg-white aspect-square overflow-hidden">
+                <img src={t.img} alt={t.label} loading="lazy" decoding="async" className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform" />
+              </div>
+              <p className="font-sans text-base font-semibold text-foreground mt-3">{t.label}</p>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 11. Sign-off ────────────────────────────────────────────────────── */
+export function RefuseToLoseCalm() {
+  return (
+    <section className="bg-[#08090A] py-16 text-center">
+      <p className="font-serif text-3xl font-bold leading-tight text-foreground">
+        Refuse to Lose!
+        <br />
+        Dominate.
+      </p>
+    </section>
+  );
+}

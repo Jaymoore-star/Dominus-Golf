@@ -389,6 +389,18 @@ so they still type-check while the route is gone.
 - Men's is off the model picker while it is in stock (10 Dec 2026); the line to
   restore is commented at the top of `WaitlistPage.tsx`.
 
+### Homepage rebuild + `/tour-pure-readings` (22 Dec 2026)
+
+- The homepage was rebuilt from Jay's approved design: `src/components/home/v2/HomeSections.tsx`
+  (section order in `HomePage.tsx`). The old sections in `home/new/` are kept, unused.
+  Rules from the review are in that file's header: one calm heading size, no all-caps,
+  heading above picture, a button every second section, no prices, no claims, no photos
+  showing another company's brand name.
+- `/tour-pure-readings` ("What Tour Pure shows") explains Open / Closed / Steep / Flat:
+  what went wrong, what you see, what Tour Pure shows, what to do. The hero's
+  "See yours" button and the link under the four readings go there.
+- The page's one H1 is still the positioning line, now as the small line in the hero.
+
 ### Mobile invariants — each of these was a real bug, do not undo them
 
 - **Form controls must be ≥16px on phones.** Use `text-base sm:text-sm`, never a
