@@ -415,38 +415,78 @@ export function ChampionsCompact() {
 }
 
 /* ─── 9. MyCoach / My Caddie ──────────────────────────────────────────── */
+// What the app does, in the same words /mycoach uses.
+const MYCOACH_DOES = [
+  { title: 'Coaches your practice', body: 'Four AI coaches cover the basics, ball striking, the short game and the whole game.' },
+  { title: 'Gives you a plan', body: 'The 90-day program, one module at a time, with steps to follow and a clear finish line.' },
+  { title: 'Caddies like a real caddie', body: 'It looks at your yardage, wind, lie and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
+  { title: 'Tracks your rounds', body: 'Log your practice and your rounds, and see where you are losing shots.' },
+];
+
 export function MyCoachBand() {
   return (
     <section className="bg-[#131417]">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <p className={EYEBROW}>MyCoach / My Caddie · Beta</p>
         <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
-        <p className="font-sans text-base text-muted-foreground mt-3 mb-5">
+        <p className="font-sans text-base text-foreground mt-3">
+          MyCoach / My Caddie is your coach for practice and your caddie on the course, in one app.
+        </p>
+        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-8 mb-8">
+          {MYCOACH_DOES.map((d) => (
+            <li key={d.title} className="border-t border-accent/50 pt-4">
+              <p className="font-sans text-base font-semibold text-foreground mb-1">{d.title}</p>
+              <p className="font-sans text-sm text-muted-foreground leading-relaxed">{d.body}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="font-sans text-base text-muted-foreground mb-5">
           We&rsquo;re looking for beta testers. Be one of the first golfers in.
         </p>
         <Link to="/mycoach" className="inline-flex items-center rounded-full bg-accent text-neutral-900 px-6 py-3 font-sans text-base font-bold hover:opacity-90 transition-opacity">
           Join the Beta
         </Link>
       </div>
-      {/* Jay's own picture of the app, whole and untouched, across the full page
-          (Jay, 23 Dec 2026). Not cropped, not rebuilt: he asked for his image. */}
-      <img
-        src="/images/mycoach-jay-original__b24f4221.jpg"
-        alt="MyCoach / My Caddie app welcome screen over a golf course: your AI coach and on-course caddie, in one app"
-        width={924}
-        height={407}
-        loading="lazy"
-        decoding="async"
-        className="w-full h-auto block"
-      />
+      {/* The app's own welcome photo (hero-course.jpg in the Mycoach-Mycaddie repo),
+          top cropped so the fairway and green lead, not the sky (Jay, 23 Dec 2026).
+          The words are the app's welcome screen, kept in the sky above the course. */}
+      <div className="relative">
+        <img
+          src="/images/mycoach-course-fairway__889ffa2f.webp"
+          {...responsiveImage('/images/mycoach-course-fairway__889ffa2f.webp', '100vw')}
+          alt="Golf course with a green, bunkers, fairway and water: the MyCoach / My Caddie app welcome screen"
+          width={1365}
+          height={638}
+          loading="lazy"
+          decoding="async"
+          className="w-full h-[380px] sm:h-auto object-cover block"
+          style={{ objectPosition: '62% center' }}
+        />
+        <div
+          className="absolute inset-0"
+          style={{ background: 'linear-gradient(to bottom, rgba(0,0,0,0.66) 0%, rgba(0,0,0,0.5) 30%, rgba(0,0,0,0.08) 58%, rgba(0,0,0,0) 100%)' }}
+        />
+        <div className="absolute inset-x-0 top-0 px-4 pt-6 sm:pt-[2.6vw] text-center">
+          <p className="font-serif font-semibold uppercase tracking-[0.2em] text-[#FFD22E] text-[11px] sm:text-[1.3vw]">
+            Dominus Golf &middot; Elite Academy
+          </p>
+          <p className="font-serif font-bold leading-tight text-white text-[34px] sm:text-[5.2vw]">
+            MyCoach / <span className="text-[#FFD22E]">MyCaddie</span>
+          </p>
+          <p className="font-serif text-white text-sm sm:text-[1.7vw] leading-snug">
+            Your AI coach and on-course caddie, in one app.
+          </p>
+        </div>
+      </div>
     </section>
   );
 }
 
 /* ─── 10. Wear it ─────────────────────────────────────────────────────── */
 const TEES = [
-  { id: 'dominus-tee-wordmark-white', label: "Men's Tees", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
-  { id: 'dominus-womens-tee-black-icon', label: "Women's Tees", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
+  { id: 'dominus-tee-wordmark-white', label: "Men's Tees, White", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
+  { id: 'dominus-womens-tee-black-icon', label: "Women's Tees, Black", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
+  { id: 'dominus-womens-tee-white-icon', label: "Women's Tees, White", img: '/images/tee-womens-white-icon-clean__20ed0a66.webp' },
 ];
 
 export function WearIt() {
@@ -459,13 +499,13 @@ export function WearIt() {
             Shop all apparel
           </Link>
         </div>
-        <div className="grid grid-cols-2 gap-4 mt-8 max-w-3xl">
+        <div className="grid grid-cols-3 gap-3 sm:gap-4 mt-8">
           {TEES.map((t) => (
             <Link key={t.id} to="/product/$id" params={{ id: t.id }} className="group min-w-0">
               <div className="bg-white aspect-square overflow-hidden">
                 <img src={t.img} alt={t.label} loading="lazy" decoding="async" className="w-full h-full object-contain group-hover:scale-[1.02] transition-transform" />
               </div>
-              <p className="font-sans text-base font-semibold text-foreground mt-3">{t.label}</p>
+              <p className="font-sans text-sm sm:text-base font-semibold text-foreground mt-3">{t.label}</p>
             </Link>
           ))}
         </div>

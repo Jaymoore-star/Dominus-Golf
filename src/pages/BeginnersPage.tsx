@@ -2,15 +2,8 @@ import { Link } from '@tanstack/react-router';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
+import { BeginnerSteps } from '../components/BeginnerSteps';
 import { YouTubeCta } from '../components/YouTubeCta';
-
-// Wording approved by Jay, 23 Dec 2026: green first, then back to the tee.
-const steps = [
-  { number: '01', title: 'Putt', body: 'The shortest motion in golf. Learn to repeat it first.' },
-  { number: '02', title: 'Chip', body: 'The same idea, a little longer.' },
-  { number: '03', title: 'Build the swing on the clock', body: 'One position at a time, slowly.' },
-  { number: '04', title: 'Full swing', body: 'Now take it back to the tee.' },
-];
 
 const myths = [
   {
@@ -63,19 +56,7 @@ export function BeginnersPage() {
             </h2>
           </div>
 
-          <div className="space-y-0 divide-y divide-border border border-border">
-            {steps.map((s) => (
-              <div key={s.number} className="flex gap-8 p-8 hover:bg-muted transition-colors">
-                <span className="font-sans text-[13px] font-semibold tracking-widest text-accent shrink-0 w-8">
-                  {s.number}
-                </span>
-                <div>
-                  <h3 className="font-serif text-xl font-bold text-foreground mb-3">{s.title}</h3>
-                  <p className="font-sans text-sm text-muted-foreground leading-relaxed">{s.body}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <BeginnerSteps />
         </div>
       </section>
 
