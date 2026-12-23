@@ -61,7 +61,7 @@ export function ComingSoonLayout({
         <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-10">{featuresHeading}</h2>
         <div className="grid gap-px bg-border border border-border sm:grid-cols-2">
           {features.map((f) => (
-            <div key={f.title} className="bg-card p-8 min-w-0">
+            <div key={f.title} className="bg-card p-8 min-w-0 sm:last:odd:col-span-2">
               <div className="w-10 h-px bg-accent mb-5" aria-hidden="true" />
               <h3 className="font-serif text-xl font-bold text-foreground mb-3">{f.title}</h3>
               <p className="font-sans text-base text-muted-foreground leading-relaxed">{f.body}</p>

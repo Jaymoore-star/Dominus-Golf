@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from '@tanstack/react-router';
 import { products } from '../../../data/products';
+import { MYCOACH_TIERS } from '../../../data/mycoachTiers';
 import { responsiveImage } from '../../../lib/responsiveImage';
 
 /*
@@ -415,12 +416,14 @@ export function ChampionsCompact() {
 }
 
 /* ─── 9. MyCoach / My Caddie ──────────────────────────────────────────── */
-// What the app does, in the same words /mycoach uses.
-const MYCOACH_DOES = [
-  { title: 'Coaches your practice', body: 'Four AI coaches cover the basics, ball striking, the short game and the whole game.' },
-  { title: 'Gives you a plan', body: 'The 90-day program, one module at a time, with steps to follow and a clear finish line.' },
-  { title: 'Caddies like a real caddie', body: 'It looks at your yardage, wind and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
-  { title: 'Tracks your rounds', body: 'Log your practice and your rounds, and see where you are losing shots.' },
+// Coaches AND caddies are tier based: one of each per tier, never "every golfer
+// gets all four" (Jay, 23 Dec 2026). Wording approved by Jay the same day.
+// Rocco does not call shot shapes. The tiers live in data/mycoachTiers.ts,
+// shared with /mycoach.
+const MYCOACH_EVERY_TIER = [
+  { title: 'A caddie on every shot', body: 'It looks at your yardage, wind and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
+  { title: 'A plan', body: 'The 90-day program, with steps to follow and a clear finish line.' },
+  { title: 'Your rounds, tracked', body: 'Log your practice and your rounds, and see where you are losing shots.' },
 ];
 
 export function MyCoachBand() {
@@ -430,10 +433,19 @@ export function MyCoachBand() {
         <p className={EYEBROW}>MyCoach / My Caddie · Beta</p>
         <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
         <p className="font-sans text-base text-foreground mt-3">
-          MyCoach / My Caddie is your coach for practice and your caddie on the course, in one app.
+          MyCoach / My Caddie is your coach for practice and your caddie on the course, in one app. There are four tiers, and each one has its own coach and caddie.
         </p>
-        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-8 mb-8">
-          {MYCOACH_DOES.map((d) => (
+        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-8 mb-10">
+          {MYCOACH_TIERS.map((d) => (
+            <li key={d.title} className="border-t border-accent/50 pt-4">
+              <p className="font-sans text-base font-semibold text-foreground mb-1">{d.title}</p>
+              <p className="font-sans text-sm text-muted-foreground leading-relaxed">{d.body}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="font-sans text-base font-semibold text-accent">At every tier</p>
+        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-3 mt-4 mb-8">
+          {MYCOACH_EVERY_TIER.map((d) => (
             <li key={d.title} className="border-t border-accent/50 pt-4">
               <p className="font-sans text-base font-semibold text-foreground mb-1">{d.title}</p>
               <p className="font-sans text-sm text-muted-foreground leading-relaxed">{d.body}</p>
