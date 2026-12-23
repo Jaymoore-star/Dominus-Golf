@@ -92,6 +92,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
       {
         heading: "Men's Tees",
         links: [
+          { label: 'Icon Tee - Black', href: '/product/dominus-tee-black-icon' },
           { label: 'Icon Tee - White', href: '/product/dominus-tee-icon-white' },
           { label: 'Wordmark Tee - White', href: '/product/dominus-tee-wordmark-white' },
           // Labelled White because that is the only colour it ships in. The id

@@ -63,6 +63,7 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/mycoach-welcome-screen__a7c45b7c.webp": { width: 924, copies: [640] },
   "/images/ninjapod_11843683_f_4980_00_f__c9a61eee.webp": { width: 1920, copies: [640, 1080] },
   "/images/swing-sequence-poster.webp": { width: 1280, copies: [640] },
+  "/images/tee-mens-black-icon__81788279.webp": { width: 1024, copies: [640] },
   "/images/tee-mens-wordmark-white-clean__e5fa4764.webp": { width: 992, copies: [640] },
   "/images/tee-womens-black-icon-clean__600f44b3.webp": { width: 988, copies: [640] },
   "/images/tee-womens-black-icon__72061fef.webp": { width: 1200, copies: [640] },
