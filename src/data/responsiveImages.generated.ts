@@ -73,6 +73,7 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/tour-pure-women-closed-flat-square__a352ab41.webp": { width: 1888, copies: [640, 1080] },
   "/images/tour-pure-women__b5d79756.webp": { width: 1200, copies: [640] },
   "/images/truimpact-lineup__6ee1ccce.webp": { width: 2000, copies: [640, 1080] },
+  "/images/truimpact-short-game-chipping__fe45e659.webp": { width: 900, copies: [640] },
   "/images/truimpact-short-game-left-on-right__1125c1a0.webp": { width: 2000, copies: [640, 1080] },
   "/images/unnamed-12-square__24aceb8d.webp": { width: 1024, copies: [640] },
   "/images/unnamed-13-square__b12db29e.webp": { width: 1024, copies: [640] },

@@ -195,6 +195,9 @@ export function ShortGameBand() {
           Get Notified
         </Link>
       </div>
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Putting</h3>
+      </div>
       <img
         src="/images/truimpact-short-game-left-on-right__1125c1a0.webp"
         {...responsiveImage('/images/truimpact-short-game-left-on-right__1125c1a0.webp', '100vw')}
@@ -203,6 +206,24 @@ export function ShortGameBand() {
         decoding="async"
         className="w-full h-auto sm:h-[520px] object-contain bg-[#0E0F11] block"
       />
+      {/* The headline says putting AND chipping, so show both (Jay, 22 Dec 2026).
+          The line is from Jay's how-to tag. */}
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 grid md:grid-cols-5 gap-6 md:gap-10 items-center">
+        <div className="min-w-0 md:col-span-2 md:order-2">
+          <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Chipping</h3>
+          <p className="font-sans text-lg text-foreground mt-3">Same trainer, on your wedge. Let the logo pass the ball through impact.</p>
+        </div>
+        <img
+          src="/images/truimpact-short-game-chipping__fe45e659.webp"
+          {...responsiveImage('/images/truimpact-short-game-chipping__fe45e659.webp', '(min-width: 768px) 60vw, 100vw')}
+          alt="Looking down a wedge in the grass, with the short game trainer on the shaft and its logo line beside it"
+          loading="lazy"
+          decoding="async"
+          width={900}
+          height={636}
+          className="w-full h-auto block md:col-span-3 md:order-1"
+        />
+      </div>
     </section>
   );
 }
