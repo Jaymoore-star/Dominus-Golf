@@ -215,11 +215,18 @@ export function ProductPage() {
         {product.id === 'laser-path-trainer' && <LaserOverview />}
         {/* Look Inside: the guide's own pages, and every Tour Pure page, since
             the guide comes free with each one (Jay, 12 Dec 2026). */}
-        {(product.id === 'training-manual-pdf' || product.id === 'mastering-the-game-book') && <GuidePreview />}
+        {product.id === 'mastering-the-game-book' && <GuidePreview />}
+        {product.id === 'training-manual-pdf' && (
+          <GuidePreview
+            edition="tour-pure"
+            intro="A few pages from the Tour Pure Edition of The Ultimate Guide to Master the Game: eight chapters and a day-by-day 90-day program, written to use with your Tour Pure."
+          />
+        )}
         {product.category === 'training-system' && (
           <GuidePreview
+            edition="tour-pure"
             title="Look Inside the Free 90-Day Guide"
-            intro="Every Tour Pure comes with The Ultimate Guide to Master the Game as a PDF. Here are a few of its pages: nine chapters, a day-by-day 90-day program, and logs and scorecards to track your progress."
+            intro="Every Tour Pure comes with The Ultimate Guide to Master the Game, Tour Pure Edition, as a PDF. Here are a few of its pages: eight chapters and a day-by-day 90-day program."
           />
         )}
 

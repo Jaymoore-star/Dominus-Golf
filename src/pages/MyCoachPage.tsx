@@ -25,7 +25,7 @@ export function MyCoachPage() {
         },
         {
           title: 'My Caddie, like a real caddie',
-          body: 'Tell it your yardage, wind, lie and pin, the way you would talk it over with a caddie on your bag. It gives you the club, where to land it and the smart play for the hole. Around the green, it adds swing length and expected roll.',
+          body: 'Tell it your yardage, wind and pin, the way you would talk it over with a caddie on your bag. It gives you the club, where to land it and the smart play for the hole. Around the green, it adds swing length and expected roll.',
         },
         {
           title: 'Track where your strokes go',

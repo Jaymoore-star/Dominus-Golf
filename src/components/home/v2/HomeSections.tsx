@@ -419,7 +419,7 @@ export function ChampionsCompact() {
 const MYCOACH_DOES = [
   { title: 'Coaches your practice', body: 'Four AI coaches cover the basics, ball striking, the short game and the whole game.' },
   { title: 'Gives you a plan', body: 'The 90-day program, one module at a time, with steps to follow and a clear finish line.' },
-  { title: 'Caddies like a real caddie', body: 'It looks at your yardage, wind, lie and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
+  { title: 'Caddies like a real caddie', body: 'It looks at your yardage, wind and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
   { title: 'Tracks your rounds', body: 'Log your practice and your rounds, and see where you are losing shots.' },
 ];
 
@@ -486,7 +486,7 @@ export function MyCoachBand() {
 const TEES = [
   { id: 'dominus-tee-wordmark-white', label: "Men's Tees, White", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
   { id: 'dominus-womens-tee-black-icon', label: "Women's Tees, Black", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
-  { id: 'dominus-womens-tee-white-icon', label: "Women's Tees, White", img: '/images/tee-womens-white-icon-clean__20ed0a66.webp' },
+  { id: 'dominus-womens-tee-white-icon', label: "Women's Tees, White", img: '/images/tee-womens-white-front-clean__68ed6cd9.webp' },
 ];
 
 export function WearIt() {
