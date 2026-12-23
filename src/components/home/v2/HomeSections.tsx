@@ -188,7 +188,7 @@ export function ShortGameBand() {
         <div className="min-w-0">
           <p className={EYEBROW}>TruImpact Short Game Trainer · Coming soon</p>
           <h2 className={H2}>One trainer for putting and chipping.</h2>
-          <p className="font-sans text-base text-muted-foreground mt-3">Clips on 8 inches below the grip.</p>
+          <p className="font-sans text-base text-muted-foreground mt-3">The line on top shows where your face is aimed: left of the hole, at it, or right of it.</p>
         </div>
         <Link to="/truimpact" className={`${BUTTON} self-start sm:self-auto`}>
           Get Notified
