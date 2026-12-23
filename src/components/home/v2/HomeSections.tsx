@@ -419,7 +419,7 @@ export function ChampionsCompact() {
 const MYCOACH_DOES = [
   { title: 'Coaches your practice', body: 'Four AI coaches cover the basics, ball striking, the short game and the whole game.' },
   { title: 'Gives you a plan', body: 'The 90-day program, one module at a time, with steps to follow and a clear finish line.' },
-  { title: 'Caddies your short game', body: 'Enter the distance, lie and conditions. Get the club, swing length, landing spot and roll.' },
+  { title: 'Caddies like a real caddie', body: 'It looks at your yardage, wind, lie and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
   { title: 'Tracks your rounds', body: 'Log your practice and your rounds, and see where you are losing shots.' },
 ];
 
@@ -429,7 +429,7 @@ export function MyCoachBand() {
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <p className={EYEBROW}>MyCoach / My Caddie · Beta</p>
         <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
-        <p className="font-sans text-base text-foreground mt-3 max-w-2xl">
+        <p className="font-sans text-base text-foreground mt-3">
           MyCoach / My Caddie is your coach for practice and your caddie on the course, in one app.
         </p>
         <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-8 mb-8">
