@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { Link } from '@tanstack/react-router';
 import { products } from '../../../data/products';
 import { responsiveImage } from '../../../lib/responsiveImage';
@@ -229,19 +230,53 @@ export function TaughtBackwards() {
 
 /* ─── 7. See it. Feel it. Repeat it. ──────────────────────────────────── */
 export function SeeFeelRepeat() {
-  const photo = '/images/swing-sequence-poster.webp';
+  const poster = '/images/swing-sequence-poster.webp';
+  const ref = useRef<HTMLVideoElement>(null);
+
+  // Same playback rules as home/new/HomeVideo.tsx: silent loop, nothing loads
+  // until it is on screen, phones get the small encode, reduced motion keeps
+  // the poster frame. The src is set here (not in the markup) so the
+  // prerendered page never downloads the clip up front.
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    video.src = window.matchMedia('(min-width: 768px)').matches
+      ? '/videos/swing-sequence-v3.mp4'
+      : '/videos/swing-sequence-v3-480.mp4';
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) video.play().catch(() => {});
+        else video.pause();
+      },
+      { threshold: 0.25 },
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="relative bg-[#050505]">
-      <img
-        src={photo}
-        {...responsiveImage(photo, '100vw')}
-        alt="Golf swing sequence shown as a circle of club positions"
-        loading="lazy"
-        decoding="async"
-        /* Desktop: the whole photo (head included) sits on the left of the black
+      <video
+        ref={ref}
+        poster={poster}
+        muted
+        loop
+        playsInline
+        preload="none"
+        aria-label="Golfer's swing sequence, from address through the finish"
+        /* Desktop: the whole clip (head included) sits on the left of the black
            band, with the words just to its right. Phones: anchored to the top so the
            head is never cut off, golfer left of centre so the words don't cover him. */
         className={`${BAND} object-[78%_top] sm:object-contain sm:object-left`}
+      />
+      {/* The clip's background is a soft dark grey, not pure black: fade its right
+          edge into the band so there is no visible seam (desktop only; on phones
+          the clip fills the width). 924px = 520px tall at 16:9. */}
+      <div
+        aria-hidden="true"
+        className="hidden sm:block absolute inset-y-0 w-[240px] pointer-events-none"
+        style={{ left: 'calc(min(100%, 924px) - 240px)', background: 'linear-gradient(to right, rgba(5,5,5,0), #050505)' }}
       />
       <div className="absolute inset-y-0 left-[58%] sm:left-[57%] right-0 flex flex-col justify-center items-start text-left px-2 sm:px-6" style={{ textShadow: '0 2px 12px rgba(0,0,0,0.9)' }}>
         <p className={`${H2} text-white`}>See it.</p>
