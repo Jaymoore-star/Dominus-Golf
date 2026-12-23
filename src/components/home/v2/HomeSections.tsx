@@ -25,7 +25,8 @@ import { responsiveImage } from '../../../lib/responsiveImage';
 
 const GOLD = 'text-accent';
 const H2 = 'font-serif text-3xl font-bold leading-tight';
-const EYEBROW = 'font-sans text-xs font-semibold tracking-[0.2em] uppercase text-accent mb-3';
+// Not uppercase: product names keep their own spelling (TruImpact, never TRUIMPACT).
+const EYEBROW = 'font-sans text-sm font-semibold tracking-wide text-accent mb-3';
 const BUTTON =
   'inline-flex items-center rounded-full bg-primary text-primary-foreground px-6 py-3 font-sans text-base font-semibold hover:opacity-90 transition-opacity';
 const BAND = 'w-full h-[420px] sm:h-[520px] object-cover block';
