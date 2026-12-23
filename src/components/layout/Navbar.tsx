@@ -373,25 +373,14 @@ export function Navbar() {
                 <Menu size={22} />
               </button>
 
-              {/* Wordmark */}
+              {/* Logo only, no words (Jay, 22 Dec 2026): the icon Jay supplied for
+                  the approved homepage design. */}
               <Link
                 to="/"
-                className={`min-w-0 truncate font-serif font-bold text-foreground hover:text-accent transition-all duration-300 ${
-                  searchOpen
-                    ? 'hidden sm:block tracking-[0.14em] text-[17px]'
-                    // Sized down on phones: at 22px/0.22em the wordmark is ~216px, and
-                    // hamburger + wordmark + three icons came to 424px inside a 375px
-                    // screen. Since the icon group is shrink-0, the row pushed 49px past
-                    // the edge and every page scrolled sideways.
-                    // Ramped by width rather than one mobile size, because the row now
-                    // carries four icons as well as the hamburger. Every step was
-                    // measured at 320/360/375/390/393/412/430/440px — the wordmark is
-                    // the only thing with slack to give, and it is `min-w-0 truncate`
-                    // so it yields rather than pushing the icons off if anything grows.
-                    : 'text-[12px] tracking-[0.02em] min-[360px]:text-[14px] min-[360px]:tracking-[0.05em] min-[375px]:text-[16px] min-[375px]:tracking-[0.08em] min-[390px]:text-[17px] min-[390px]:tracking-[0.1em] min-[430px]:text-[19px] min-[430px]:tracking-[0.12em] sm:tracking-[0.16em] lg:text-[18px] lg:tracking-[0.12em] xl:text-[22px] xl:tracking-[0.22em]'
-                }`}
+                aria-label="Dominus Golf home"
+                className={`shrink-0 flex items-center hover:opacity-80 transition-opacity ${searchOpen ? 'hidden sm:flex' : ''}`}
               >
-                DOMINUS GOLF
+                <img src="/images/dominus-icon-logo__6e1d08ce.webp" alt="Dominus Golf" width={40} height={40} className="h-9 w-9 lg:h-10 lg:w-10 block" />
               </Link>
 
               {/* Desktop Nav Links — tighten (and clip, if it comes to that) while searching */}
@@ -739,9 +728,10 @@ export function Navbar() {
               <Link
                 to="/"
                 onClick={() => setMobileOpen(false)}
-                className="font-serif font-bold tracking-[0.22em] text-[20px] text-foreground"
+                aria-label="Dominus Golf home"
+                className="flex items-center"
               >
-                DOMINUS GOLF
+                <img src="/images/dominus-icon-logo__6e1d08ce.webp" alt="Dominus Golf" width={36} height={36} className="h-9 w-9 block" />
               </Link>
               <button
                 onClick={() => setMobileOpen(false)}

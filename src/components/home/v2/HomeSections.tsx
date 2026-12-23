@@ -25,7 +25,8 @@ import { responsiveImage } from '../../../lib/responsiveImage';
 
 const GOLD = 'text-accent';
 const H2 = 'font-serif text-3xl font-bold leading-tight';
-const EYEBROW = 'font-sans text-xs font-semibold tracking-[0.2em] uppercase text-accent mb-3';
+// Not uppercase: product names keep their own spelling (TruImpact, never TRUIMPACT).
+const EYEBROW = 'font-sans text-sm font-semibold tracking-wide text-accent mb-3';
 const BUTTON =
   'inline-flex items-center rounded-full bg-primary text-primary-foreground px-6 py-3 font-sans text-base font-semibold hover:opacity-90 transition-opacity';
 const BAND = 'w-full h-[420px] sm:h-[520px] object-cover block';
@@ -188,11 +189,14 @@ export function ShortGameBand() {
         <div className="min-w-0">
           <p className={EYEBROW}>TruImpact Short Game Trainer · Coming soon</p>
           <h2 className={H2}>One trainer for putting and chipping.</h2>
-          <p className="font-sans text-base text-muted-foreground mt-3">Clips on 8 inches below the grip.</p>
+          <p className="font-sans text-base text-muted-foreground mt-3">The line on top shows where your face is aimed: left of the hole, at it, or right of it.</p>
         </div>
         <Link to="/truimpact" className={`${BUTTON} self-start sm:self-auto`}>
           Get Notified
         </Link>
+      </div>
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Putting</h3>
       </div>
       <img
         src="/images/truimpact-short-game-left-on-right__1125c1a0.webp"
@@ -202,6 +206,24 @@ export function ShortGameBand() {
         decoding="async"
         className="w-full h-auto sm:h-[520px] object-contain bg-[#0E0F11] block"
       />
+      {/* The headline says putting AND chipping, so show both (Jay, 22 Dec 2026).
+          The line is from Jay's how-to tag. */}
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 grid md:grid-cols-5 gap-6 md:gap-10 items-center">
+        <div className="min-w-0 md:col-span-2 md:order-2">
+          <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Chipping</h3>
+          <p className="font-sans text-lg text-foreground mt-3">Same trainer, on your wedge. Let the logo pass the ball through impact.</p>
+        </div>
+        <img
+          src="/images/truimpact-short-game-chipping__fe45e659.webp"
+          {...responsiveImage('/images/truimpact-short-game-chipping__fe45e659.webp', '(min-width: 768px) 60vw, 100vw')}
+          alt="Looking down a wedge in the grass, with the short game trainer on the shaft and its logo line beside it"
+          loading="lazy"
+          decoding="async"
+          width={900}
+          height={636}
+          className="w-full h-auto block md:col-span-3 md:order-1"
+        />
+      </div>
     </section>
   );
 }
