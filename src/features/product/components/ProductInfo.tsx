@@ -219,7 +219,7 @@ export function ProductInfo({
           }`}
         >
           {!product.inStock
-            ? 'Out of Stock'
+            ? (product.badge?.startsWith('Coming') ? product.badge : 'Out of Stock')
             : addedEffect
             ? 'Added to Bag'
             : 'Add to Bag'}
