@@ -9,7 +9,7 @@ export const accessories: Product[] = [
       'Neoprene golf training band you wear while you swing. Under the arm, on the forearm or on the wrist, it lets you feel and see arm connection and wrist position.',
     category: 'accessories',
     subcategory: 'Training Aid',
-    price: 12.99,
+    price: 19.99,
     image: '/images/FeelRightBand-studio-square__42876ffb.webp',
     gallery: [
       '/images/FeelRightBand-studio-square__42876ffb.webp',
@@ -87,7 +87,7 @@ export const accessories: Product[] = [
       'A structured day-by-day golf training curriculum. Ninety days of drills, rep counts and practice plans in a printed paperback.',
     category: 'accessories',
     subcategory: 'Education',
-    price: 14.99,
+    price: 19.99,
     image: '/images/book-master-edition__c87c548e.webp',
     gallery: [
       '/images/book-master-edition__c87c548e.webp',
