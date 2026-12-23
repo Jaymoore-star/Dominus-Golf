@@ -373,14 +373,20 @@ export function MyCoachBand() {
           Join the Beta
         </Link>
       </div>
-      <img
-        src="/images/mycoach-welcome-screen__a7c45b7c.webp"
-        alt="MyCoach / My Caddie app welcome screen over a golf course"
-        loading="lazy"
-        decoding="async"
-        className="w-full h-auto sm:h-[520px] object-cover block"
-        style={{ objectPosition: 'center 100%' }}
-      />
+      {/* Jay's own screenshot of the app (924px wide), cropped above the app's own
+          Join the beta / Sign in buttons so the section has one button. Shown at
+          its real size, never stretched: stretched to full width it went soft. */}
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <img
+          src="/images/mycoach-welcome-screen__a7c45b7c.webp"
+          alt="MyCoach / My Caddie app welcome screen over a golf course"
+          width={924}
+          height={407}
+          loading="lazy"
+          decoding="async"
+          className="w-full max-w-[924px] h-auto block rounded-lg border border-white/10"
+        />
+      </div>
     </section>
   );
 }
