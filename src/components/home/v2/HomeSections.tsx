@@ -35,7 +35,8 @@ function findProduct(id: string) {
 
 /* ─── 1. Hero ─────────────────────────────────────────────────────────── */
 export function HeroRange() {
-  const photo = '/images/tour-pure-on-range__8a0a2aaa.webp';
+  // Copy of the range photo with the creases in Tour Pure's white wrap smoothed out.
+  const photo = '/images/tour-pure-on-range-clean__79d980ed.webp';
   return (
     <section className="relative bg-black">
       <img
@@ -237,8 +238,9 @@ export function SeeFeelRepeat() {
         alt="Golf swing sequence shown as a circle of club positions"
         loading="lazy"
         decoding="async"
-        className={BAND}
-        style={{ objectPosition: '30% center' }}
+        /* Anchored to the top so the golfer's head is never cut off; on phones the
+           golfer sits left of centre so the words on the right don't cover him. */
+        className={`${BAND} object-[78%_top] sm:object-[30%_top]`}
       />
       <div className="absolute inset-y-0 right-0 w-1/2 sm:w-[38%] flex flex-col justify-center items-end text-right px-4 sm:px-12 bg-gradient-to-r from-transparent via-[#08090A]/90 to-[#08090A]">
         <p className={`${H2} text-white`}>See it.</p>
