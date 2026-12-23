@@ -329,7 +329,7 @@ const CHAMPIONS = [
     quote: "My struggle before using the Tour Pure was thin shots. It really helped me control the clubface much better, which stopped me from flipping my hands through the ball. The specific change I’ve seen is consistently striking the center of the face, resulting in more distance. I would say it took about 30 reps to get the feel and start seeing the results. Now, it's a staple in my routine.",
   },
   {
-    name: 'Brent', initials: 'B', credential: '2010 Club Champion', detail: 'Ben Lomond Club',
+    name: 'Brent', initials: 'B', credential: '2010 Club Champion', detail: 'El Monte Golf Course',
     headline: 'My ball flight straightened out in one week.',
     quote: 'I was struggling with serious inconsistency using my driver and long irons. I put the Tour Pure system to work for just a single week and the results were immediate—my ball flight straightened out, and my shot dispersion got incredibly tight. This tool delivers exactly what it promises.',
   },
