@@ -75,8 +75,43 @@ export const apparel: Product[] = [
     inStock: true,
   },
   {
+    id: 'dominus-tee-black-performance',
+    name: "Performance Tee - Black (Men's)",
+    seoTitle: "Performance Golf T-Shirt - Black (Men's)",
+    seoDescription:
+      "Men's black golf t-shirt with the Dominus icon in white across the chest. Soft triblend, built for the course and beyond.",
+    category: 'apparel',
+    subcategory: "Men's Apparel",
+    audience: 'men',
+    price: 24.99,
+    image: '/images/tee-mens-black-icon__81788279.webp',
+    colorVariants: {
+      Black: '/images/tee-mens-black-icon__81788279.webp',
+    },
+    pattern: 'Logo print',
+    gallery: [
+      '/images/tee-mens-black-icon__81788279.webp',
+    ],
+    badge: 'New',
+    description: 'Dominus Golf performance tee in black, with the icon in white across the chest. Built for the course and beyond.',
+    features: [
+      'White Dominus Golf icon print',
+      'Vintage look and extreme softness',
+      'Great recovery and stretch',
+      'Athletic fit',
+    ],
+    specs: [
+      "Model: Next Level 6010 Men's Triblend Crew",
+      'Fabric: 50% Polyester, 25% Combed Ring-Spun Cotton, 25% Rayon',
+      'Weight: 4.3 oz',
+      'Fit: Athletic',
+    ],
+    variants: [{ label: 'Size', options: ['S', 'M', 'L', 'XL', 'XXL'] }],
+    inStock: true,
+  },
+  {
     id: 'dominus-tee-performance-black',
-    name: "Performance Tee (Men's)",
+    name: "Performance Tee - White (Men's)",
     seoTitle: "Performance Golf T-Shirt - White (Men's)",
     seoDescription:
       "Men's moisture-wicking golf t-shirt in triblend fabric. Back logo with sleeve branding, built to train and play in.",

@@ -485,6 +485,7 @@ export function MyCoachBand() {
 /* ─── 10. Wear it ─────────────────────────────────────────────────────── */
 const TEES = [
   { id: 'dominus-tee-wordmark-white', label: "Men's Tees, White", img: '/images/tee-mens-wordmark-white-clean__e5fa4764.webp' },
+  { id: 'dominus-tee-black-performance', label: "Men's Tees, Black", img: '/images/tee-mens-black-icon__81788279.webp' },
   { id: 'dominus-womens-tee-black-icon', label: "Women's Tees, Black", img: '/images/tee-womens-black-icon-clean__600f44b3.webp' },
   { id: 'dominus-womens-tee-white-icon', label: "Women's Tees, White", img: '/images/tee-womens-white-front-clean__68ed6cd9.webp' },
 ];
@@ -499,7 +500,7 @@ export function WearIt() {
             Shop all apparel
           </Link>
         </div>
-        <div className="grid grid-cols-3 gap-3 sm:gap-4 mt-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
           {TEES.map((t) => (
             <Link key={t.id} to="/product/$id" params={{ id: t.id }} className="group min-w-0">
               <div className="bg-white aspect-square overflow-hidden">

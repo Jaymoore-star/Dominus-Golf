@@ -43,7 +43,7 @@ Video 1 first.** Videos 2 and 3 are cut-downs that reuse its assets.
 | Tour Pure Men | **$59.99** (was $79.99), in stock, "Best Seller" |
 | Tour Pure Pro Path Bundle, men's (trainer + laser) | $69.99 (was $79.98), **pre-order**, ships in 5-7 business days |
 | Tour Pure Laser Path Trainer | $19.99, pre-order |
-| Feel Right Band | $12.99 |
+| Feel Right Band | $19.99 |
 | Tees | $19.99 |
 
 - **Free 90-day training guide (PDF) with every trainer.**

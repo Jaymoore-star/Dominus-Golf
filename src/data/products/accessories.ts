@@ -9,7 +9,7 @@ export const accessories: Product[] = [
       'Neoprene golf training band you wear while you swing. Under the arm, on the forearm or on the wrist, it lets you feel and see arm connection and wrist position.',
     category: 'accessories',
     subcategory: 'Training Aid',
-    price: 12.99,
+    price: 19.99,
     image: '/images/FeelRightBand-studio-square__42876ffb.webp',
     gallery: [
       '/images/FeelRightBand-studio-square__42876ffb.webp',
@@ -66,7 +66,7 @@ export const accessories: Product[] = [
       'Microfiber golf towel built for the bag. Durable, quick-drying and sized to clip on and stay put through a full round.',
     category: 'accessories',
     subcategory: 'Accessories',
-    price: 19.99,
+    price: 24.99,
     image: '/images/ChatGPTImageMar24202607_40_17PM-square__5ebd200e.webp',
     hoverImage: '/images/ChatGPTImageMar24202607_39_41PM-square__8f545786.webp',
     gallery: [
@@ -87,7 +87,7 @@ export const accessories: Product[] = [
       'A structured day-by-day golf training curriculum. Ninety days of drills, rep counts and practice plans in a printed paperback.',
     category: 'accessories',
     subcategory: 'Education',
-    price: 14.99,
+    price: 19.99,
     image: '/images/book-master-edition__c87c548e.webp',
     gallery: [
       '/images/book-master-edition__c87c548e.webp',
@@ -116,8 +116,7 @@ export const accessories: Product[] = [
       'The full 90-day golf training curriculum as an instant PDF download. Free with any Tour Pure Training System. Drills, reps and practice plans.',
     category: 'accessories',
     subcategory: 'Education',
-    price: 9.99,
-    compareAtPrice: 14.99,
+    price: 14.99,
     image: '/images/book-tour-pure-edition__7bc2b597.webp',
     badge: 'FREE WITH TOUR PURE',
     paymentUrl: 'https://square.link/u/dgAr3D7l',

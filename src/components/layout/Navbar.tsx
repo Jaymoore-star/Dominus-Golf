@@ -97,6 +97,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
           // Labelled White because that is the only colour it ships in. The id
           // says "black" but its sole colorVariant is White — the id is historic
           // and is not worth changing, since it is a live product URL.
+          { label: 'Performance Tee - Black', href: '/product/dominus-tee-black-performance' },
           { label: 'Performance Tee - White', href: '/product/dominus-tee-performance-black' },
         ],
       },
