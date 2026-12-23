@@ -17,7 +17,10 @@ import { responsiveImage } from '../lib/responsiveImage';
  * page a transformed ancestor made `fixed` relative to it, so the page showed
  * through and the sticky Buy Now bar sat on top. Escape and arrow keys work.
  */
-const PAGES: { src: string; caption: string; alt: string }[] = [
+type GuidePage = { src: string; caption: string; alt: string };
+
+/** The printed book people buy. */
+const MASTER_PAGES: GuidePage[] = [
   {
     src: '/images/guide-cover.webp',
     caption: 'Cover',
@@ -45,20 +48,36 @@ const PAGES: { src: string; caption: string; alt: string }[] = [
   },
 ];
 
+/**
+ * The Tour Pure Edition: the PDF download, free with every Tour Pure. A
+ * different book from the Master Edition, so it shows its own pages (Jay,
+ * 23 Dec 2026).
+ */
+const TOUR_PURE_PAGES: GuidePage[] = [
+  { src: '/images/tp-guide-cover__118a6960.webp', caption: 'Cover', alt: 'Cover page of The Ultimate Guide to Master the Game, Tour Pure Edition' },
+  { src: '/images/tp-guide-contents__49ed3e3f.webp', caption: 'Eight chapters', alt: 'Contents page listing eight chapters, from the Dominus Golf Blueprint to the 90-Day Transformation Program' },
+  { src: '/images/manual-page-putting__5dbff005.webp', caption: 'Putting drills', alt: 'Putting page with the Tap-In Game, the Gate Drill and 6 Balls' },
+  { src: '/images/manual-page-checkpoints__c4eb78a0.webp', caption: 'TOUR PURE checkpoints', alt: 'Page listing the eight TOUR PURE swing checkpoints, letter by letter' },
+  { src: '/images/tp-guide-days-1-3__1e8bff19.webp', caption: 'The 90-day program', alt: 'Days 1 to 3 of the 90-day program: putting ladders, break points and a baseline test' },
+];
+
 export function GuidePreview({
+  edition = 'master',
   title = 'Look Inside',
   intro = 'A few pages from The Ultimate Guide to Master the Game - nine chapters and a day-by-day 90-day program, with practice logs and scorecards to track your progress.',
 }: {
+  edition?: 'master' | 'tour-pure';
   title?: string;
   intro?: string;
 }) {
+  const PAGES = edition === 'tour-pure' ? TOUR_PURE_PAGES : MASTER_PAGES;
   const [open, setOpen] = useState<number | null>(null);
   useScrollLock(open !== null);
 
   const close = useCallback(() => setOpen(null), []);
   const step = useCallback(
     (by: number) => setOpen((i) => (i === null ? i : (i + by + PAGES.length) % PAGES.length)),
-    [],
+    [PAGES.length],
   );
 
   useEffect(() => {
@@ -94,7 +113,7 @@ export function GuidePreview({
               className="group block w-full text-left"
               aria-label={`Enlarge: ${page.caption}`}
             >
-              <div className="bg-white border border-border shadow-sm overflow-hidden aspect-[2/3] transition-transform duration-200 group-hover:-translate-y-1">
+              <div className={`bg-white border border-border shadow-sm overflow-hidden ${edition === 'tour-pure' ? 'aspect-[17/22]' : 'aspect-[2/3]'} transition-transform duration-200 group-hover:-translate-y-1`}>
                 <img
                   src={page.src}
                   {...responsiveImage(page.src, '(min-width: 640px) 20vw, 42vw')}

@@ -419,7 +419,7 @@ export function ChampionsCompact() {
 const MYCOACH_DOES = [
   { title: 'Coaches your practice', body: 'Four AI coaches cover the basics, ball striking, the short game and the whole game.' },
   { title: 'Gives you a plan', body: 'The 90-day program, one module at a time, with steps to follow and a clear finish line.' },
-  { title: 'Caddies like a real caddie', body: 'It looks at your yardage, wind, lie and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
+  { title: 'Caddies like a real caddie', body: 'It looks at your yardage, wind and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
   { title: 'Tracks your rounds', body: 'Log your practice and your rounds, and see where you are losing shots.' },
 ];
 

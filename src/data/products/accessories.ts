@@ -95,7 +95,7 @@ export const accessories: Product[] = [
     badge: 'New',
     paymentUrl: 'https://square.link/u/CY8NyjAv',
     description:
-      'Stop guessing and start grinding with purpose. The Ultimate Guide to Master the Game is a structured, day-by-day training curriculum designed to bridge the gap between "having a tool" and "having a game." Built specifically to complement the Tour Pure system. FREE (PDF Version) with the purchase of any Tour Pure golf training system.',
+      'Stop guessing and start grinding with purpose. The Ultimate Guide to Master the Game is a structured, day-by-day training curriculum designed to bridge the gap between "having a tool" and "having a game." Built specifically to complement the Tour Pure system. This is the printed Master Edition. The Tour Pure Edition comes free as a PDF with any Tour Pure.',
     features: [
       'The 90-Day Transformation: A step-by-step daily calendar of drills to build permanent muscle memory',
       '"Feel vs. Real" Breakdown: Learn how to interpret feedback from your Tour Pure golf training system to fix your swing path in real-time',
@@ -110,19 +110,19 @@ export const accessories: Product[] = [
   },
   {
     id: 'training-manual-pdf',
-    name: 'The Ultimate Guide to Master the Game - Master Edition (PDF)',
-    seoTitle: '90-Day Golf Training Program - PDF',
+    name: 'The Ultimate Guide to Master the Game - Tour Pure Edition (PDF)',
+    seoTitle: '90-Day Golf Training Program - Tour Pure Edition PDF',
     seoDescription:
       'The full 90-day golf training curriculum as an instant PDF download. Free with any Tour Pure Training System. Drills, reps and practice plans.',
     category: 'accessories',
     subcategory: 'Education',
     price: 9.99,
     compareAtPrice: 14.99,
-    image: '/images/book-master-edition__c87c548e.webp',
+    image: '/images/guide-tour-pure-edition-pdf__30fcc5cd.webp',
     badge: 'FREE WITH TOUR PURE',
     paymentUrl: 'https://square.link/u/dgAr3D7l',
     description:
-      'The complete 90-day training curriculum in digital PDF format. FREE with the purchase of any Tour Pure Training System. Instant access to tour-level drills, progress tracking, and technical mechanical breakdowns.',
+      'The Tour Pure Edition: the complete 90-day training curriculum as a PDF, written to use with your Tour Pure. FREE with the purchase of any Tour Pure Training System. Instant access to tour-level drills, progress tracking, and technical mechanical breakdowns.',
     features: [
       'Instant Digital Download',
       '90-Day Structured Curriculum',
