@@ -9,7 +9,8 @@ import { responsiveImage } from '../lib/responsiveImage';
  *
  * Five real pages from the Master Edition PDF so a buyer can see what the
  * guide is before paying for it, or before buying the Tour Pure it comes free
- * with. Rendered from UGTMTG_Master_Edition_1.pdf (pages 1, 6, 12, 27, 57) at
+ * with. The cover is the front of the KDP cover file; the rest are rendered
+ * from UGTMTG_Master_Edition_1.pdf (pages 6, 12, 27, 57) at
  * 1080px wide; `npm run images:responsive` made the 640px copies.
  *
  * The thumbnails are always in the HTML, so the prerendered page carries them.
@@ -22,9 +23,9 @@ type GuidePage = { src: string; caption: string; alt: string };
 /** The printed book people buy. */
 const MASTER_PAGES: GuidePage[] = [
   {
-    src: '/images/guide-cover.webp',
+    src: '/images/guide-master-edition-front__d732a2da.webp',
     caption: 'Cover',
-    alt: 'Cover of The Ultimate Guide to Master the Game, Master Edition, by Jay Moore',
+    alt: 'Front cover of The Ultimate Guide to Master the Game, Master Edition, by Jay Moore',
   },
   {
     src: '/images/guide-contents.webp',
@@ -54,7 +55,7 @@ const MASTER_PAGES: GuidePage[] = [
  * 23 Dec 2026).
  */
 const TOUR_PURE_PAGES: GuidePage[] = [
-  { src: '/images/tp-guide-cover__118a6960.webp', caption: 'Cover', alt: 'Cover page of The Ultimate Guide to Master the Game, Tour Pure Edition' },
+  { src: '/images/guide-tour-pure-edition-front__0695c324.webp', caption: 'Cover', alt: 'Front cover of The Ultimate Guide to Master the Game, Tour Pure Edition' },
   { src: '/images/tp-guide-contents__49ed3e3f.webp', caption: 'Eight chapters', alt: 'Contents page listing eight chapters, from the Dominus Golf Blueprint to the 90-Day Transformation Program' },
   { src: '/images/manual-page-putting__5dbff005.webp', caption: 'Putting drills', alt: 'Putting page with the Tap-In Game, the Gate Drill and 6 Balls' },
   { src: '/images/manual-page-checkpoints__c4eb78a0.webp', caption: 'TOUR PURE checkpoints', alt: 'Page listing the eight TOUR PURE swing checkpoints, letter by letter' },

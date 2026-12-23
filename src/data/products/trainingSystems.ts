@@ -113,7 +113,7 @@ export const trainingSystems: Product[] = [
     compareAtPrice: 79.98,
     image: '/images/bundle-men-v3__14b97756.webp',
     gallery: ['/images/bundle-men-v3__14b97756.webp', '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
-    '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
+    '/images/laser-on-grip__ead9a20d.webp', '/images/book-tour-pure-edition__7bc2b597.webp'],
     badge: 'Pre-Order',
     description:
       "Everything you need to build your swing path, in one box. The Tour Pure Men's Golf Training System - the 3.8 lb, 18-inch men's model - is 5-in-1 and also teaches path, plane and clubface position; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
@@ -144,7 +144,7 @@ export const trainingSystems: Product[] = [
     price: 59.99,
     compareAtPrice: 69.98,
     image: '/images/bundle-women-v3__8de13545.webp',
-    gallery: ['/images/bundle-women-v3__8de13545.webp', '/images/tour-pure-women-closed-flat-square__0707cd34.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
+    gallery: ['/images/bundle-women-v3__8de13545.webp', '/images/tour-pure-women-closed-flat-square__0707cd34.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-tour-pure-edition__7bc2b597.webp'],
     badge: 'Coming Q1 2027',
     description:
       "Built for women golfers: the Tour Pure Women's Golf Training System is the 2.9 lb, 16-inch model, weighted for slow, controlled reps. It is 5-in-1 and also teaches path, plane and clubface position, and the Tour Pure Laser Path Trainer screws into its grip and traces your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
@@ -173,7 +173,7 @@ export const trainingSystems: Product[] = [
     price: 49.99,
     compareAtPrice: 59.98,
     image: '/images/bundle-jr-v2__ba0f0f65.webp',
-    gallery: ['/images/bundle-jr-v2__ba0f0f65.webp', '/images/R-square__5f0049bb.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-master-edition__c87c548e.webp'],
+    gallery: ['/images/bundle-jr-v2__ba0f0f65.webp', '/images/R-square__5f0049bb.webp', '/images/laser-on-grip__ead9a20d.webp', '/images/book-tour-pure-edition__7bc2b597.webp'],
     badge: 'Coming Q2 2027',
     description:
       'Everything a junior golfer needs to build their swing path, in one box. The 5-in-1 Tour Pure Junior Golf Training System also teaches path, plane and clubface position at a junior-friendly weight; the Tour Pure Laser Path Trainer screws into its grip and shows the path on the mat with every swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',

@@ -118,7 +118,7 @@ export const accessories: Product[] = [
     subcategory: 'Education',
     price: 9.99,
     compareAtPrice: 14.99,
-    image: '/images/guide-tour-pure-edition-pdf__30fcc5cd.webp',
+    image: '/images/book-tour-pure-edition__7bc2b597.webp',
     badge: 'FREE WITH TOUR PURE',
     paymentUrl: 'https://square.link/u/dgAr3D7l',
     description:
