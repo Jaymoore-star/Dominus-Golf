@@ -150,6 +150,14 @@ export function ShopTourPure() {
         <h1 className="font-sans text-base text-muted-foreground mt-3">
           Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position
         </h1>
+        {/* Name the five (Jay, 24 Dec 2026). Same list as the product page. */}
+        <ol className="flex flex-wrap gap-x-6 gap-y-2 mt-4 font-sans text-base font-semibold text-foreground">
+          {['Putting', 'Full swing', 'Chipping', 'Weighted system', 'Molded grip training'].map((name, i) => (
+            <li key={name}>
+              <span className={GOLD}>{i + 1}</span> {name}
+            </li>
+          ))}
+        </ol>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
           {SHOP_IDS.map(({ id, note, freeGuide }) => {
             const p = findProduct(id);
