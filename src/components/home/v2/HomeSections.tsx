@@ -240,8 +240,12 @@ export function ShortGameBand() {
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
         <div className="min-w-0">
           <p className={EYEBROW}>TruImpact Short Game Trainer · Coming soon</p>
-          <h2 className={H2}>One trainer for putting and chipping.</h2>
-          <p className="font-sans text-base text-muted-foreground mt-3">The line on top shows where your face is aimed: left of the hole, at it, or right of it.</p>
+          <h2 className={H2}>See where your putter and wedge are aimed.</h2>
+          {/* Says what it is first (Jay, 23 Dec 2026: the section never said). */}
+          <p className="font-sans text-base text-muted-foreground mt-3 max-w-2xl">
+            The Short Game Trainer is a training aid that clips on the shaft of your own putter or wedge. Look down at
+            the line on top: it shows if your clubface is aimed left of the hole, at it, or right of it.
+          </p>
         </div>
         <Link to="/truimpact" className={`${BUTTON} self-start sm:self-auto`}>
           Get Notified
@@ -249,6 +253,10 @@ export function ShortGameBand() {
       </div>
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Putting</h3>
+        <p className="font-sans text-lg text-foreground mt-3 mb-6 max-w-2xl">
+          Clip it on your putter. Line up the logo with your target line, the same way you line up your putter. Then
+          swing the putter along that line.
+        </p>
       </div>
       <img
         src="/images/truimpact-short-game-left-on-right__1125c1a0.webp"
@@ -258,12 +266,12 @@ export function ShortGameBand() {
         decoding="async"
         className="w-full h-auto sm:h-[520px] object-contain bg-[#0E0F11] block"
       />
-      {/* The headline says putting AND chipping, so show both (Jay, 22 Dec 2026).
+      {/* The trainer is for putting AND chipping, so show both (Jay, 22 Dec 2026).
           The line is from Jay's how-to tag. */}
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 grid md:grid-cols-5 gap-6 md:gap-10 items-center">
         <div className="min-w-0 md:col-span-2 md:order-2">
           <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Chipping</h3>
-          <p className="font-sans text-lg text-foreground mt-3">Same trainer, on your wedge. Let the logo pass the ball through impact.</p>
+          <p className="font-sans text-lg text-foreground mt-3">Move the same trainer to your wedge. Let the logo pass the ball through impact.</p>
           <p className="font-sans text-lg text-foreground mt-3">The higher the logo, the higher the ball flight, even in sand.</p>
         </div>
         <img

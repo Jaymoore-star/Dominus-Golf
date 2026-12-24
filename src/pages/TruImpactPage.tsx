@@ -25,6 +25,10 @@ export function TruImpactPage() {
           body: 'Planned as a single, a 3-pack or a full set, so you can train one club or all of them.',
         },
         {
+          title: 'Short Game Trainer',
+          body: 'One trainer that clips on the shaft of your putter or wedge. The line on top shows where your clubface is aimed.',
+        },
+        {
           title: 'From the inventor of Tour Pure',
           body: 'Designed by Jay Moore, the inventor of Tour Pure, to sit alongside it in your practice.',
         },
