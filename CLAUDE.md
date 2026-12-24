@@ -399,6 +399,8 @@ so they still type-check while the route is gone.
 - `/tour-pure-readings` ("What Tour Pure shows") explains Open / Closed / Steep / Flat:
   what went wrong, what you see, what Tour Pure shows, what to do. The hero's
   "See yours" button and the link under the four readings go there.
+- `/competing` ("Dial in your miss") is opened by the homepage's Competing card. It is its own
+  page on purpose: Jay does not want it on the homepage (24 Dec 2026).
 - The page's one H1 is still the positioning line, now the line under "Shop Tour Pure" (moved off the hero photo, 24 Dec 2026).
 
 ### Mobile invariants — each of these was a real bug, do not undo them

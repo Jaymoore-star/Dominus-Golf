@@ -115,6 +115,12 @@ export const PAGE_SEO = {
       'What an open or closed clubface and a steep or flat swing plane look like, what the ball does, and how Tour Pure shows each one in your hands.',
     breadcrumb: [{ name: 'What Tour Pure Shows', path: '/tour-pure-readings' }],
   },
+  '/competing': {
+    title: 'Dial In Your Miss - Clubface at Impact',
+    description:
+      'For competing golfers: use Tour Pure to read swing path, swing plane, clubface and ball direction at impact, and what to check first if you fight the shanks.',
+    breadcrumb: [{ name: 'Dial In Your Miss', path: '/competing' }],
+  },
   '/tour-pure-guide': {
     title: 'Golf Swing Path and Plane Drills - Tour Pure Guide',
     description:
@@ -451,6 +457,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/beginners': 'src/pages/BeginnersPage.tsx',
   '/tour-pure-guide': 'src/pages/TourPureGuidePage.tsx',
   '/tour-pure-readings': 'src/pages/TourPureReadingsPage.tsx',
+  '/competing': 'src/pages/CompetingPage.tsx',
   '/feel-right-band-guide': 'src/pages/FeelRightBandGuidePage.tsx',
   '/tour-pure-vs-orange-whip': 'src/pages/TourPureVsOrangeWhipPage.tsx',
   '/blog': 'src/pages/BlogPage.tsx',

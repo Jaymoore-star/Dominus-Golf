@@ -63,6 +63,7 @@ const PrivacyPolicyPage = lazyRouteComponent(() => import('./pages/PrivacyPolicy
 const BeginnersPage = lazyRouteComponent(() => import('./pages/BeginnersPage'), 'BeginnersPage');
 const TourPureVsOrangeWhipPage = lazyRouteComponent(() => import('./pages/TourPureVsOrangeWhipPage'), 'TourPureVsOrangeWhipPage');
 const TourPureReadingsPage = lazyRouteComponent(() => import('./pages/TourPureReadingsPage'), 'TourPureReadingsPage');
+const CompetingPage = lazyRouteComponent(() => import('./pages/CompetingPage'), 'CompetingPage');
 const TourPureGuidePage = lazyRouteComponent(
   () => import('./pages/TourPureGuidePage'),
   'TourPureGuidePage',
@@ -268,6 +269,7 @@ const privacyRoute = createRoute({ getParentRoute: () => rootRoute, path: '/priv
 const beginnersRoute = createRoute({ getParentRoute: () => rootRoute, path: '/beginners', head: pageHead('/beginners'), component: BeginnersPage });
 const tourPureVsOrangeWhipRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-vs-orange-whip', head: pageHead('/tour-pure-vs-orange-whip'), component: TourPureVsOrangeWhipPage });
 const tourPureReadingsRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-readings', head: pageHead('/tour-pure-readings'), component: TourPureReadingsPage });
+const competingRoute = createRoute({ getParentRoute: () => rootRoute, path: '/competing', head: pageHead('/competing'), component: CompetingPage });
 const tourPureGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-guide', head: pageHead('/tour-pure-guide'), component: TourPureGuidePage });
 const waitlistRoute = createRoute({ getParentRoute: () => rootRoute, path: '/waitlist', head: pageHead('/waitlist'), component: WaitlistPage });
 const myCoachRoute = createRoute({ getParentRoute: () => rootRoute, path: '/mycoach', head: pageHead('/mycoach'), component: MyCoachPage });
@@ -352,6 +354,7 @@ export const routeTree = rootRoute.addChildren([
   tourPureVsOrangeWhipRoute,
   tourPureGuideRoute,
   tourPureReadingsRoute,
+  competingRoute,
   feelRightBandGuideRoute,
   blogRoute,
   waitlistRoute,
