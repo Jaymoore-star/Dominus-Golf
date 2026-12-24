@@ -441,7 +441,6 @@ export function ChampionsCompact() {
 /* ─── 9. MyCoach / My Caddie ──────────────────────────────────────────── */
 // No tiers and no coach-by-coach list on the site (Jay, 24 Dec 2026).
 const MYCOACH_DOES = [
-  { title: 'A caddie on every shot', body: 'It looks at your yardage, wind and pin, then gives you the club, where to land it and the smart play. Tee to green.' },
   { title: 'A plan', body: 'The 90-day program, with steps to follow and a clear finish line.' },
   { title: 'Your rounds, tracked', body: 'Log your practice and your rounds, and see where you are losing shots.' },
 ];
@@ -455,7 +454,7 @@ export function MyCoachBand() {
         <p className="font-sans text-base text-foreground mt-3">
           MyCoach / My Caddie is your coach for practice and your caddie on the course, in one app.
         </p>
-        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-3 mt-8 mb-8">
+        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 mt-8 mb-8">
           {MYCOACH_DOES.map((d) => (
             <li key={d.title} className="border-t border-accent/50 pt-4">
               <p className="font-sans text-base font-semibold text-foreground mb-1">{d.title}</p>
