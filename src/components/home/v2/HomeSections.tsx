@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Link } from '@tanstack/react-router';
+import { CHAMPIONS } from '../../../data/champions';
 import { products } from '../../../data/products';
 import { responsiveImage } from '../../../lib/responsiveImage';
 
@@ -379,26 +380,6 @@ export function SeeFeelRepeat() {
    see the header of home/new/ChampionsSection.tsx). Name first, so it is clear
    whose statement it is; the full statement sits in a <details>, which keeps
    the text in the prerendered HTML for crawlers. */
-const CHAMPIONS = [
-  {
-    name: 'Derek K.', initials: 'DK', credential: '8-Time Club Champion',
-    detail: '5x Riverside Golf Course · 3x The Bluff Golf Course',
-    headline: 'The change was immediate. After two sessions, I was dialed in.',
-    quote: "Before using the Tour Pure, my primary miss was a high slice off the toe. Once I started training with it, I was able to find a much more comfortable, relaxed grip and just let the clubface do the work. Now, I'm hitting it straighter and on plane. The Tour Pure has actually allowed me to shape my shots—draw or fade—at will. The change was immediate, but after just two sessions, I was completely dialed in. I now use it before every single practice session and tournament.",
-  },
-  {
-    name: 'Nate N.', initials: 'NN', credential: '7-Time Club Champion',
-    detail: '4x Logan River · 2x Glen Eagle · 1x Birch Creek',
-    headline: 'It took about 30 reps to get the feel and start seeing results.',
-    quote: "My struggle before using the Tour Pure was thin shots. It really helped me control the clubface much better, which stopped me from flipping my hands through the ball. The specific change I’ve seen is consistently striking the center of the face, resulting in more distance. I would say it took about 30 reps to get the feel and start seeing the results. Now, it's a staple in my routine.",
-  },
-  {
-    name: 'Brent', initials: 'B', credential: '2010 Club Champion', detail: 'El Monte Golf Course',
-    headline: 'My ball flight straightened out in one week.',
-    quote: 'I was struggling with serious inconsistency using my driver and long irons. I put the Tour Pure system to work for just a single week and the results were immediate—my ball flight straightened out, and my shot dispersion got incredibly tight. This tool delivers exactly what it promises.',
-  },
-];
-
 export function ChampionsCompact() {
   return (
     <section id="champions" aria-labelledby="champions-heading" className="bg-[#0E0F11] py-10 sm:py-12">
@@ -446,7 +427,7 @@ export function ChampionsCompact() {
   );
 }
 
-/* ─── 9. MyCoach / My Caddie ──────────────────────────────────────────── */
+/* ─── 9. MyCoach / MyCaddie ──────────────────────────────────────────── */
 // No tiers and no coach-by-coach list on the site (Jay, 24 Dec 2026).
 const MYCOACH_DOES = [
   { title: 'A plan', body: 'The 90-day program, with steps to follow and a clear finish line.' },
@@ -457,10 +438,10 @@ export function MyCoachBand() {
   return (
     <section className="bg-[#131417]">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
-        <p className={EYEBROW}>MyCoach / My Caddie · Beta</p>
+        <p className={EYEBROW}>MyCoach / MyCaddie · Beta</p>
         <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
         <p className="font-sans text-base text-foreground mt-3">
-          MyCoach / My Caddie is your coach for practice and your caddie on the course, in one app.
+          MyCoach / MyCaddie is your coach for practice and your caddie on the course, in one app.
         </p>
         <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 mt-8 mb-8">
           {MYCOACH_DOES.map((d) => (
@@ -484,7 +465,7 @@ export function MyCoachBand() {
         <img
           src="/images/mycoach-course-fairway__889ffa2f.webp"
           {...responsiveImage('/images/mycoach-course-fairway__889ffa2f.webp', '100vw')}
-          alt="Golf course with a green, bunkers, fairway and water: the MyCoach / My Caddie app welcome screen"
+          alt="Golf course with a green, bunkers, fairway and water: the MyCoach / MyCaddie app welcome screen"
           width={1365}
           height={638}
           loading="lazy"

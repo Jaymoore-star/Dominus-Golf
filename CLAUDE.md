@@ -364,7 +364,7 @@ so they still type-check while the route is gone.
 
 ### Coming-soon pages (`/mycoach`, `/truimpact`, added 10 Dec 2026)
 
-- Beta / early-access sign-ups for MyCoach / My Caddie (the app in the
+- Beta / early-access sign-ups for MyCoach / MyCaddie (the app in the
   `Dominus-Golf-Performance-Hub` repo) and TruImpact (prototype, provisional
   patent). Both use `components/ComingSoonLayout.tsx`; the email form is
   `components/BetaSignup.tsx`.

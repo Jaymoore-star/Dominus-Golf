@@ -140,10 +140,10 @@ export const PAGE_SEO = {
     breadcrumb: [{ name: 'Waitlist', path: '/waitlist' }],
   },
   '/mycoach': {
-    title: 'MyCoach / My Caddie Golf App - Join the Beta',
+    title: 'MyCoach / MyCaddie Golf App - Join the Beta',
     description:
-      'MyCoach / My Caddie is your golf coach for practice and your caddie on the course, built around the Tour Pure 90-day program. Join the beta tester list.',
-    breadcrumb: [{ name: 'MyCoach / My Caddie', path: '/mycoach' }],
+      'MyCoach / MyCaddie is your golf coach for practice and your caddie on the course, built around the Tour Pure 90-day program. Join the beta tester list.',
+    breadcrumb: [{ name: 'MyCoach / MyCaddie', path: '/mycoach' }],
   },
   '/truimpact': {
     title: 'TruImpact Golf Training Aid - Coming Soon',

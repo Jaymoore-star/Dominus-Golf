@@ -19,6 +19,7 @@ import { CartDrawer } from '../components/cart/CartDrawer';
 import { ProductGallery } from '../features/product/components/ProductGallery';
 import { ProductInfo } from '../features/product/components/ProductInfo';
 import { ProductAccordion } from '../features/product/components/ProductAccordion';
+import { ChampionQuotes } from '../features/product/components/ChampionQuotes';
 import { ProductReviews } from '../features/product/components/ProductReviews';
 import { TourPureOverview } from '../features/product/components/TourPureOverview';
 import { FaqList } from '../components/FaqList';
@@ -284,6 +285,8 @@ export function ProductPage() {
             </div>
           </section>
         )}
+
+        {product.id === 'tour-pure-men' && <ChampionQuotes />}
 
         {/* Reviews Section */}
         <ProductReviews product={product} />

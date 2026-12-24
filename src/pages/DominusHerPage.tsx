@@ -131,7 +131,7 @@ const TIERS = [
     featured: true,
     benefits: [
       'Multi-market footprint',
-      'Digital platform integration on My Coach / My Caddie',
+      'Digital platform integration on MyCoach / MyCaddie',
       'VIP executive roundtables',
     ],
   },
@@ -504,7 +504,7 @@ export function DominusHerPage() {
                 The Platform
               </p>
               <h3 className="font-serif text-2xl font-bold text-foreground mb-2">
-                My Coach / My Caddie
+                MyCoach / MyCaddie
               </h3>
               <p className="font-sans text-sm font-semibold text-foreground/70 mb-5">
                 24/7 Digital Progression Hub

@@ -1,7 +1,7 @@
 import { ComingSoonLayout } from '../components/ComingSoonLayout';
 
 /**
- * /mycoach - beta tester sign-up for the MyCoach / My Caddie app.
+ * /mycoach - beta tester sign-up for the MyCoach / MyCaddie app.
  * Feature copy mirrors what the app (Dominus-Golf-Performance-Hub repo) does
  * today. No prices or launch date on purpose: neither is final.
  */
@@ -10,7 +10,7 @@ export function MyCoachPage() {
     <ComingSoonLayout
       product="mycoach"
       eyebrow="Now in beta · Testers wanted"
-      title="MyCoach / My Caddie"
+      title="MyCoach / MyCaddie"
       lede="Your coach for practice and your caddie on the course, in one app. Built around the Tour Pure 90-day program, so every session has a plan."
       buttonLabel="Join the beta"
       featuresHeading="What's inside"

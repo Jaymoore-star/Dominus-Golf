@@ -42,7 +42,7 @@ const footerLinks = {
     { label: 'Tour Pure vs Orange Whip', href: '/tour-pure-vs-orange-whip' },
     { label: 'Blog', href: '/blog' },
     { label: 'Tour Pure Waitlist', href: '/waitlist' },
-    { label: 'MyCoach / My Caddie (Beta)', href: '/mycoach' },
+    { label: 'MyCoach / MyCaddie (Beta)', href: '/mycoach' },
     { label: 'TruImpact (Coming Soon)', href: '/truimpact' },
   ],
   'Apparel': [

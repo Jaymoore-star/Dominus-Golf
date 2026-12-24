@@ -15,13 +15,13 @@ export function ProductAccordion({
 }: ProductAccordionProps) {
   const accordionItems = [
     { id: 'description', label: 'Description', content: product.description },
-    { id: 'features', label: 'Features', content: null },
+    // No Features panel: ProductInfo already lists them under "Key Features".
     { id: 'specifications', label: 'Specifications', content: null },
   ];
 
   /*
    * Every panel is rendered and the closed ones are `hidden`, rather than
-   * mounting only the open one. With conditional mounting, Features and
+   * mounting only the open one. With conditional mounting,
    * Specifications (weight, length, material) existed in no prerendered HTML -
    * Description is the default-open panel - and a crawler never clicks to open
    * the others. An SEO audit on 1 Oct 2026 found "3.8 lbs" on zero product
@@ -53,19 +53,7 @@ export function ProductAccordion({
             hidden={openAccordion !== item.id}
             className="pb-5"
           >
-            {item.id === 'features' ? (
-              <ul className="space-y-2">
-                {product.features.map((feat) => (
-                  <li
-                    key={feat}
-                    className="flex items-start gap-2.5 font-sans text-sm text-muted-foreground"
-                  >
-                    <span className="w-1 h-1 bg-muted-foreground mt-2 shrink-0" />
-                    {feat}
-                  </li>
-                ))}
-              </ul>
-            ) : item.id === 'specifications' ? (
+            {item.id === 'specifications' ? (
               product.specs && product.specs.length > 0 ? (
                 <ul className="space-y-2">
                   {product.specs.map((spec) => (
