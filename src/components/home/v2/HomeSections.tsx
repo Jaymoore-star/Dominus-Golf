@@ -178,7 +178,7 @@ export function ShopTourPure() {
   );
 }
 
-/* ─── 3b. Where are you starting? ─────────────────────────────────────── */
+/* ─── 3b. Which golfer are you? ─────────────────────────────────────── */
 // One line per golfer, wording approved by Jay 23 Dec 2026.
 const STARTS = [
   { who: 'New to golf', line: 'Start on the green. Build out from there.', to: '/beginners' },
@@ -194,7 +194,7 @@ export function WhereStarting() {
   return (
     <section className="bg-[#131417] py-16 sm:py-20">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className={H2}>Where are you starting?</h2>
+        <h2 className={H2}>Which golfer are you?</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
           {STARTS.map((s) => (
             <a key={s.who} href={s.to} className="bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0 sm:first:col-span-2">
