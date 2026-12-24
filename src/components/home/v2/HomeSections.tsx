@@ -78,15 +78,13 @@ export function HeroRange() {
 
 /* ─── 1b. Trust line ──────────────────────────────────────────────────── */
 // Wording approved by Jay 23 Dec 2026. The guarantee covers Tour Pure only (see
-// ShippingPolicyPage). The link goes to About, which carries the full SKLZ
-// history and the "not affiliated" statement.
+// ShippingPolicyPage). No SKLZ mention on the homepage (Jay: "very tacky").
 export function TrustLine() {
   return (
     <section aria-label="Why golfers can trust Dominus Golf" className="bg-[#131417]">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <p className="font-sans text-base text-foreground">
-          30-day money-back guarantee on Tour Pure. Veteran-owned. From the inventor of the design sold as the SKLZ
-          Power Position Swing Trainer.{' '}
+          30-day money-back guarantee on Tour Pure. Veteran-owned.{' '}
           <Link to="/about" className="font-semibold underline underline-offset-4">
             Our story
           </Link>
