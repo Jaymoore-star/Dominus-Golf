@@ -32,7 +32,7 @@ export const FILE_DATES: Record<string, string> = {
   "src/pages/account/AccountPreferencesPage.tsx": "2026-08-11",
   "src/pages/account/AccountProfilePage.tsx": "2026-08-11",
   "src/pages/account/AccountWishlistPage.tsx": "2026-07-30",
-  "src/pages/AffiliatesPage.tsx": "2026-12-03",
+  "src/pages/AffiliatesPage.tsx": "2026-12-24",
   "src/pages/AuthConfirmedPage.tsx": "2026-07-28",
   "src/pages/AuthResetPasswordPage.tsx": "2026-08-11",
   "src/pages/BeginnersPage.tsx": "2026-12-24",
