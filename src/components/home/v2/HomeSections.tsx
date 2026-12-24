@@ -195,7 +195,7 @@ const STARTS = [
   { who: 'New to golf', line: 'Start on the green. Build out from there.', to: '/beginners' },
   { who: 'Short on time', line: 'Train at home. No range, no net.', to: '/tour-pure-guide' },
   { who: 'Tired of guessing', line: 'See your plane and clubface on every rep.', to: '/tour-pure-readings' },
-  { who: 'Competing', line: 'Club champions have trained with it.', to: '/product/tour-pure-men' },
+  { who: 'Competing', line: 'Know your clubface at impact. Think of Tour Pure as the face and the white logo as the ball, and see where your miss starts.', to: '/product/tour-pure-men' },
   { who: 'Women', line: 'A Tour Pure made for you. Coming Q1 2027.', to: '/waitlist?model=women' },
   { who: 'Parents', line: 'Start them on the green. Tour Pure Jr, coming Q2 2027.', to: '/waitlist?model=jr' },
   { who: 'Instructors', line: 'Homework your students can see.', to: '/affiliates' },
