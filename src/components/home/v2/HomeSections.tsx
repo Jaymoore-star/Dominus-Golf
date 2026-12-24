@@ -221,14 +221,22 @@ export function WhereStarting() {
 }
 
 /* ─── 4. TruImpact ────────────────────────────────────────────────────── */
+// The order tells the method (Jay, 24 Dec 2026): TaughtBackwards, then the Short
+// Game Trainer (where a golfer starts, on the green), then the TruImpact series
+// (how the golfer builds from there, wedge to driver). Keep them in that order.
 export function TruImpactBand() {
   return (
     <section className="bg-[#08090A]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <p className={EYEBROW}>TruImpact · Patent pending · Coming soon</p>
-        <h2 className={H2}>Each club meets the ball in a different spot.</h2>
-        <p className={`font-serif text-lg font-semibold mt-3 ${GOLD}`}>
-          TruImpact points to it for each group of clubs, driver to wedges.
+        <h2 className={H2}>Next, build from wedge to driver.</h2>
+        <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
+          Once your short game holds up, add one group of clubs at a time: wedges, mid irons, long irons, then the
+          driver.
+        </p>
+        <p className="font-sans text-base text-muted-foreground mt-3 max-w-2xl">
+          Each club meets the ball in a different spot. The TruImpact trainers mount on the shaft, one for each group,
+          and point to that spot.
         </p>
       </div>
       <img
@@ -249,7 +257,11 @@ export function ShortGameBand() {
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
         <div className="min-w-0">
           <p className={EYEBROW}>TruImpact Short Game Trainer · Coming soon</p>
-          <h2 className={H2}>See where your putter and wedge are aimed.</h2>
+          <h2 className={H2}>Start here: putting and chipping.</h2>
+          <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
+            This is step one of the Dominus Golf method. Get the ball rolling where you aim before you ever reach for
+            the driver.
+          </p>
           {/* Says what it is first (Jay, 23 Dec 2026: the section never said). */}
           <p className="font-sans text-base text-muted-foreground mt-3 max-w-2xl">
             The Short Game Trainer is a training aid that clips on the shaft of your own putter or wedge. Look down at

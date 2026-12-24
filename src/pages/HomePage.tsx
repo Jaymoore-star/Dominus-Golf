@@ -32,9 +32,9 @@ export function HomePage() {
         <SeeItReadings />
         <ShopTourPure />
         <WhereStarting />
-        <TruImpactBand />
-        <ShortGameBand />
         <TaughtBackwards />
+        <ShortGameBand />
+        <TruImpactBand />
         <SeeFeelRepeat />
         <ChampionsCompact />
         <MyCoachBand />
