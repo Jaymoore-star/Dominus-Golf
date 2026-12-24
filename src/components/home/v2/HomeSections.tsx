@@ -256,8 +256,15 @@ export function ShortGameBand() {
     <section className="bg-[#0E0F11]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
         <div className="min-w-0">
-          <p className={EYEBROW}>TruImpact Short Game Trainer · Coming soon</p>
-          <h2 className={H2}>Start here: putting and chipping.</h2>
+          {/* The product name is the headline, larger than the other H2s on purpose:
+              as a small line it was "buried" (Jay, 24 Dec 2026). */}
+          <h2 className={`font-serif text-4xl sm:text-5xl font-bold leading-tight ${GOLD}`}>
+            TruImpact Short Game Trainer
+          </h2>
+          <p className="font-sans text-base font-semibold text-muted-foreground mt-2">Coming soon</p>
+          <p className="font-serif text-2xl font-bold leading-tight text-foreground mt-6">
+            Start here: putting and chipping.
+          </p>
           <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
             This is step one of the Dominus Golf method. Get the ball rolling where you aim before you ever reach for
             the driver.
