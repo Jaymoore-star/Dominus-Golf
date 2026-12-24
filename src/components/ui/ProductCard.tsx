@@ -190,7 +190,7 @@ export function ProductCard({ product, aspectRatio = 'square', priority = false 
 
         {/* Pre-orders show their ship window on the card itself, so a shopper
             sees when it ships before opening the page (audit, 13 Dec 2026). */}
-        {product.preorder && product.shipsIn && (
+        {product.inStock && product.shipsIn && (
           <p className="text-[11px] font-sans text-muted-foreground mb-1">
             Ships in {product.shipsIn}
           </p>

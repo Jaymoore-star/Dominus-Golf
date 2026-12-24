@@ -11,7 +11,6 @@ export const trainingSystems: Product[] = [
     audience: 'men',
     subcategory: 'Performance',
     price: 59.99,
-    compareAtPrice: 79.99,
     image: '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
     hoverImage: '/images/tour-pure-men-women-duo-square__073e6925.webp',
     gallery: ['/images/tour-pure-men-open-steep-square__e4fb9a62.webp', '/images/tour-pure-men-women-duo-square__073e6925.webp'],
@@ -113,7 +112,6 @@ export const trainingSystems: Product[] = [
     image: '/images/bundle-men-v3__14b97756.webp',
     gallery: ['/images/bundle-men-v3__14b97756.webp', '/images/tour-pure-men-open-steep-square__e4fb9a62.webp',
     '/images/laser-on-grip__ead9a20d.webp', '/images/book-tour-pure-edition__7bc2b597.webp'],
-    badge: 'Pre-Order',
     description:
       "Everything you need to build your swing path, in one box. The Tour Pure Men's Golf Training System - the 3.8 lb, 18-inch men's model - is 5-in-1 and also teaches path, plane and clubface position; the Tour Pure Laser Path Trainer screws into its grip and shows your path on the mat as you swing. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.",
     features: [
@@ -124,10 +122,10 @@ export const trainingSystems: Product[] = [
     ],
     specs: [
       "In the box: the Tour Pure Men's Golf Training System and the Tour Pure Laser Path Trainer",
-      'Pre-order: ships within 5-7 business days',
+      'Ships within 5-7 business days',
     ],
     inStock: true,
-    preorder: true,
+    // The laser is bought in per order, about 3 days (Jay, 24 Dec 2026).
     shipsIn: '5-7 business days',
   },
   {

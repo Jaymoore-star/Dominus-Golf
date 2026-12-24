@@ -193,11 +193,15 @@ export function ProductInfo({
 
       {/* Pre-order: payment is taken at checkout, so the page says so before
           the button rather than in the fine print. */}
-      {product.preorder && (
+      {product.inStock && (product.preorder || product.shipsIn) && (
         <div className="mb-4 border-l-4 border-accent bg-accent/5 px-4 py-3">
-          <p className="font-sans text-sm font-semibold text-foreground">Pre-order</p>
+          <p className="font-sans text-sm font-semibold text-foreground">
+            {product.preorder ? 'Pre-order' : `Ships within ${product.shipsIn}`}
+          </p>
           <p className="font-sans text-xs text-muted-foreground mt-1 leading-relaxed">
-            {product.shipsIn
+            {!product.preorder
+              ? 'This one takes a little longer to ship than our other products.'
+              : product.shipsIn
               ? `Order now and it ships within ${product.shipsIn}.`
               : 'Order now and we will ship as soon as stock arrives.'}{' '}
             Payment is taken at checkout.

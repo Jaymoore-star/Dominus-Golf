@@ -40,9 +40,9 @@ Video 1 first.** Videos 2 and 3 are cut-downs that reuse its assets.
 
 | Item | Price |
 |---|---|
-| Tour Pure Men | **$59.99** (was $79.99), in stock, "Best Seller" |
-| Tour Pure Pro Path Bundle, men's (trainer + laser) | $69.99 (was $79.98), **pre-order**, ships in 5-7 business days |
-| Tour Pure Laser Path Trainer | $19.99, pre-order |
+| Tour Pure Men | **$59.99**, in stock |
+| Tour Pure Pro Path Bundle, men's (trainer + laser) | $69.99 ($79.98 if bought separately), ships in 5-7 business days |
+| Tour Pure Laser Path Trainer | $19.99, ships in 5-7 business days |
 | Feel Right Band | $19.99 |
 | Tees | $19.99 |
 
@@ -183,7 +183,7 @@ and here's the tool that fixes it.
 | 11.0-14.5 | Product reveal on the music hit: Tour Pure cutout rotates or slides in on black, gold rim light | **TOUR PURE**, with *The feedback your swing has been missing.* |
 | 14.5-20.0 | Three fast "in use" cards (red-shirt golfer: trainer on the course, then chipping, then on the green) | ✓ Immediate feedback, every rep · ✓ Full swing, chipping, putting · ✓ Train anywhere |
 | 20.0-24.0 | Close-up of the real grass photo, slow push | *You feel it when it's wrong. You feel it when it's right.* |
-| 24.0-27.0 | Book image slides in beside the trainer | **$59.99** (~~$79.99~~), with *+ FREE 90-day training program* |
+| 24.0-27.0 | Book image slides in beside the trainer | **$59.99**, with *+ FREE 90-day training program* |
 | 27.0-30.0 | Black end card: the Dominus logo in gold, gold button shape | **Shop the Tour Pure** · dominusgolf.com |
 
 **Optional voiceover (about 70 words):**
@@ -202,7 +202,7 @@ and here's the tool that fixes it.
 | 0.0-2.5 | Close-up of the hinge (`2021-03-09` image), fast push-in | **FEEL IT.** |
 | 2.5-5.0 | Laser-on-grip image, with an animated red laser line drawn across the frame | **SEE IT.** |
 | 5.0-8.0 | Red-shirt golfer on the course | **FIX IT.** |
-| 8.0-12.0 | Bundle image | **Pro Path Bundle: Tour Pure + Laser**, with *$69.99 · Pre-order, ships in 5-7 business days* |
+| 8.0-12.0 | Bundle image | **Pro Path Bundle: Tour Pure + Laser**, with *$69.99 · Ships in 5-7 business days* |
 | 12.0-15.0 | End card | **dominusgolf.com** |
 
 Before rendering, check the site: if the bundle is no longer a pre-order,

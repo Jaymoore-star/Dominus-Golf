@@ -64,7 +64,7 @@ export const FAQS: Faq[] = [
     id: 'shipping',
     question: 'When will my order ship?',
     answer:
-      'In-stock orders are processed within 1-3 business days and arrive 3-7 business days after that. Pre-order items show their ship window on the product page. Shipping is a flat $6.99, and free on orders over $150. We ship within the United States only.',
+      'In-stock orders are processed within 1-3 business days and arrive 3-7 business days after that. Items that take longer show their ship time on the product page. Shipping is a flat $6.99, and free on orders over $150. We ship within the United States only.',
     link: { label: 'Shipping policy', to: '/shipping-policy' },
     onProductPage: true,
   },

@@ -46,7 +46,7 @@ export type OrderEmailParams = {
 
 function preorderLine(shipsIn?: string): string {
   return shipsIn
-    ? `Your order includes a pre-order item. It ships within ${shipsIn}.`
+    ? `Your order includes an item that takes a little longer. Your order ships within ${shipsIn}.`
     : `Your order includes a pre-order item. We will ship it as soon as stock arrives.`
 }
 

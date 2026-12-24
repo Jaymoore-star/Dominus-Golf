@@ -292,6 +292,8 @@ export function productJsonLd(
     priceCurrency: 'USD',
     availability: product.preorder
       ? 'https://schema.org/PreOrder'
+      : product.inStock && product.shipsIn
+      ? 'https://schema.org/BackOrder'
       : product.inStock
       ? 'https://schema.org/InStock'
       : 'https://schema.org/OutOfStock',
@@ -331,8 +333,8 @@ export function productJsonLd(
         // "Processed within 1-3 business days", then "standard 3-7 business days".
         handlingTime: {
           '@type': 'QuantitativeValue',
-          minValue: 1,
-          maxValue: 3,
+          minValue: product.shipsIn ? 5 : 1,
+          maxValue: product.shipsIn ? 7 : 3,
           unitCode: 'DAY',
         },
         transitTime: {

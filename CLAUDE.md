@@ -310,9 +310,10 @@ so they still type-check while the route is gone.
   lead time to the page and the email; without it they say "as soon as stock
   arrives". Currently (Jay, 30 Sep 2026):
   - `laser-path-trainer` ($19.99) and `tour-pure-pro-path-bundle-men` ($69.99,
-    $79.98 if bought separately): ships within 5-7 business days, because the lasers land in about
-    4. **When they land, remove `preorder` and `shipsIn` from both**, which also
-    puts them in the Merchant feed.
+    $79.98 if bought separately): **not pre-orders** (Jay, 24 Dec 2026). Lasers are
+    not on hand; they are bought in per order, about 3 days, so both carry only
+    `shipsIn: '5-7 business days'`. That keeps them out of the Merchant feed. When
+    lasers are on the shelf, remove `shipsIn` from both.
   - `tour-pure-pro-path-bundle-women` ($59.99, $69.98 if bought separately; Women's Tour Pure is
     $49.99 since 20 Dec 2026 - women's products are priced below men's) and `-jr` ($49.99, $59.98 if bought separately):
     **on the restock waitlist, not pre-order** (Jay, 12 Dec 2026): both
@@ -321,6 +322,8 @@ so they still type-check while the route is gone.
     When stock lands, set `inStock: true` on the trainer and its bundle.
     The Jr bundle image uses the other bundles' layout with the Tour Pure Jr
     product photo on top, since there is no cutout of the Jr trainer.
+- **Tour Pure Men has no "was" price** (Jay, 24 Dec 2026): no record of it selling
+  at the old $79.99. Do not add `compareAtPrice` without a real former price.
 - **There is no bundle system:** a bundle is an ordinary catalogue product.
   Bundles sit in `training-system` on purpose, so the free-PDF rule covers them.
 - **Free PDF with every trainer:** `backend/digitalGoods.ts` adds the Ultimate

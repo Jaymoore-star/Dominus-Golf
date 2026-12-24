@@ -37,7 +37,6 @@ export const accessories: Product[] = [
     price: 19.99,
     image: '/images/laser-on-grip__ead9a20d.webp',
     gallery: ['/images/laser-on-grip__ead9a20d.webp', '/images/laser-length__a28d8e71.webp'],
-    badge: 'Pre-Order',
     description:
       'Master your swing plane with real-time laser feedback. The Tour Pure Laser Path Trainer screws into the rear port of your Tour Pure grip and projects a red laser line onto the mat, so you watch your backswing and downswing paths as you make them.',
     features: [
@@ -55,7 +54,7 @@ export const accessories: Product[] = [
       'Length: 2.99 in',
     ],
     inStock: true,
-    preorder: true,
+    // Bought in per order, about 3 days (Jay, 24 Dec 2026).
     shipsIn: '5-7 business days',
   },
   {

@@ -8,7 +8,7 @@ import { products } from "../src/data/products"
  * Pre-order products by catalogue name (a Square line item carries only the
  * name), mapped to their lead time, or null when it ships "when stock arrives".
  */
-const preorderShipsIn = new Map(products.filter((p) => p.preorder).map((p) => [p.name, p.shipsIn ?? null]))
+const preorderShipsIn = new Map(products.filter((p) => p.inStock && (p.preorder || p.shipsIn)).map((p) => [p.name, p.shipsIn ?? null]))
 
 /**
  * What the email says about pre-orders. The order ships together, so the

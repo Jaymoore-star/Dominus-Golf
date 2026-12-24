@@ -87,9 +87,9 @@ export type Product = {
    */
   preorder?: boolean;
   /**
-   * A pre-order's lead time, e.g. '5-7 business days', when stock is already
-   * on its way. Without it the page and the order email say "as soon as stock
-   * arrives". Phrase it to follow "ships within".
+   * Longer lead time than the usual 1-3 business days, e.g. '5-7 business days'.
+   * Shown on the card, the page and the order email. Works with or without
+   * `preorder`: the laser is ordinary stock that is bought in per order.
    */
   shipsIn?: string;
   /**

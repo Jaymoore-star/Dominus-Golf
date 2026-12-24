@@ -239,11 +239,11 @@ function itemXml(product: Product, size: string | null): string {
  * preorder` to carry an `availability_date`, and a rolling `shipsIn` lead time
  * is not a date: one baked into a static feed goes stale between deploys.
  * Advertising one as in_stock would be an availability mismatch, which Google
- * disapproves. They join the feed on their own once `preorder` is removed,
- * which for a `shipsIn` item is the day its stock lands.
+ * disapproves. `shipsIn` items (bought in per order, so not on the shelf) stay out
+ * for the same reason. They join the feed once `shipsIn` is removed.
  */
 export function feedProducts(): Product[] {
-  return products.filter((product) => !product.digital && !product.preorder);
+  return products.filter((product) => !product.digital && !product.preorder && !product.shipsIn);
 }
 
 export function buildMerchantFeed(): string {
