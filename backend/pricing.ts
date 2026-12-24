@@ -118,6 +118,12 @@ export function resolveCart(
       return { ok: false, error: `${label} is no longer available. Please remove it from your bag.` }
     }
 
+    // Not on sale (Women's and Jr until stock lands). The site already hides the
+    // buttons; this is what stops an old bag or a hand-written request.
+    if (!product.inStock) {
+      return { ok: false, error: `${product.name} is not available yet. Please remove it from your bag.` }
+    }
+
     const variant = resolveVariant(product, item.variant)
     if (!variant.ok) {
       const label = product.variants?.[0]?.label?.toLowerCase() ?? "option"

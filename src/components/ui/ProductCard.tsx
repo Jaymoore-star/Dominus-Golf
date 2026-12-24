@@ -11,6 +11,8 @@ import { createCheckoutSession } from '../../lib/checkout';
 import { resolveCardVariant, variantLabel, variantDescriptor } from '../../lib/productVariants';
 import { trackBeginCheckout } from '../../lib/analytics';
 import { responsiveImage } from '../../lib/responsiveImage';
+import { waitlistModel } from '../../lib/waitlist';
+import { href } from '../../lib/routerLinks';
 
 interface ProductCardProps {
   product: Product;
@@ -83,6 +85,12 @@ export function ProductCard({ product, aspectRatio = 'square', priority = false 
     } finally {
       setIsBuyingNow(false);
     }
+  };
+
+  const handleJoinWaitlist = (e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    void navigate({ to: href(`/waitlist?model=${waitlistModel(product.id)}`) });
   };
 
   const handleToggleWishlist = (e: React.MouseEvent) => {
@@ -217,6 +225,19 @@ export function ProductCard({ product, aspectRatio = 'square', priority = false 
             Labels are 12px. Letter-spacing tightens from lg up, where the two
             buttons share a ~105px-wide card: at widest spacing "Add to Bag"
             plus its icon measures ~104px and would wrap. */}
+        {/* Not on sale yet: the waitlist instead of greyed-out buy buttons, which
+            read as "for sale" (Jay, 24 Dec 2026). A button, not a link, because
+            the whole card is already a link. */}
+        {!product.inStock && waitlistModel(product.id) ? (
+          <div className="mt-auto pt-3">
+            <button
+              onClick={handleJoinWaitlist}
+              className="w-full py-3 lg:py-2.5 btn-outline-dark font-sans text-xs font-semibold tracking-widest lg:tracking-wider uppercase transition-colors duration-200"
+            >
+              Join the Waitlist
+            </button>
+          </div>
+        ) : (
         <div className="grid grid-cols-1 gap-2 mt-auto pt-3 lg:grid-cols-2">
           <button
             onClick={handleAddToCart}
@@ -234,6 +255,7 @@ export function ProductCard({ product, aspectRatio = 'square', priority = false 
             {isBuyingNow ? <Loader2 size={12} className="animate-spin" /> : product.preorder ? 'Pre-Order' : 'Buy Now'}
           </button>
         </div>
+        )}
       </div>
     </Link>
   );

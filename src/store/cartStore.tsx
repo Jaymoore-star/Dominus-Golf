@@ -25,12 +25,14 @@ import {
   writeCartOwner,
 } from '../lib/basketStorage';
 
-/** Rehydrate stored lines into cart items, dropping ids no longer in the catalog. */
+/** Rehydrate stored lines into cart items, dropping ids no longer in the catalog
+    and products not on sale: a bag saved while Women's or Jr was in stock could
+    otherwise still check out (24 Dec 2026). */
 function linesToItems(lines: StoredCartLine[]): CartItem[] {
   return lines
     .map((line): CartItem | null => {
       const product = products.find((p) => p.id === line.id);
-      if (!product) return null;
+      if (!product?.inStock) return null;
       return {
         product,
         quantity: Math.max(1, Math.floor(line.quantity)),
@@ -61,7 +63,7 @@ function loadPersistedItems(): CartItem[] {
     return parsed
       .map((entry): CartItem | null => {
         const product = products.find((p) => p.id === entry.id);
-        if (!product) return null;
+        if (!product?.inStock) return null;
         const quantity = Math.max(1, Math.floor(Number(entry.quantity) || 1));
         return {
           product,
@@ -306,6 +308,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
    */
   const addItem = useCallback(
     (product: Product, opts?: { track?: boolean; variant?: string }) => {
+      if (!product.inStock) return;
       dispatch({ type: 'ADD_ITEM', product, variant: opts?.variant });
       if (opts?.track !== false) trackAddToCart(product);
     },

@@ -6,6 +6,8 @@ import toast from 'react-hot-toast';
 
 import { createCheckoutSession } from '../lib/checkout';
 import { variantDescriptor } from '../lib/productVariants';
+import { waitlistModel } from '../lib/waitlist';
+import { href } from '../lib/routerLinks';
 
 import { products } from '../data/products';
 import { useCart } from '../store/cartStore';
@@ -119,6 +121,7 @@ export function ProductPage() {
   }
 
   const handleBuyNow = async () => {
+    if (!product.inStock) return;
     if (!ensureCheckoutAuth({ type: 'buyNow', productId: id, quantity, variant: selectedVariant })) return;
     // Always generate a Square payment link dynamically from the backend
     // (access token + location ID) so no per-product links are needed.
@@ -321,6 +324,13 @@ export function ProductPage() {
                 <><Loader2 size={12} className="animate-spin" /> Preparing…</>
               ) : product.preorder ? 'Pre-Order' : 'Buy Now'}
             </button>
+          ) : waitlistModel(product.id) ? (
+            <Link
+              to={href(`/waitlist?model=${waitlistModel(product.id)}`)}
+              className="shrink-0 px-6 py-3 font-sans font-semibold text-xs tracking-widest uppercase btn-primary-black transition-colors duration-200"
+            >
+              Join Waitlist
+            </Link>
           ) : (
             <button
               onClick={handleAddToCart}
