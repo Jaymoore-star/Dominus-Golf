@@ -91,10 +91,10 @@ export function TrustLine() {
 
 /* ─── 2. See it - the four readings ───────────────────────────────────── */
 const READINGS = [
-  { word: 'Open', img: '/images/reading-open__edafcd25.webp', means: 'TOUR side: the clubface is open.' },
-  { word: 'Closed', img: '/images/reading-closed__8521a3c5.webp', means: 'TOUR side: the clubface is closed.' },
-  { word: 'Steep', img: '/images/reading-steep__653953e4.webp', means: 'PURE side: the swing plane is too steep.' },
-  { word: 'Flat', img: '/images/reading-flat__ed12c411.webp', means: 'PURE side: the swing plane is too flat.' },
+  { word: 'Open', img: '/images/reading-open-grass__a406ed97.webp', means: 'TOUR side: the clubface is open.' },
+  { word: 'Closed', img: '/images/reading-closed-grass__c0b5be68.webp', means: 'TOUR side: the clubface is closed.' },
+  { word: 'Steep', img: '/images/reading-steep-grass__b037de89.webp', means: 'PURE side: the swing plane is too steep.' },
+  { word: 'Flat', img: '/images/reading-flat-grass__c761d8f3.webp', means: 'PURE side: the swing plane is too flat.' },
 ];
 
 export function SeeItReadings() {
@@ -109,7 +109,7 @@ export function SeeItReadings() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
           {READINGS.map((r) => (
             <div key={r.word} className="min-w-0">
-              <img src={r.img} alt={`Tour Pure showing ${r.word.toUpperCase()}`} loading="lazy" decoding="async" className="w-full aspect-square object-cover" />
+              <img src={r.img} alt={`Tour Pure on green grass showing ${r.word.toUpperCase()}`} loading="lazy" decoding="async" className="w-full aspect-square object-cover" />
               <p className="font-serif text-xl font-bold mt-4">{r.word}</p>
               <p className="font-sans text-sm text-neutral-600 mt-1">{r.means}</p>
             </div>
