@@ -7,6 +7,7 @@ import {
   SeeItReadings,
   ShopTourPure,
   WhereStarting,
+  DialInYourMiss,
   TruImpactBand,
   ShortGameBand,
   TaughtBackwards,
@@ -32,6 +33,7 @@ export function HomePage() {
         <SeeItReadings />
         <ShopTourPure />
         <WhereStarting />
+        <DialInYourMiss />
         <TruImpactBand />
         <ShortGameBand />
         <TaughtBackwards />
