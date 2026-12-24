@@ -221,7 +221,7 @@ export function WhereStarting() {
 
 /* ─── 3c. Competing: dial in your miss ────────────────────────────────── */
 // For players who already understand ball flight, so no explaining curve (Jay,
-// 24 Dec 2026). The white logo shows direction only, not where on the face the
+// 24 Dec 2026). Never call Tour Pure a "bar" (Jay). The white logo shows direction only, not where on the face the
 // ball is struck. The Competing card above jumps here.
 const FOUR_READS = [
   { title: 'Swing path', body: 'Where the club is traveling through impact.' },
@@ -240,7 +240,7 @@ export function DialInYourMiss() {
           You already have a swing. What matters now is what the clubface is doing at impact.
         </p>
         <p className="font-sans text-base text-muted-foreground mt-3 max-w-2xl">
-          Picture the Tour Pure bar as your clubface and the white logo as the ball. Swing slowly, stop at impact and
+          Picture Tour Pure as your clubface and the white logo as the ball. Swing slowly, stop at impact and
           look down.
         </p>
         <h3 className={`font-serif text-2xl font-bold mt-10 ${GOLD}`}>Four things to read. One training system.</h3>
