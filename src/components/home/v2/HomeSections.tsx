@@ -269,7 +269,6 @@ export function ShortGameBand() {
         <div className="min-w-0 md:col-span-2 md:order-2">
           <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Chipping</h3>
           <p className="font-sans text-lg text-foreground mt-3">Move the same trainer to your wedge. Let the logo pass the ball through impact.</p>
-          <p className="font-sans text-lg text-foreground mt-3">The higher the logo, the higher the ball flight, even in sand.</p>
         </div>
         <img
           src="/images/truimpact-short-game-chipping__fe45e659.webp"
