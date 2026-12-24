@@ -385,7 +385,8 @@ so they still type-check while the route is gone.
   `0014_restock_waitlist.sql` widens the check constraint). Counts per model are
   the demand numbers for the next manufacturing order:
   `select product, count(*) from public.beta_signups group by product;`
-- `?model=women|jr` preselects a model. An out-of-stock Tour Pure product page
+- `?model=women|jr` shows only that model's waitlist (Jay, 24 Dec 2026: never both
+  from a card); plain `/waitlist` asks which. An out-of-stock Tour Pure product page
   shows a "Join the Restock Waitlist" button that links there
   (`ProductInfo.tsx`, `waitlistModel()`). Also in the footer.
 - No email is sent on sign-up; Jay emails the list when stock lands.

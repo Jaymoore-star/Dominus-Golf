@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
+import { useRouterState } from '@tanstack/react-router';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
@@ -9,31 +10,31 @@ import { BetaSignup, type BetaProduct } from '../components/BetaSignup';
  *
  * Emails go to Supabase `beta_signups` with product = tour-pure-men / -women /
  * -jr (migration 0014), so the counts per model show how many of each to
- * order. `?model=women` or `?model=jr` preselects a model; out-of-stock product
- * pages link here that way. The prerendered HTML is the Women's default.
+ * order. `?model=women` or `?model=jr` shows THAT waitlist only, with no trace of
+ * the other model (Jay, 24 Dec 2026); the cards and product pages link here that
+ * way. Plain /waitlist (footer, FAQ) has no model to go on, so it asks.
  *
  * Copy states only what the catalogue already says: no restock date, no price
  * promise, no performance claim.
  */
 
-type Model = { id: BetaProduct; label: string; short: string };
+type Model = { id: BetaProduct; label: string; short: string; name: string; when: string };
 
 // Men's is left off while it is in stock (Jay, 10 Dec 2026) - it has a Buy
 // button instead. Put this line back when it sells out:
-//   { id: 'tour-pure-men', label: "Men's", short: 'men' },
+//   { id: 'tour-pure-men', label: "Men's", short: 'men', name: "Tour Pure Men's", when: '...' },
 const MODELS: Model[] = [
-  { id: 'tour-pure-women', label: "Women's", short: 'women' },
-  { id: 'tour-pure-jr', label: 'Junior', short: 'jr' },
+  { id: 'tour-pure-women', label: "Women's", short: 'women', name: "Tour Pure Women's", when: 'Q1 2027' },
+  { id: 'tour-pure-jr', label: 'Junior', short: 'jr', name: 'Tour Pure Jr', when: 'Q2 2027' },
 ];
 
 export function WaitlistPage() {
-  const [model, setModel] = useState<Model>(MODELS[0]);
-
-  useEffect(() => {
-    const wanted = new URLSearchParams(window.location.search).get('model');
-    const match = MODELS.find((m) => m.short === wanted);
-    if (match) setModel(match);
-  }, []);
+  const search = useRouterState({ select: (state) => state.location.searchStr });
+  const wanted = new URLSearchParams(search).get('model');
+  // Set when the link named a model: the page is then about that one only.
+  const only = MODELS.find((m) => m.short === wanted);
+  const [picked, setPicked] = useState<Model>(MODELS[0]);
+  const model = only ?? picked;
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -42,16 +43,19 @@ export function WaitlistPage() {
       <section className="band-dark bg-muted py-20 sm:py-28 border-b border-border">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="font-sans text-[11px] font-semibold tracking-[0.35em] uppercase text-accent mb-5">
-            Tour Pure waitlist
+            {only ? `${only.name} waitlist` : 'Tour Pure waitlist'}
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl font-bold text-foreground leading-[1.08] mb-6">
             Be first when yours is ready.
           </h1>
           <p className="font-sans text-lg text-muted-foreground leading-relaxed mb-10 max-w-2xl">
-            Women's is coming Q1 2027. Jr is coming Q2 2027. Pick your model and leave your email. You'll hear from us
-            the moment it's ready to ship, before anyone else.
+            {only
+              ? `${only.name} is coming ${only.when}. Leave your email.`
+              : "Women's is coming Q1 2027. Jr is coming Q2 2027. Pick your model and leave your email."}{' '}
+            You'll hear from us the moment it's ready to ship, before anyone else.
           </p>
 
+          {!only && (
           <fieldset className="mb-6">
             <legend className="font-sans text-xs font-semibold tracking-widest uppercase text-muted-foreground mb-3">
               Which model?
@@ -64,7 +68,7 @@ export function WaitlistPage() {
                     key={m.id}
                     type="button"
                     aria-pressed={active}
-                    onClick={() => setModel(m)}
+                    onClick={() => setPicked(m)}
                     className={`min-h-[48px] px-6 font-sans text-sm font-semibold tracking-wider uppercase border transition-colors ${
                       active
                         ? 'border-accent bg-accent/15 text-accent'
@@ -77,6 +81,7 @@ export function WaitlistPage() {
               })}
             </div>
           </fieldset>
+          )}
 
           <div className="max-w-xl">
             {/* key: a new form per model, so joining one list leaves the others open */}
