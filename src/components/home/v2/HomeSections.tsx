@@ -297,13 +297,39 @@ export function ShortGameBand() {
 }
 
 /* ─── 6. Golf is taught backwards ─────────────────────────────────────── */
+// Same four steps and one-liners as BeginnerSteps.tsx (approved by Jay, 23 Dec
+// 2026). Keep the two in step.
+const GREEN_TO_TEE = [
+  { title: 'Putt', body: 'The shortest motion in golf. Learn to repeat it first.' },
+  { title: 'Chip', body: 'The same idea, a little longer.' },
+  { title: 'Build the swing', body: 'One position at a time, slowly.' },
+  { title: 'Full swing', body: 'Now take it back to the tee.' },
+];
+
 export function TaughtBackwards() {
   const photo = '/images/tour-pure-putting-green__2d8e79cf.webp';
   return (
     <section className="bg-[#08090A]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <h2 className={H2}>Golf is taught backwards.</h2>
-        <p className="font-sans text-base text-muted-foreground mt-3">Start on the green. Work back to the tee.</p>
+        <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
+          Most golfers get a driver and a bucket of balls on day one. The longest, hardest swing comes first, and the
+          green comes last.
+        </p>
+        <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">Start on the green. Work back to the tee.</p>
+        <ol className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-8">
+          {GREEN_TO_TEE.map((d, i) => (
+            <li key={d.title} className="border-t border-accent/50 pt-4">
+              <p className="font-sans text-lg font-semibold text-foreground mb-1">
+                <span className={GOLD}>{i + 1}</span> {d.title}
+              </p>
+              <p className="font-sans text-base text-muted-foreground">{d.body}</p>
+            </li>
+          ))}
+        </ol>
+        <Link to="/beginners" className={`${BUTTON} mt-8`}>
+          Learn each step
+        </Link>
       </div>
       <img
         src={photo}
