@@ -142,7 +142,7 @@ export const PAGE_SEO = {
   '/mycoach': {
     title: 'MyCoach / My Caddie Golf App - Join the Beta',
     description:
-      'MyCoach / My Caddie has four tiers, each with its own golf coach and caddie, plus the Tour Pure 90-day program. Join the beta tester list.',
+      'MyCoach / My Caddie is your golf coach for practice and your caddie on the course, built around the Tour Pure 90-day program. Join the beta tester list.',
     breadcrumb: [{ name: 'MyCoach / My Caddie', path: '/mycoach' }],
   },
   '/truimpact': {
