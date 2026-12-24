@@ -60,10 +60,7 @@ export function HeroRange() {
           <br />
           Same miss on the course.
         </p>
-        <p className="font-sans text-base text-white/85 mt-3 mb-6">
-          Every bucket, the same question. What did I just do?
-        </p>
-        <Link to="/tour-pure-readings" className={BUTTON}>
+        <Link to="/tour-pure-readings" className={`${BUTTON} mt-6`}>
           See yours
         </Link>
       </div>
