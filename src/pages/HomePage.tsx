@@ -3,6 +3,7 @@ import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
 import {
   HeroRange,
+  TrustLine,
   SeeItReadings,
   ShopTourPure,
   WhereStarting,
@@ -27,6 +28,7 @@ export function HomePage() {
       <Navbar />
       <main>
         <HeroRange />
+        <TrustLine />
         <SeeItReadings />
         <ShopTourPure />
         <WhereStarting />

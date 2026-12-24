@@ -76,6 +76,26 @@ export function HeroRange() {
   );
 }
 
+/* ─── 1b. Trust line ──────────────────────────────────────────────────── */
+// Wording approved by Jay 23 Dec 2026. The guarantee covers Tour Pure only (see
+// ShippingPolicyPage). The link goes to About, which carries the full SKLZ
+// history and the "not affiliated" statement.
+export function TrustLine() {
+  return (
+    <section aria-label="Why golfers can trust Dominus Golf" className="bg-[#131417]">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <p className="font-sans text-base text-foreground">
+          30-day money-back guarantee on Tour Pure. Veteran-owned. From the inventor of the design sold as the SKLZ
+          Power Position Swing Trainer.{' '}
+          <Link to="/about" className="font-semibold underline underline-offset-4">
+            Our story
+          </Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
 /* ─── 2. See it - the four readings ───────────────────────────────────── */
 const READINGS = [
   { word: 'Open', img: '/images/reading-open__edafcd25.webp', means: 'TOUR side: the clubface is open.' },
@@ -113,9 +133,9 @@ export function SeeItReadings() {
 }
 
 /* ─── 3. Shop Tour Pure ───────────────────────────────────────────────── */
-const SHOP_IDS: { id: string; note?: string }[] = [
-  { id: 'tour-pure-men' },
-  { id: 'tour-pure-pro-path-bundle-men', note: 'Tour Pure + Laser Path Trainer' },
+const SHOP_IDS: { id: string; note?: string; freeGuide?: boolean }[] = [
+  { id: 'tour-pure-men', freeGuide: true },
+  { id: 'tour-pure-pro-path-bundle-men', note: 'Tour Pure + Laser Path Trainer', freeGuide: true },
   // Not a restock: neither has gone on sale yet (Jay, 23 Dec 2026). Drop the note when it does.
   { id: 'tour-pure-women', note: 'Coming Q1 2027' },
   { id: 'tour-pure-jr', note: 'Coming Q2 2027' },
@@ -136,7 +156,7 @@ export function ShopTourPure() {
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>Shop Tour Pure</h2>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
-          {SHOP_IDS.map(({ id, note }) => {
+          {SHOP_IDS.map(({ id, note, freeGuide }) => {
             const p = findProduct(id);
             if (!p) return null;
             return (
@@ -153,6 +173,7 @@ export function ShopTourPure() {
                 </div>
                 <p className="font-sans text-base font-semibold text-foreground mt-3 truncate">{p.name}</p>
                 <p className="font-sans text-sm text-muted-foreground">{stockNote(id, note)}</p>
+                {freeGuide && <p className="font-sans text-sm text-foreground">Free 90-day guide included</p>}
               </Link>
             );
           })}
