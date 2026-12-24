@@ -35,7 +35,7 @@ export const FILE_DATES: Record<string, string> = {
   "src/pages/AffiliatesPage.tsx": "2026-12-03",
   "src/pages/AuthConfirmedPage.tsx": "2026-07-28",
   "src/pages/AuthResetPasswordPage.tsx": "2026-08-11",
-  "src/pages/BeginnersPage.tsx": "2026-12-23",
+  "src/pages/BeginnersPage.tsx": "2026-12-24",
   "src/pages/BlogPage.tsx": "2026-12-09",
   "src/pages/BlogPostPage.tsx": "2026-12-09",
   "src/pages/BundlesPage.tsx": "2026-12-03",
@@ -69,6 +69,6 @@ export const FILE_DATES: Record<string, string> = {
   "src/pages/TourPureReadingsPage.tsx": "2026-12-22",
   "src/pages/TourPureVsOrangeWhipPage.tsx": "2026-12-23",
   "src/pages/TruImpactPage.tsx": "2026-12-23",
-  "src/pages/WaitlistPage.tsx": "2026-12-23",
+  "src/pages/WaitlistPage.tsx": "2026-12-24",
   "src/pages/WishlistPage.tsx": "2026-07-30",
 };
