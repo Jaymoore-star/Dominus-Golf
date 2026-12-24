@@ -55,10 +55,6 @@ export function HeroRange() {
         style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 38%, rgba(0,0,0,0) 70%)' }}
       />
       <div className="absolute inset-x-0 bottom-0 max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
-        {/* The page's only H1 (positioning line, Jay 12 Dec 2026; docs/SEO.md §3f). */}
-        <h1 className="font-sans text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-white/80 mb-4 max-w-2xl">
-          Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position
-        </h1>
         <p className={`${H2} text-white`}>
           Hours on the range.
           <br />
@@ -152,6 +148,11 @@ export function ShopTourPure() {
     <section id="training" className="bg-background py-14 sm:py-16">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>Shop Tour Pure</h2>
+        {/* The page's only H1 (positioning line, Jay 12 Dec 2026; docs/SEO.md §3f).
+            Moved here from the hero photo (Jay, 24 Dec 2026). */}
+        <h1 className="font-sans text-base text-muted-foreground mt-3">
+          Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position
+        </h1>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
           {SHOP_IDS.map(({ id, note, freeGuide }) => {
             const p = findProduct(id);
