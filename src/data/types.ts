@@ -28,7 +28,13 @@ export type Product = {
    */
   audience?: 'men' | 'women' | 'junior';
   price: Money;
+  /** A FORMER price, shown struck through with "Save $X". Only for a price this
+      product was really offered at, recently and for a good while (16 CFR 233.1). */
   compareAtPrice?: Money;
+  /** Bundles: what the parts cost bought separately today. Labelled as that and
+      never struck through, since the bundle itself was never sold at it. Must
+      equal the sum of the parts' current prices. */
+  separatePrice?: Money;
   image: string;
   hoverImage?: string;
   gallery?: string[];

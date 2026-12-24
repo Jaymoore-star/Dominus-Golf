@@ -182,6 +182,12 @@ export function ProductCard({ product, aspectRatio = 'square', priority = false 
           </div>
         </div>
 
+        {product.separatePrice && (
+          <p className="text-[11px] font-sans text-muted-foreground mb-1">
+            ${product.separatePrice.toFixed(2)} if bought separately
+          </p>
+        )}
+
         {/* Pre-orders show their ship window on the card itself, so a shopper
             sees when it ships before opening the page (audit, 13 Dec 2026). */}
         {product.preorder && product.shipsIn && (

@@ -121,6 +121,11 @@ export function ProductInfo({
             Save ${(product.compareAtPrice - product.price).toFixed(2)}
           </span>
         )}
+        {product.separatePrice && (
+          <span className="font-sans text-sm text-muted-foreground">
+            ${product.separatePrice.toFixed(2)} if bought separately
+          </span>
+        )}
       </div>
 
       {/* A user test (12 Dec 2026) asked "is this in person or not in person?" -

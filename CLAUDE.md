@@ -310,11 +310,11 @@ so they still type-check while the route is gone.
   lead time to the page and the email; without it they say "as soon as stock
   arrives". Currently (Jay, 30 Sep 2026):
   - `laser-path-trainer` ($19.99) and `tour-pure-pro-path-bundle-men` ($69.99,
-    was $79.98): ships within 5-7 business days, because the lasers land in about
+    $79.98 if bought separately): ships within 5-7 business days, because the lasers land in about
     4. **When they land, remove `preorder` and `shipsIn` from both**, which also
     puts them in the Merchant feed.
-  - `tour-pure-pro-path-bundle-women` ($59.99, was $69.98; Women's Tour Pure is
-    $49.99 since 20 Dec 2026 - women's products are priced below men's) and `-jr` ($49.99, was $59.98):
+  - `tour-pure-pro-path-bundle-women` ($59.99, $69.98 if bought separately; Women's Tour Pure is
+    $49.99 since 20 Dec 2026 - women's products are priced below men's) and `-jr` ($49.99, $59.98 if bought separately):
     **on the restock waitlist, not pre-order** (Jay, 12 Dec 2026): both
     trainers are out of stock, so `inStock: false` and the product page shows
     "Join the Restock Waitlist" (`waitlistModel()` maps them to `women`/`jr`).
