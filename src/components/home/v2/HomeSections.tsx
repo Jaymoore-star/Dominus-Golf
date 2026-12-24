@@ -200,6 +200,7 @@ const STARTS = [
   { who: 'Women', line: 'A Tour Pure made for you. Coming Q1 2027.', to: '/waitlist?model=women' },
   { who: 'Parents', line: 'Start them on the green. Tour Pure Jr, coming Q2 2027.', to: '/waitlist?model=jr' },
   { who: 'Instructors', line: 'Homework your students can see.', to: '/affiliates' },
+  { who: 'Affiliate marketers', line: 'Share Tour Pure with your audience and earn commission.', to: '/affiliates' },
 ];
 
 export function WhereStarting() {
@@ -209,7 +210,7 @@ export function WhereStarting() {
         <h2 className={H2}>Which golfer are you?</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
           {STARTS.map((s) => (
-            <a key={s.who} href={s.to} className="bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0 sm:first:col-span-2">
+            <a key={s.who} href={s.to} className="bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0">
               <p className={`font-serif text-xl font-bold ${GOLD}`}>{s.who}</p>
               <p className="font-sans text-base text-foreground mt-2">{s.line}</p>
             </a>

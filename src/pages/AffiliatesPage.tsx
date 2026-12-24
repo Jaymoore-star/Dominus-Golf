@@ -20,8 +20,8 @@ const AUDIENCE = [
     body: 'You already tell players what to buy. Get credited when they do.',
   },
   {
-    title: 'Content Creators',
-    body: 'Golf channels, newsletters and social accounts with an audience that trains.',
+    title: 'Affiliate Marketers & Creators',
+    body: 'Golf websites, channels, newsletters and social accounts with an audience that trains.',
   },
   {
     title: 'Clubs & Academies',
