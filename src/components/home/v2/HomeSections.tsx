@@ -22,6 +22,8 @@ import { responsiveImage } from '../../../lib/responsiveImage';
  * Everything is static (no Framer Motion): the prerenderer bakes
  * `initial={{ opacity: 0 }}` in as invisible text, and most of this is near
  * the fold.
+ *  - Content starts at the left edge on every screen size, never in a centred
+ *    column (Jay, 24 Dec 2026). The navbar and footer follow the same edge.
  */
 
 const GOLD = 'text-accent';
@@ -55,7 +57,7 @@ export function HeroRange() {
         className="absolute inset-0"
         style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 38%, rgba(0,0,0,0) 70%)' }}
       />
-      <div className="absolute inset-x-0 bottom-0 max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
+      <div className="absolute inset-x-0 bottom-0 max-w-[1920px] px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
         <p className={`${H2} text-white`}>
           Hours on the range.
           <br />
@@ -75,7 +77,7 @@ export function HeroRange() {
 export function TrustLine() {
   return (
     <section aria-label="Why golfers can trust Dominus Golf" className="bg-[#131417]">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 py-6">
         <p className="font-sans text-base text-foreground">
           30-day money-back guarantee on Tour Pure. Veteran-owned.{' '}
           <Link to="/about" className="font-semibold underline underline-offset-4">
@@ -98,7 +100,7 @@ const READINGS = [
 export function SeeItReadings() {
   return (
     <section className="bg-white text-neutral-900 py-16 sm:py-20">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>See it.</h2>
         <p className="font-sans text-base text-neutral-600 mt-3 max-w-xl">
           Tour Pure shows your plane, path and clubface, right in your hands, on every rep.
@@ -144,7 +146,7 @@ function stockNote(id: string, fallback?: string) {
 export function ShopTourPure() {
   return (
     <section id="training" className="bg-background py-14 sm:py-16">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>Shop Tour Pure</h2>
         {/* The page's only H1 (positioning line, Jay 12 Dec 2026; docs/SEO.md §3f).
             Moved here from the hero photo (Jay, 24 Dec 2026). */}
@@ -202,7 +204,7 @@ const STARTS = [
 export function WhereStarting() {
   return (
     <section className="bg-[#131417] py-16 sm:py-20">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>Which golfer are you?</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
           {STARTS.map((s) => (
@@ -221,7 +223,7 @@ export function WhereStarting() {
 export function TruImpactBand() {
   return (
     <section className="bg-[#08090A]">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <p className={EYEBROW}>TruImpact · Patent pending · Coming soon</p>
         <h2 className={H2}>Each club meets the ball in a different spot.</h2>
         <p className={`font-serif text-lg font-semibold mt-3 ${GOLD}`}>
@@ -243,7 +245,7 @@ export function TruImpactBand() {
 export function ShortGameBand() {
   return (
     <section className="bg-[#0E0F11]">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
         <div className="min-w-0">
           <p className={EYEBROW}>TruImpact Short Game Trainer · Coming soon</p>
           <h2 className={H2}>See where your putter and wedge are aimed.</h2>
@@ -257,7 +259,7 @@ export function ShortGameBand() {
           Get Notified
         </Link>
       </div>
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Putting</h3>
         <p className="font-sans text-lg text-foreground mt-3 mb-6 max-w-2xl">
           Clip it on your putter. Line up the logo with your target line, the same way you line up your putter. Then
@@ -274,8 +276,8 @@ export function ShortGameBand() {
       />
       {/* The trainer is for putting AND chipping, so show both (Jay, 22 Dec 2026).
           The line is from Jay's how-to tag. */}
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 grid md:grid-cols-5 gap-6 md:gap-10 items-center">
-        <div className="min-w-0 md:col-span-2 md:order-2">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-10 pb-16 grid md:grid-cols-5 gap-6 md:gap-10 items-center">
+        <div className="min-w-0 md:col-span-2">
           <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Chipping</h3>
           <p className="font-sans text-lg text-foreground mt-3">Move the same trainer to your wedge. Let the logo pass the ball through impact.</p>
         </div>
@@ -287,7 +289,7 @@ export function ShortGameBand() {
           decoding="async"
           width={900}
           height={636}
-          className="w-full h-auto block md:col-span-3 md:order-1"
+          className="w-full h-auto block md:col-span-3"
         />
       </div>
     </section>
@@ -299,7 +301,7 @@ export function TaughtBackwards() {
   const photo = '/images/tour-pure-putting-green__2d8e79cf.webp';
   return (
     <section className="bg-[#08090A]">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <h2 className={H2}>Golf is taught backwards.</h2>
         <p className="font-sans text-base text-muted-foreground mt-3">Start on the green. Work back to the tee.</p>
       </div>
@@ -383,8 +385,8 @@ export function SeeFeelRepeat() {
 export function ChampionsCompact() {
   return (
     <section id="champions" aria-labelledby="champions-heading" className="bg-[#0E0F11] py-10 sm:py-12">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="champions-heading" className={`${H2} text-center mb-6`}>
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
+        <h2 id="champions-heading" className={`${H2} mb-6`}>
           Where <span className={GOLD}>champions train.</span>
         </h2>
         <div className="grid grid-cols-1 lg:grid-cols-3 bg-card border border-white/10 rounded-lg">
@@ -416,7 +418,7 @@ export function ChampionsCompact() {
           <span className={`font-semibold ${GOLD}`}>2x Club Champion · Glen Eagle Senior Men&rsquo;s Division</span>
           <span>Ruben helped us build Tour Pure. His work is part of every Tour Pure we make, and we remember him with gratitude.</span>
         </aside>
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
+        <div className="mt-6 flex flex-wrap items-center gap-4">
           <p className={`font-serif text-xl font-bold ${GOLD}`}>Are you next?</p>
           <Link to="/shop/$category" params={{ category: 'training-system' }} className={BUTTON}>
             Shop Tour Pure
@@ -437,7 +439,7 @@ const MYCOACH_DOES = [
 export function MyCoachBand() {
   return (
     <section className="bg-[#131417]">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <p className={EYEBROW}>MyCoach / MyCaddie · Beta</p>
         <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
         <p className="font-sans text-base text-foreground mt-3">
@@ -504,7 +506,7 @@ const TEES = [
 export function WearIt() {
   return (
     <section id="apparel" className="bg-background py-16 sm:py-20">
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <div className="flex items-baseline justify-between gap-4">
           <h2 className={H2}>Wear it.</h2>
           <Link to="/shop/$category" params={{ category: 'apparel' }} className="font-sans text-sm font-semibold text-accent underline underline-offset-4">
@@ -529,7 +531,7 @@ export function WearIt() {
 /* ─── 11. Sign-off ────────────────────────────────────────────────────── */
 export function RefuseToLoseCalm() {
   return (
-    <section className="bg-[#08090A] py-16 text-center">
+    <section className="bg-[#08090A] py-16 px-4 sm:px-6 lg:px-8">
       <p className="font-serif text-3xl font-bold leading-tight text-foreground">
         Refuse to Lose!
         <br />

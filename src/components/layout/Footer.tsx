@@ -176,7 +176,7 @@ export function Footer() {
       {/* Email list. First in the footer so it is the one thing on every page
           that asks a browsing visitor to stay in touch. */}
       <div className="border-b border-white/10">
-        <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 py-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="min-w-0">
             <h2 className="font-serif text-xl font-bold text-white">Get 10% off your first order</h2>
             <p className="mt-1.5 font-sans text-sm text-white/60">
@@ -190,7 +190,7 @@ export function Footer() {
       </div>
 
       {/* Main Links Grid */}
-      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
         {/* 5 groups, so 5 columns at lg — a 4-col grid orphans Legal on its own row */}
         {/* One column of collapsible rows on phones; 5 columns at lg, since a
             4-col grid orphans Legal on its own row. */}
@@ -252,7 +252,7 @@ export function Footer() {
         {/* Extra bottom padding so the fixed "10% OFF" button (EmailOfferTab,
             bottom-left) sits over empty space at the end of the page instead
             of covering the last line of the footer. */}
-        <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-24">
+        <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-5 pb-24">
           {/* Policy links live in the Legal column above. The buttons that used to sit
               here went nowhere — there is no privacy or cookie page to point them at. */}
           <p className="font-sans text-[11px] text-white/40 text-center sm:text-left">

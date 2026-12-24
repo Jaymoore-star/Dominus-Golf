@@ -359,7 +359,7 @@ export function Navbar() {
 
         {/* Main Nav */}
         <nav className="bg-background border-b border-border">
-          <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
             {/* min-w-0 so the row can never be forced wider than the screen: the
                 wordmark below is allowed to shrink and truncate, absorbing any
                 pressure instead of shoving the icon group off the right edge.
@@ -640,7 +640,7 @@ export function Navbar() {
               className="mega-menu absolute top-full left-0 right-0 bg-background border-t border-b border-border shadow-xl z-20"
               onMouseLeave={() => setActiveMega(null)}
             >
-              <div className="max-w-screen-xl mx-auto px-8 py-10 flex justify-between gap-12">
+              <div className="max-w-[1920px] px-8 py-10 flex justify-between gap-12">
                 <div>
                   {/* Columns are a fixed width rather than equal fractions of the
                       row: the grid was hard-coded to three tracks while most menus
