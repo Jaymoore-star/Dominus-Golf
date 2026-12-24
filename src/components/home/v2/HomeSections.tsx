@@ -229,7 +229,11 @@ export function TruImpactBand() {
   return (
     <section className="bg-[#08090A]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
-        <p className={EYEBROW}>TruImpact · Patent pending · Coming soon</p>
+        {/* Large on purpose, to match the Short Game Trainer above (Jay, 24 Dec 2026). */}
+        <p className={`font-serif text-4xl sm:text-5xl font-bold leading-tight ${GOLD}`}>TruImpact</p>
+        <p className="font-sans text-xl sm:text-2xl font-semibold text-foreground mt-2 mb-6">
+          Patent pending · Coming soon
+        </p>
         <h2 className={H2}>Next, build from wedge to driver.</h2>
         <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
           Once your short game holds up, add one group of clubs at a time: wedges, mid irons, long irons, then the
