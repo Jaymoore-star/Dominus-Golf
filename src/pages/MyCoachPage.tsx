@@ -20,10 +20,6 @@ export function MyCoachPage() {
           body: '31 modules across 13 weeks, from setup fundamentals to a final assessment. Every module has step-by-step instructions and a clear finish line, so you know when it is done.',
         },
         {
-          title: 'My Caddie, like a real caddie',
-          body: 'Tell it your yardage, wind and pin, the way you would talk it over with a caddie on your bag. It gives you the club, where to land it and the smart play for the hole. Around the green, it adds swing length and expected roll.',
-        },
-        {
           title: 'Track where your strokes go',
           body: 'Log practice sessions and hole-by-hole rounds, then see where you are actually losing shots and what to work on next.',
         },
