@@ -197,8 +197,8 @@ const STARTS = [
   { who: 'Short on time', line: 'Train at home. No range, no net.', to: '/tour-pure-guide' },
   { who: 'Tired of guessing', line: 'See your plane and clubface on every rep.', to: '/tour-pure-readings' },
   { who: 'Competing', line: 'Know your clubface at impact.', to: '/competing' },
-  { who: 'Women', line: 'A Tour Pure made for you. Coming Q1 2027.', to: '/waitlist?model=women' },
-  { who: 'Parents', line: 'Start them on the green. Tour Pure Jr, coming Q2 2027.', to: '/waitlist?model=jr' },
+  { who: 'Women', line: 'Nearly a pound lighter and two inches shorter than the men’s, so you control every rep. Coming Q1 2027.', to: '/waitlist?model=women' },
+  { who: 'Parents', line: 'Tour Pure Jr is less than half the weight of the men’s and 12 inches long, so kids can control it. Coming Q2 2027.', to: '/waitlist?model=jr' },
   { who: 'Instructors', line: 'Homework your students can see.', to: '/affiliates' },
   { who: 'Affiliate marketers', line: 'Share Tour Pure with your audience and earn commission.', to: '/affiliates' },
 ];
@@ -579,7 +579,7 @@ export function WearIt() {
 export function RefuseToLoseCalm() {
   return (
     <section className="bg-[#08090A] py-16 px-4 sm:px-6 lg:px-8">
-      <p className="font-serif text-3xl font-bold leading-tight text-foreground">
+      <p className="font-serif text-[2.75rem] sm:text-7xl lg:text-8xl font-bold leading-[1.05] text-foreground">
         Refuse to Lose!
         <br />
         Dominate.
