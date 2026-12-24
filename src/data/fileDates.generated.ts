@@ -40,6 +40,7 @@ export const FILE_DATES: Record<string, string> = {
   "src/pages/BlogPostPage.tsx": "2026-12-09",
   "src/pages/BundlesPage.tsx": "2026-12-03",
   "src/pages/CareersPage.tsx": "2026-12-03",
+  "src/pages/CompetingPage.tsx": "2026-12-24",
   "src/pages/ContactPage.tsx": "2026-12-10",
   "src/pages/DominusHerPage.tsx": "2026-12-24",
   "src/pages/FaqPage.tsx": "2026-12-13",
