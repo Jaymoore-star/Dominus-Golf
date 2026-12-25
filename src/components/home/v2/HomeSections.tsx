@@ -229,11 +229,11 @@ export function WhereStarting() {
 }
 
 /* ─── 4. Coming soon ──────────────────────────────────────────────────── */
-// Stands in for ShortGameBand and TruImpactBand until the reveal on 8 Jan 2027
+// Stands in for ShortGameBand and TruImpactBand until the reveal on 1 Jan 2027
 // (Jay, 25 Dec 2026). It must not name or show the product. The poster carries the
 // words "Coming soon". The button opens the ordinary email list sign-up.
 export function ComingSoonBand() {
-  const poster = '/images/coming-soon-january-8.webp';
+  const poster = '/images/coming-soon-january-1.webp';
   return (
     <section className="bg-[#0E0F11]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 gap-8 md:gap-10 items-center">
@@ -246,7 +246,7 @@ export function ComingSoonBand() {
         <img
           src={poster}
           {...responsiveImage(poster, '(min-width: 768px) 560px, 100vw')}
-          alt="Poster: Coming soon, January 8. A golfer in a red shirt finishing his swing through the letters"
+          alt="Poster: Coming soon, January 1. A golfer in a red shirt finishing his swing through the letters"
           loading="lazy"
           decoding="async"
           width={1080}

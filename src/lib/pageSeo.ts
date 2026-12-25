@@ -151,7 +151,7 @@ export const PAGE_SEO = {
       'MyCoach / MyCaddie is your golf coach for practice and your caddie on the course, built around the Tour Pure 90-day program. Join the beta tester list.',
     breadcrumb: [{ name: 'MyCoach / MyCaddie', path: '/mycoach' }],
   },
-  // unpublished - TruImpact hidden until 8 Jan 2027. Out of here = out of sitemap.xml and the prerender.
+  // unpublished - TruImpact hidden until 1 Jan 2027. Out of here = out of sitemap.xml and the prerender.
   // '/truimpact': {
   //   title: 'TruImpact Golf Training Aid - Coming Soon',
   //   description:
@@ -464,7 +464,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/blog': 'src/pages/BlogPage.tsx',
   '/waitlist': 'src/pages/WaitlistPage.tsx',
   '/mycoach': 'src/pages/MyCoachPage.tsx',
-  // '/truimpact': 'src/pages/TruImpactPage.tsx',  // unpublished - TruImpact hidden until 8 Jan 2027
+  // '/truimpact': 'src/pages/TruImpactPage.tsx',  // unpublished - TruImpact hidden until 1 Jan 2027
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
   // '/pros': 'src/pages/ProDirectoryPage.tsx',

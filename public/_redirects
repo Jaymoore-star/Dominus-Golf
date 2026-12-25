@@ -53,8 +53,8 @@
 /collections/ /shop/all 301
 /collections/* /shop/all 301
 
-# TruImpact is hidden until its reveal on 8 Jan 2027 (Jay, 25 Dec 2026). Grep
-# "unpublished - TruImpact hidden until 8 Jan 2027" to restore it, and delete these
+# TruImpact is hidden until its reveal on 1 Jan 2027 (Jay, 25 Dec 2026). Grep
+# "unpublished - TruImpact hidden until 1 Jan 2027" to restore it, and delete these
 # lines. 302, not 301: it is coming back. The photos are listed too, because
 # redirects win over files, so old direct links to them stop working as well.
 /truimpact / 302

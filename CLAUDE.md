@@ -367,8 +367,8 @@ so they still type-check while the route is gone.
 
 ### Coming-soon pages (`/mycoach`, `/truimpact`, added 10 Dec 2026)
 
-⚠️ **TruImpact is hidden until its reveal on 8 Jan 2027** (Jay, 25 Dec 2026).
-Hidden, not removed: grep "unpublished - TruImpact hidden until 8 Jan 2027"
+⚠️ **TruImpact is hidden until its reveal on 1 Jan 2027** (Jay, 25 Dec 2026).
+Hidden, not removed: grep "unpublished - TruImpact hidden until 1 Jan 2027"
 to restore the route, SEO entries, menu/footer links and the two homepage bands,
 delete the `/truimpact` and photo 302s in `public/_redirects`, and put TruImpact
 back in the waitlist line of the privacy policy. `beta_signups` is untouched.
