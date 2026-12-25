@@ -56,7 +56,7 @@ export const FAQS: Faq[] = [
     id: 'white-mark',
     question: 'What is the white mark in the center of Tour Pure?',
     answer:
-      'It is your golf ball. Tour Pure is the clubface. Swing slowly, stop at impact and look at how the two meet. If the face comes into the ball wrong, the shot starts wrong.',
+      'It is your golf ball, and Tour Pure is the clubface. It tells you how the clubface will meet the ball before you reach impact. If the two come together wrong, the ball flies wrong.',
   },
   {
     id: 'laser',

@@ -93,10 +93,10 @@ export function TrustLine() {
 /* ─── 2. See it - the four readings ───────────────────────────────────── */
 // Jay's chosen photos (24 Dec 2026), the same four as /tour-pure-readings.
 const READINGS = [
-  { word: 'Open', img: '/images/tour-pure-open-grass__ccb82258.webp', means: 'Clubface' },
-  { word: 'Closed', img: '/images/tour-pure-closed-grass__60169d3c.webp', means: 'Clubface' },
-  { word: 'Steep', img: '/images/tour-pure-steep-grass__c8c2970f.webp', means: 'Swing plane' },
-  { word: 'Flat', img: '/images/tour-pure-flat-grass__8619e1fd.webp', means: 'Swing plane' },
+  { word: 'Open', img: '/images/tour-pure-open-grass__ccb82258.webp', means: 'The clubface points right of the target.' },
+  { word: 'Closed', img: '/images/tour-pure-closed-grass__60169d3c.webp', means: 'The clubface points left of the target.' },
+  { word: 'Steep', img: '/images/tour-pure-steep-grass__c8c2970f.webp', means: 'The club comes down too upright.' },
+  { word: 'Flat', img: '/images/tour-pure-flat-grass__8619e1fd.webp', means: 'The club swings too far around you.' },
 ];
 
 export function SeeItReadings() {
@@ -114,7 +114,8 @@ export function SeeItReadings() {
             </div>
           ))}
         </div>
-        <p className="mt-8">
+        <p className="font-sans text-sm text-neutral-600 mt-6">Shown for a right-handed golfer.</p>
+        <p className="mt-4">
           <Link to="/tour-pure-readings" className="font-sans text-base font-bold underline underline-offset-4 text-neutral-900">
             What each one means &rarr;
           </Link>
