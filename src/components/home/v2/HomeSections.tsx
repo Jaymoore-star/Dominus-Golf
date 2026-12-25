@@ -193,15 +193,16 @@ export function ShopTourPure() {
 
 /* ─── 3b. Which golfer are you? ─────────────────────────────────────── */
 // One line per golfer, wording approved by Jay 23 Dec 2026.
+// Names and arrows only, no descriptions (Jay, 25 Dec 2026).
 const STARTS = [
-  { who: 'New to golf', line: 'Start on the green.', to: '/beginners' },
-  { who: 'Short on time', line: 'Train at home.', to: '/tour-pure-guide' },
-  { who: 'Tired of guessing', line: 'See every rep.', to: '/tour-pure-readings' },
-  { who: 'Competing', line: 'Dial in your miss.', to: '/competing' },
-  { who: 'Women', line: 'Lighter. Shorter. Coming Q1 2027.', to: '/waitlist?model=women' },
-  { who: 'Parents', line: 'Sized for kids. Coming Q2 2027.', to: '/waitlist?model=jr' },
-  { who: 'Instructors', line: 'Homework students can see.', to: '/affiliates' },
-  { who: 'Affiliate marketers', line: 'Share it. Earn commission.', to: '/affiliates' },
+  { who: 'New to golf', to: '/beginners' },
+  { who: 'Short on time', to: '/tour-pure-guide' },
+  { who: 'Tired of guessing', to: '/tour-pure-readings' },
+  { who: 'Competing', to: '/competing' },
+  { who: 'Women', to: '/waitlist?model=women' },
+  { who: 'Parents', to: '/waitlist?model=jr' },
+  { who: 'Instructors', to: '/affiliates' },
+  { who: 'Affiliate marketers', to: '/affiliates' },
 ];
 
 export function WhereStarting() {
@@ -214,10 +215,7 @@ export function WhereStarting() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
           {STARTS.map((s) => (
             <a key={s.who} href={s.to} className="group flex items-center justify-between gap-4 bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0">
-              <span className="min-w-0">
-                <span className={`block font-serif text-xl font-bold ${GOLD}`}>{s.who}</span>
-                <span className="block font-sans text-base text-foreground mt-1">{s.line}</span>
-              </span>
+              <span className={`min-w-0 font-serif text-xl font-bold ${GOLD}`}>{s.who}</span>
               <span aria-hidden="true" className={`shrink-0 text-2xl transition-transform group-hover:translate-x-1 ${GOLD}`}>&rarr;</span>
             </a>
           ))}

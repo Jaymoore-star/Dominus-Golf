@@ -402,9 +402,9 @@ so they still type-check while the route is gone.
   showing another company's brand name.
 - **Keep the site quiet** (Jay, 25 Dec 2026, a founding principle): few words, let the pictures
   work. On the homepage: one short line per section, no paragraphs, details on the linked page.
-  Golfer cards are a title, a few words and an arrow, with one "Click on your card." line above,
+  Golfer cards are a name and an arrow, no description, with one "Click on your card." line above,
   never a button per card. Adding something means cutting something. The homepage was trimmed by
-  about half that day; do not let it grow back.
+  about a third that day; do not let it grow back.
 - `/tour-pure-readings` ("What Tour Pure shows") explains Open / Closed / Steep / Flat:
   what went wrong, what you see, what Tour Pure shows, what to do. The hero's
   "See yours" button and the link under the four readings go there.
