@@ -52,3 +52,18 @@
 /collections /shop/all 301
 /collections/ /shop/all 301
 /collections/* /shop/all 301
+
+# TruImpact is hidden until its reveal on 8 Jan 2027 (Jay, 25 Dec 2026). Grep
+# "unpublished - TruImpact hidden until 8 Jan 2027" to restore it, and delete these
+# lines. 302, not 301: it is coming back. The photos are listed too, because
+# redirects win over files, so old direct links to them stop working as well.
+/truimpact / 302
+/truimpact/ / 302
+/images/truimpact-lineup__6ee1ccce.webp / 302
+/images/640/truimpact-lineup__6ee1ccce.webp / 302
+/images/1080/truimpact-lineup__6ee1ccce.webp / 302
+/images/truimpact-short-game-left-on-right__1125c1a0.webp / 302
+/images/640/truimpact-short-game-left-on-right__1125c1a0.webp / 302
+/images/1080/truimpact-short-game-left-on-right__1125c1a0.webp / 302
+/images/truimpact-short-game-chipping__fe45e659.webp / 302
+/images/640/truimpact-short-game-chipping__fe45e659.webp / 302

@@ -151,12 +151,13 @@ export const PAGE_SEO = {
       'MyCoach / MyCaddie is your golf coach for practice and your caddie on the course, built around the Tour Pure 90-day program. Join the beta tester list.',
     breadcrumb: [{ name: 'MyCoach / MyCaddie', path: '/mycoach' }],
   },
-  '/truimpact': {
-    title: 'TruImpact Golf Training Aid - Coming Soon',
-    description:
-      'TruImpact is a shaft-mounted training aid for delivering the club to the ball, from the inventor of Tour Pure. Patent pending. Join the early access list.',
-    breadcrumb: [{ name: 'TruImpact', path: '/truimpact' }],
-  },
+  // unpublished - TruImpact hidden until 8 Jan 2027. Out of here = out of sitemap.xml and the prerender.
+  // '/truimpact': {
+  //   title: 'TruImpact Golf Training Aid - Coming Soon',
+  //   description:
+  //     'TruImpact is a shaft-mounted training aid for delivering the club to the ball, from the inventor of Tour Pure. Patent pending. Join the early access list.',
+  //   breadcrumb: [{ name: 'TruImpact', path: '/truimpact' }],
+  // },
   '/feel-right-band-guide': {
     title: 'Golf Arm Connection and Wrist Drills - Band Guide',
     description:
@@ -463,7 +464,7 @@ const PAGE_SOURCE: Partial<Record<StaticPath, string>> = {
   '/blog': 'src/pages/BlogPage.tsx',
   '/waitlist': 'src/pages/WaitlistPage.tsx',
   '/mycoach': 'src/pages/MyCoachPage.tsx',
-  '/truimpact': 'src/pages/TruImpactPage.tsx',
+  // '/truimpact': 'src/pages/TruImpactPage.tsx',  // unpublished - TruImpact hidden until 8 Jan 2027
   // '/dominus-her': 'src/pages/DominusHerPage.tsx',  // unpublished, see above
   // '/grant': 'src/pages/GrantPage.tsx',  // unpublished, see above
   // '/pros': 'src/pages/ProDirectoryPage.tsx',

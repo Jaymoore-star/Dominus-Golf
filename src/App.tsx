@@ -141,7 +141,7 @@ const SignupPage = lazyRouteComponent(() => import('./pages/SignupPage'), 'Signu
 const WishlistPage = lazyRouteComponent(() => import('./pages/WishlistPage'), 'WishlistPage');
 const WaitlistPage = lazyRouteComponent(() => import('./pages/WaitlistPage'), 'WaitlistPage');
 const MyCoachPage = lazyRouteComponent(() => import('./pages/MyCoachPage'), 'MyCoachPage');
-const TruImpactPage = lazyRouteComponent(() => import('./pages/TruImpactPage'), 'TruImpactPage');
+// const TruImpactPage = lazyRouteComponent(() => import('./pages/TruImpactPage'), 'TruImpactPage');  // unpublished - TruImpact hidden until 8 Jan 2027
 const BlogPage = lazyRouteComponent(() => import('./pages/BlogPage'), 'BlogPage');
 const BlogPostPage = lazyRouteComponent(() => import('./pages/BlogPostPage'), 'BlogPostPage');
 const AccountBlogPage = lazyRouteComponent(
@@ -273,7 +273,7 @@ const competingRoute = createRoute({ getParentRoute: () => rootRoute, path: '/co
 const tourPureGuideRoute = createRoute({ getParentRoute: () => rootRoute, path: '/tour-pure-guide', head: pageHead('/tour-pure-guide'), component: TourPureGuidePage });
 const waitlistRoute = createRoute({ getParentRoute: () => rootRoute, path: '/waitlist', head: pageHead('/waitlist'), component: WaitlistPage });
 const myCoachRoute = createRoute({ getParentRoute: () => rootRoute, path: '/mycoach', head: pageHead('/mycoach'), component: MyCoachPage });
-const truImpactRoute = createRoute({ getParentRoute: () => rootRoute, path: '/truimpact', head: pageHead('/truimpact'), component: TruImpactPage });
+// const truImpactRoute = createRoute({ getParentRoute: () => rootRoute, path: '/truimpact', head: pageHead('/truimpact'), component: TruImpactPage });  // unpublished - TruImpact hidden until 8 Jan 2027
 const blogRoute = createRoute({ getParentRoute: () => rootRoute, path: '/blog', head: pageHead('/blog'), component: BlogPage });
 const blogPostRoute = createRoute({
   getParentRoute: () => rootRoute,
@@ -359,7 +359,7 @@ export const routeTree = rootRoute.addChildren([
   blogRoute,
   waitlistRoute,
   myCoachRoute,
-  truImpactRoute,
+  // truImpactRoute,  // unpublished - TruImpact hidden until 8 Jan 2027
   blogPostRoute,
   // dominusHerRoute,  // unpublished pending legal review
   // grantRoute,  // unpublished - hidden from customers

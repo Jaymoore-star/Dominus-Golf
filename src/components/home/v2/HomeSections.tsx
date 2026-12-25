@@ -4,6 +4,7 @@ import { Link } from '@tanstack/react-router';
 import { CHAMPIONS } from '../../../data/champions';
 import { products } from '../../../data/products';
 import { responsiveImage } from '../../../lib/responsiveImage';
+import { href } from '../../../lib/routerLinks';
 
 /*
  * Homepage, rebuilt from the approved design (Jay, 22 Dec 2026 - the
@@ -272,7 +273,7 @@ export function ShortGameBand() {
             Clips on your own putter or wedge. Shows if you are aimed left, right or on target.
           </p>
         </div>
-        <Link to="/truimpact" className={`${BUTTON} self-start sm:self-auto`}>
+        <Link to={href('/truimpact')} className={`${BUTTON} self-start sm:self-auto`}>
           Get Notified
         </Link>
       </div>

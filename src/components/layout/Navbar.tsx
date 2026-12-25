@@ -75,7 +75,7 @@ const megaMenuData: Partial<Record<NonNullable<MegaMenuKey>, MegaMenuEntry>> = {
         heading: 'Coming Soon',
         links: [
           { label: 'MyCoach / MyCaddie (Beta)', href: '/mycoach' },
-          { label: 'TruImpact', href: '/truimpact' },
+          // { label: 'TruImpact', href: '/truimpact' },  // unpublished - TruImpact hidden until 8 Jan 2027
         ],
       },
     ],

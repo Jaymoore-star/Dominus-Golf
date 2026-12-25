@@ -43,7 +43,7 @@ const footerLinks = {
     { label: 'Blog', href: '/blog' },
     { label: 'Tour Pure Waitlist', href: '/waitlist' },
     { label: 'MyCoach / MyCaddie (Beta)', href: '/mycoach' },
-    { label: 'TruImpact (Coming Soon)', href: '/truimpact' },
+    // { label: 'TruImpact (Coming Soon)', href: '/truimpact' },  // unpublished - TruImpact hidden until 8 Jan 2027
   ],
   'Apparel': [
     { label: "Men's Tees", href: '/shop/mens-gear' },
