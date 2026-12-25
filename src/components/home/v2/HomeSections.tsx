@@ -93,10 +93,10 @@ export function TrustLine() {
 /* ─── 2. See it - the four readings ───────────────────────────────────── */
 // Jay's chosen photos (24 Dec 2026), the same four as /tour-pure-readings.
 const READINGS = [
-  { word: 'Open', img: '/images/tour-pure-open-grass__ccb82258.webp', means: 'TOUR side: the clubface is open.' },
-  { word: 'Closed', img: '/images/tour-pure-closed-grass__60169d3c.webp', means: 'TOUR side: the clubface is closed.' },
-  { word: 'Steep', img: '/images/tour-pure-steep-grass__c8c2970f.webp', means: 'PURE side: the swing plane is too steep.' },
-  { word: 'Flat', img: '/images/tour-pure-flat-grass__8619e1fd.webp', means: 'PURE side: the swing plane is too flat.' },
+  { word: 'Open', img: '/images/tour-pure-open-grass__ccb82258.webp', means: 'Clubface' },
+  { word: 'Closed', img: '/images/tour-pure-closed-grass__60169d3c.webp', means: 'Clubface' },
+  { word: 'Steep', img: '/images/tour-pure-steep-grass__c8c2970f.webp', means: 'Swing plane' },
+  { word: 'Flat', img: '/images/tour-pure-flat-grass__8619e1fd.webp', means: 'Swing plane' },
 ];
 
 export function SeeItReadings() {
@@ -104,9 +104,6 @@ export function SeeItReadings() {
     <section className="bg-white text-neutral-900 py-16 sm:py-20">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>See it.</h2>
-        <p className="font-sans text-base text-neutral-600 mt-3 max-w-xl">
-          Tour Pure shows your plane, path and clubface, right in your hands, on every rep.
-        </p>
         <p className="font-serif text-xl font-bold mt-4">Tour Pure is the coach in your hands.</p>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
           {READINGS.map((r) => (
@@ -119,11 +116,11 @@ export function SeeItReadings() {
         </div>
         <p className="mt-8">
           <Link to="/tour-pure-readings" className="font-sans text-base font-bold underline underline-offset-4 text-neutral-900">
-            What each reading means, and what went wrong &rarr;
+            What each one means &rarr;
           </Link>
         </p>
-        <div className="mt-14 pt-14 border-t border-neutral-200 max-w-5xl">
-          <HiddenClue light />
+        <div className="mt-12 pt-12 border-t border-neutral-200 max-w-3xl">
+          <HiddenClue light short />
         </div>
       </div>
     </section>
@@ -197,14 +194,14 @@ export function ShopTourPure() {
 /* ─── 3b. Which golfer are you? ─────────────────────────────────────── */
 // One line per golfer, wording approved by Jay 23 Dec 2026.
 const STARTS = [
-  { who: 'New to golf', line: 'Start on the green. Build out from there.', cta: 'Start here', to: '/beginners' },
-  { who: 'Short on time', line: 'Train at home. No range, no net.', cta: 'See how it works', to: '/tour-pure-guide' },
-  { who: 'Tired of guessing', line: 'See your plane and clubface on every rep.', cta: 'See the readings', to: '/tour-pure-readings' },
-  { who: 'Competing', line: 'Know your clubface at impact.', cta: 'Dial in your miss', to: '/competing' },
-  { who: 'Women', line: 'Nearly a pound lighter and two inches shorter than the men’s, so you control every rep. Coming Q1 2027.', cta: 'Join the waitlist', to: '/waitlist?model=women' },
-  { who: 'Parents', line: 'Tour Pure Jr is less than half the weight of the men’s and 12 inches long, so kids can control it. Coming Q2 2027.', cta: 'Join the waitlist', to: '/waitlist?model=jr' },
-  { who: 'Instructors', line: 'Homework your students can see.', cta: 'See the program', to: '/affiliates' },
-  { who: 'Affiliate marketers', line: 'Share Tour Pure with your audience and earn commission.', cta: 'Become an affiliate', to: '/affiliates' },
+  { who: 'New to golf', line: 'Start on the green.', to: '/beginners' },
+  { who: 'Short on time', line: 'Train at home.', to: '/tour-pure-guide' },
+  { who: 'Tired of guessing', line: 'See every rep.', to: '/tour-pure-readings' },
+  { who: 'Competing', line: 'Dial in your miss.', to: '/competing' },
+  { who: 'Women', line: 'Lighter. Shorter. Coming Q1 2027.', to: '/waitlist?model=women' },
+  { who: 'Parents', line: 'Sized for kids. Coming Q2 2027.', to: '/waitlist?model=jr' },
+  { who: 'Instructors', line: 'Homework students can see.', to: '/affiliates' },
+  { who: 'Affiliate marketers', line: 'Share it. Earn commission.', to: '/affiliates' },
 ];
 
 export function WhereStarting() {
@@ -212,16 +209,16 @@ export function WhereStarting() {
     <section className="bg-[#131417] py-16 sm:py-20">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>Which golfer are you?</h2>
+        {/* One line for all the cards, not a button on each (Jay, 25 Dec 2026). */}
+        <p className="font-sans text-lg text-foreground mt-3">Click on your card.</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
           {STARTS.map((s) => (
-            <a key={s.who} href={s.to} className="group flex flex-col items-start bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0">
-              <p className={`font-serif text-xl font-bold ${GOLD}`}>{s.who}</p>
-              <p className="font-sans text-base text-foreground mt-2 mb-6">{s.line}</p>
-              {/* A visible button: without it nothing said the card was a link (Jay, 25 Dec 2026). */}
-              <span className="mt-auto inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2.5 font-sans text-base font-semibold text-foreground transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                {s.cta}
-                <span aria-hidden="true">→</span>
+            <a key={s.who} href={s.to} className="group flex items-center justify-between gap-4 bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0">
+              <span className="min-w-0">
+                <span className={`block font-serif text-xl font-bold ${GOLD}`}>{s.who}</span>
+                <span className="block font-sans text-base text-foreground mt-1">{s.line}</span>
               </span>
+              <span aria-hidden="true" className={`shrink-0 text-2xl transition-transform group-hover:translate-x-1 ${GOLD}`}>&rarr;</span>
             </a>
           ))}
         </div>
@@ -244,14 +241,7 @@ export function TruImpactBand() {
           Patent pending · Coming soon
         </p>
         <h2 className={H2}>Next, build from wedge to driver.</h2>
-        <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
-          Once your short game holds up, add one group of clubs at a time: wedges, mid irons, long irons, then the
-          driver.
-        </p>
-        <p className="font-sans text-base text-muted-foreground mt-3 max-w-2xl">
-          Each club meets the ball in a different spot. The TruImpact trainers mount on the shaft, one for each group,
-          and point to that spot.
-        </p>
+        <p className="font-sans text-lg text-foreground mt-3">One trainer for each group of clubs.</p>
       </div>
       <img
         src="/images/truimpact-lineup__6ee1ccce.webp"
@@ -280,13 +270,7 @@ export function ShortGameBand() {
             Start here: putting and chipping.
           </p>
           <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
-            This is step one of the Dominus Golf method. Get the ball rolling where you aim before you ever reach for
-            the driver.
-          </p>
-          {/* Says what it is first (Jay, 23 Dec 2026: the section never said). */}
-          <p className="font-sans text-base text-muted-foreground mt-3 max-w-2xl">
-            The Short Game Trainer is a training aid that clips on the shaft of your own putter or wedge. Look down at
-            the line on top: it shows if your clubface is aimed left of the hole, at it, or right of it.
+            Clips on your own putter or wedge. Shows if you are aimed left, right or on target.
           </p>
         </div>
         <Link to="/truimpact" className={`${BUTTON} self-start sm:self-auto`}>
@@ -296,8 +280,7 @@ export function ShortGameBand() {
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Putting</h3>
         <p className="font-sans text-lg text-foreground mt-3 mb-6 max-w-2xl">
-          Clip it on your putter. Line up the logo with your target line, the same way you line up your putter. Then
-          swing the putter along that line.
+          Line up the logo. Swing along the line.
         </p>
       </div>
       <img
@@ -313,7 +296,7 @@ export function ShortGameBand() {
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-10 pb-16 grid md:grid-cols-5 gap-6 md:gap-10 items-center">
         <div className="min-w-0 md:col-span-2">
           <h3 className={`font-serif text-2xl font-bold ${GOLD}`}>Chipping</h3>
-          <p className="font-sans text-lg text-foreground mt-3">Move the same trainer to your wedge. Let the logo pass the ball through impact.</p>
+          <p className="font-sans text-lg text-foreground mt-3">Let the logo pass the ball through impact.</p>
         </div>
         <img
           src="/images/truimpact-short-game-chipping__fe45e659.webp"
@@ -331,14 +314,9 @@ export function ShortGameBand() {
 }
 
 /* ─── 6. Golf is taught backwards ─────────────────────────────────────── */
-// Same four steps and one-liners as BeginnerSteps.tsx (approved by Jay, 23 Dec
-// 2026). Keep the two in step.
-const GREEN_TO_TEE = [
-  { title: 'Putt', body: 'The shortest motion in golf. Learn to repeat it first.' },
-  { title: 'Chip', body: 'The same idea, a little longer.' },
-  { title: 'Build the swing', body: 'One position at a time, slowly.' },
-  { title: 'Full swing', body: 'Now take it back to the tee.' },
-];
+// The same four steps as BeginnerSteps.tsx, names only: the homepage stays quiet and
+// /beginners explains each one (Jay, 25 Dec 2026).
+const GREEN_TO_TEE = ['Putt', 'Chip', 'Build the swing', 'Full swing'];
 
 export function TaughtBackwards() {
   const photo = '/images/tour-pure-putting-green__2d8e79cf.webp';
@@ -346,18 +324,13 @@ export function TaughtBackwards() {
     <section className="bg-[#08090A]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <h2 className={H2}>Golf is taught backwards.</h2>
-        <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
-          Most golfers get a driver and a bucket of balls on day one. The longest, hardest swing comes first, and the
-          green comes last.
-        </p>
         <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">Start on the green. Work back to the tee.</p>
-        <ol className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-8">
+        <ol className="grid grid-cols-2 gap-x-8 gap-y-6 lg:grid-cols-4 mt-8">
           {GREEN_TO_TEE.map((d, i) => (
-            <li key={d.title} className="border-t border-accent/50 pt-4">
-              <p className="font-sans text-lg font-semibold text-foreground mb-1">
-                <span className={GOLD}>{i + 1}</span> {d.title}
+            <li key={d} className="border-t border-accent/50 pt-4">
+              <p className="font-sans text-lg font-semibold text-foreground">
+                <span className={GOLD}>{i + 1}</span> {d}
               </p>
-              <p className="font-sans text-base text-muted-foreground">{d.body}</p>
             </li>
           ))}
         </ol>
@@ -491,31 +464,13 @@ export function ChampionsCompact() {
 
 /* ─── 9. MyCoach / MyCaddie ──────────────────────────────────────────── */
 // No tiers and no coach-by-coach list on the site (Jay, 24 Dec 2026).
-const MYCOACH_DOES = [
-  { title: 'A plan', body: 'The 90-day program, with steps to follow and a clear finish line.' },
-  { title: 'Your rounds, tracked', body: 'Log your practice and your rounds, and see where you are losing shots.' },
-];
-
 export function MyCoachBand() {
   return (
     <section className="bg-[#131417]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-8">
         <p className={EYEBROW}>MyCoach / MyCaddie · Beta</p>
         <h2 className={H2}>We&rsquo;re excited to bring you the future of golf.</h2>
-        <p className="font-sans text-base text-foreground mt-3">
-          MyCoach / MyCaddie is your coach for practice and your caddie on the course, in one app.
-        </p>
-        <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 mt-8 mb-8">
-          {MYCOACH_DOES.map((d) => (
-            <li key={d.title} className="border-t border-accent/50 pt-4">
-              <p className="font-sans text-base font-semibold text-foreground mb-1">{d.title}</p>
-              <p className="font-sans text-sm text-muted-foreground leading-relaxed">{d.body}</p>
-            </li>
-          ))}
-        </ul>
-        <p className="font-sans text-base text-muted-foreground mb-5">
-          We&rsquo;re looking for beta testers. Be one of the first golfers in.
-        </p>
+        <p className="font-sans text-lg text-foreground mt-3 mb-6">Your coach for practice. Your caddie on the course.</p>
         <Link to="/mycoach" className="inline-flex items-center rounded-full bg-accent text-neutral-900 px-6 py-3 font-sans text-base font-bold hover:opacity-90 transition-opacity">
           Join the Beta
         </Link>
