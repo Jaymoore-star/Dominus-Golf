@@ -193,14 +193,14 @@ export function ShopTourPure() {
 /* ─── 3b. Which golfer are you? ─────────────────────────────────────── */
 // One line per golfer, wording approved by Jay 23 Dec 2026.
 const STARTS = [
-  { who: 'New to golf', line: 'Start on the green. Build out from there.', to: '/beginners' },
-  { who: 'Short on time', line: 'Train at home. No range, no net.', to: '/tour-pure-guide' },
-  { who: 'Tired of guessing', line: 'See your plane and clubface on every rep.', to: '/tour-pure-readings' },
-  { who: 'Competing', line: 'Know your clubface at impact.', to: '/competing' },
-  { who: 'Women', line: 'Nearly a pound lighter and two inches shorter than the men’s, so you control every rep. Coming Q1 2027.', to: '/waitlist?model=women' },
-  { who: 'Parents', line: 'Tour Pure Jr is less than half the weight of the men’s and 12 inches long, so kids can control it. Coming Q2 2027.', to: '/waitlist?model=jr' },
-  { who: 'Instructors', line: 'Homework your students can see.', to: '/affiliates' },
-  { who: 'Affiliate marketers', line: 'Share Tour Pure with your audience and earn commission.', to: '/affiliates' },
+  { who: 'New to golf', line: 'Start on the green. Build out from there.', cta: 'Start here', to: '/beginners' },
+  { who: 'Short on time', line: 'Train at home. No range, no net.', cta: 'See how it works', to: '/tour-pure-guide' },
+  { who: 'Tired of guessing', line: 'See your plane and clubface on every rep.', cta: 'See the readings', to: '/tour-pure-readings' },
+  { who: 'Competing', line: 'Know your clubface at impact.', cta: 'Dial in your miss', to: '/competing' },
+  { who: 'Women', line: 'Nearly a pound lighter and two inches shorter than the men’s, so you control every rep. Coming Q1 2027.', cta: 'Join the waitlist', to: '/waitlist?model=women' },
+  { who: 'Parents', line: 'Tour Pure Jr is less than half the weight of the men’s and 12 inches long, so kids can control it. Coming Q2 2027.', cta: 'Join the waitlist', to: '/waitlist?model=jr' },
+  { who: 'Instructors', line: 'Homework your students can see.', cta: 'See the program', to: '/affiliates' },
+  { who: 'Affiliate marketers', line: 'Share Tour Pure with your audience and earn commission.', cta: 'Become an affiliate', to: '/affiliates' },
 ];
 
 export function WhereStarting() {
@@ -210,9 +210,14 @@ export function WhereStarting() {
         <h2 className={H2}>Which golfer are you?</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
           {STARTS.map((s) => (
-            <a key={s.who} href={s.to} className="bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0">
+            <a key={s.who} href={s.to} className="group flex flex-col items-start bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0">
               <p className={`font-serif text-xl font-bold ${GOLD}`}>{s.who}</p>
-              <p className="font-sans text-base text-foreground mt-2">{s.line}</p>
+              <p className="font-sans text-base text-foreground mt-2 mb-6">{s.line}</p>
+              {/* A visible button: without it nothing said the card was a link (Jay, 25 Dec 2026). */}
+              <span className="mt-auto inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2.5 font-sans text-base font-semibold text-foreground transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                {s.cta}
+                <span aria-hidden="true">→</span>
+              </span>
             </a>
           ))}
         </div>
