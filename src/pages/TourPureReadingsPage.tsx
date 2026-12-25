@@ -14,6 +14,9 @@ import { HiddenClue } from '../components/HiddenClue';
  *    do. Never that Tour Pure "fixes" anything, and nothing about trouble,
  *    compensating, or scores (no claims).
  *  - Tour Pure is swung slowly, in the hands. A square face / on plane shows no word.
+ *  - Steep / Flat are about where the BUTT END points: inside the target line is
+ *    steep, outside it is flat, at it is on plane (Jay, 25 Dec 2026). Not where
+ *    the clubface or clubhead travels.
  *  - Written for a right-handed golfer, with one line for lefties.
  * Photos: Jay's own trainers, composited on his own putting-green photo.
  */
@@ -42,8 +45,8 @@ const READINGS = [
     img: '/images/tour-pure-steep-grass__c8c2970f.webp',
     wrong: 'The club comes down too upright, chopping down on the ball instead of swinging through it.',
     see: 'The club comes into the ball on a steep angle and digs into the turf.',
-    shows: 'When the club is too upright, the word STEEP shows on the PURE side of the visual aid.',
-    todo: 'Swing Tour Pure slowly and point the butt end at the plane line. Move it until no word shows. That is on plane. Hold it, feel it, and repeat it.',
+    shows: 'When the butt end points inside the target line, toward your feet, the word STEEP shows on the PURE side of the visual aid.',
+    todo: 'Swing Tour Pure slowly and point the butt end at the target line. Move it until no word shows. That is on plane. Hold it, feel it, and repeat it.',
   },
   {
     word: 'Flat',
@@ -51,8 +54,8 @@ const READINGS = [
     img: '/images/tour-pure-flat-grass__8619e1fd.webp',
     wrong: 'The club swings too far around your body, coming in too low and from too far inside.',
     see: 'The club comes into the ball shallow and from the inside, and catches the ball low on the face or off the toe.',
-    shows: 'When the club is laid off, the word FLAT shows on the PURE side of the visual aid.',
-    todo: 'Swing Tour Pure slowly and point the butt end at the plane line. Move it until no word shows. That is on plane. Hold it, feel it, and repeat it.',
+    shows: 'When the butt end points outside the target line, past the ball, the word FLAT shows on the PURE side of the visual aid.',
+    todo: 'Swing Tour Pure slowly and point the butt end at the target line. Move it until no word shows. That is on plane. Hold it, feel it, and repeat it.',
   },
 ];
 
