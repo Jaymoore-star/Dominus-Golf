@@ -2,6 +2,7 @@ import { Link } from '@tanstack/react-router';
 import { Navbar } from '../components/layout/Navbar';
 import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
+import { HiddenClue } from '../components/HiddenClue';
 
 /**
  * /tour-pure-readings - "What Tour Pure shows" (approved design, Jay 22 Dec 2026).
@@ -103,6 +104,12 @@ export function TourPureReadingsPage() {
             </div>
           </section>
         ))}
+
+        <section className="bg-background border-t border-white/5 px-4 sm:px-6 lg:px-8 py-12">
+          <div className="max-w-4xl mx-auto">
+            <HiddenClue />
+          </div>
+        </section>
 
         <section className="bg-[#08090A] px-4 py-16 text-center">
           <h2 className="font-serif text-3xl font-bold leading-tight mb-3">Stop guessing what happened.</h2>

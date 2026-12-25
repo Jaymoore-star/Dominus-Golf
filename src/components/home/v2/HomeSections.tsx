@@ -1,3 +1,4 @@
+import { HiddenClue } from '../../HiddenClue';
 import { useEffect, useRef } from 'react';
 import { Link } from '@tanstack/react-router';
 import { CHAMPIONS } from '../../../data/champions';
@@ -121,6 +122,9 @@ export function SeeItReadings() {
             What each reading means, and what went wrong &rarr;
           </Link>
         </p>
+        <div className="mt-14 pt-14 border-t border-neutral-200 max-w-5xl">
+          <HiddenClue light />
+        </div>
       </div>
     </section>
   );
