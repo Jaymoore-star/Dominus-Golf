@@ -7,6 +7,7 @@ import {
   SeeItReadings,
   ShopTourPure,
   WhereStarting,
+  ComingSoonBand,
   // TruImpactBand,  // unpublished - TruImpact hidden until 8 Jan 2027
   // ShortGameBand,  // unpublished - TruImpact hidden until 8 Jan 2027
   TaughtBackwards,
@@ -33,6 +34,7 @@ export function HomePage() {
         <ShopTourPure />
         <WhereStarting />
         <TaughtBackwards />
+        <ComingSoonBand />
         {/* unpublished - TruImpact hidden until 8 Jan 2027:
         <ShortGameBand />
         <TruImpactBand /> */}

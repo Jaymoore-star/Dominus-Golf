@@ -5,6 +5,7 @@ import { CHAMPIONS } from '../../../data/champions';
 import { products } from '../../../data/products';
 import { responsiveImage } from '../../../lib/responsiveImage';
 import { href } from '../../../lib/routerLinks';
+import { openEmailSignup } from '../../../lib/emailList';
 
 /*
  * Homepage, rebuilt from the approved design (Jay, 22 Dec 2026 - the
@@ -222,6 +223,36 @@ export function WhereStarting() {
             </a>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── 4. Coming soon ──────────────────────────────────────────────────── */
+// Stands in for ShortGameBand and TruImpactBand until the reveal on 8 Jan 2027
+// (Jay, 25 Dec 2026). It must not name or show the product. The poster carries the
+// words "Coming soon". The button opens the ordinary email list sign-up.
+export function ComingSoonBand() {
+  const poster = '/images/coming-soon-january-8.webp';
+  return (
+    <section className="bg-[#0E0F11]">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 gap-8 md:gap-10 items-center">
+        <div className="min-w-0">
+          <h2 className={H2}>Something new is coming.</h2>
+          <button type="button" onClick={openEmailSignup} className={`${BUTTON} mt-8`}>
+            Join the list
+          </button>
+        </div>
+        <img
+          src={poster}
+          {...responsiveImage(poster, '(min-width: 768px) 560px, 100vw')}
+          alt="Poster: Coming soon, January 8. A golfer in a red shirt finishing his swing through the letters"
+          loading="lazy"
+          decoding="async"
+          width={1080}
+          height={1350}
+          className="w-full max-w-[560px] h-auto block"
+        />
       </div>
     </section>
   );
