@@ -65,7 +65,31 @@ const FIVE_IN_ONE: { title: string; note?: string }[] = [
  * in one place instead of four. To put the whole block back on product pages,
  * drop the `variant` prop at the ProductPage call site.
  */
-export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'summary' } = {}) {
+/** Overview copy per model, so the Women's and Jr pages are not copies of the men's
+    (SEO audit, 25 Dec 2026). Weights and lengths come from the product specs. */
+const INTRO = {
+  men: {
+    heading: 'Tour Pure Golf Training System',
+    what: "The Tour Pure is Dominus Golf's weighted, 5-in-1 golf training system. It also teaches swing path, swing plane and clubface position.",
+    who: 'The Tour Pure is an excellent training aid for beginners, while low handicap golfers can use it to focus and sharpen skills already developed.',
+  },
+  women: {
+    heading: 'Tour Pure for Women',
+    what: "The 5-in-1 golf training system at 2.9 lbs and 16 inches. Nearly a pound lighter than the men's, and two inches shorter.",
+    who: 'Women starting out who want a swing they can see, and experienced players who want to know why the ball went where it did.',
+  },
+  junior: {
+    heading: 'Tour Pure for Juniors',
+    what: "The 5-in-1 golf training system in a junior size: 1.8 lbs and 12 inches, less than half the weight of the men's.",
+    who: 'Kids learning the game, and the parents helping them. The words are printed on it, so you can both see what the swing is doing.',
+  },
+};
+
+export function TourPureOverview({
+  variant = 'full',
+  audience = 'men',
+}: { variant?: 'full' | 'summary'; audience?: keyof typeof INTRO } = {}) {
+  const intro = INTRO[audience];
   const steps = [
     {
       number: 'P1',
@@ -209,7 +233,7 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
               Overview
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-              Tour Pure Golf Training System
+              {intro.heading}
             </h2>
             <div className="w-20 h-1 bg-accent mb-8" />
           </div>
@@ -219,14 +243,14 @@ export function TourPureOverview({ variant = 'full' }: { variant?: 'full' | 'sum
               <div className="flex justify-center"><Info className="text-accent" size={24} /></div>
               <h3 className="font-serif text-xl font-bold italic underline decoration-accent/30 underline-offset-8 decoration-2">What it is</h3>
               <p className="font-sans text-sm text-muted-foreground leading-relaxed">
-                The Tour Pure is Dominus Golf's weighted, 5-in-1 golf training system. It also teaches swing path, swing plane and clubface position.
+                {intro.what}
               </p>
             </div>
             <div className="space-y-4">
               <div className="flex justify-center"><Target className="text-accent" size={24} /></div>
               <h3 className="font-serif text-xl font-bold italic underline decoration-accent/30 underline-offset-8 decoration-2">Who it's for</h3>
               <p className="font-sans text-sm text-muted-foreground leading-relaxed">
-                The Tour Pure is an excellent training aid for beginners, while low handicap golfers can use it to focus and sharpen skills already developed.
+                {intro.who}
               </p>
             </div>
             <div className="space-y-4">

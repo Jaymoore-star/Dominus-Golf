@@ -214,7 +214,7 @@ export function ProductPage() {
             page, which is the URL that should rank for "swing path drills".
             Rendering them here too put the same ~540 words on four URLs - see
             the note on TourPureOverview. Drop `variant` to restore. */}
-        {product.id.startsWith('tour-pure') && <TourPureOverview variant="summary" />}
+        {product.id.startsWith('tour-pure') && <TourPureOverview variant="summary" audience={product.audience} />}
         {product.id === 'feel-right-band' && <FeelRightBandOverview variant="summary" />}
         {product.id === 'laser-path-trainer' && <LaserOverview />}
         {/* Look Inside: the guide's own pages, and every Tour Pure page, since

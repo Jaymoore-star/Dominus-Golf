@@ -90,7 +90,7 @@ export function seo(input: SeoInput): { meta: MetaEntry[]; links: LinkEntry[] } 
     ? title.endsWith(SITE.name)
       ? title
       : `${title} | ${SITE.name}`
-    : `${SITE.name} - Golf Training Systems, Apparel & Accessories`;
+    : `Golf Training System: Swing Path, Plane & Clubface | ${SITE.name}`;
 
   const url = absoluteUrl(path);
   const imageUrl = absoluteUrl(image || SITE.ogImage);

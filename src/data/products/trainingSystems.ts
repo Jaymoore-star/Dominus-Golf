@@ -51,7 +51,7 @@ export const trainingSystems: Product[] = [
     badge: 'Coming Q1 2027',
     paymentUrl: 'https://square.link/u/MwoinSDb',
     description:
-      'Women\'s 5-in-1 golf training system (putting, full swing, chipping, weighted system and molded grip training) that also teaches swing path, swing plane and clubface position, weighted for slow, controlled reps. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Tour Pure Women does everything the men\'s does, in a size made for women: 2.9 lbs and 16 inches. That is nearly a pound lighter and two inches shorter.\n\nIt matters because you train with it slowly. You move into a position, hold it, and look. A lighter, shorter Tour Pure is easier to hold still while you read it.\n\nAnd it gives you something to read. TOUR shows your clubface: square, open or closed. PURE shows your swing plane: on plane, steep or flat. You see your miss instead of guessing at it.\n\nUse it for putting, chipping and the full swing, at home or at the range.\n\nEvery order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
@@ -83,7 +83,7 @@ export const trainingSystems: Product[] = [
     badge: 'Coming Q2 2027',
     paymentUrl: 'https://square.link/u/CRNoOrPM',
     description:
-      'Junior 5-in-1 golf training system (putting, full swing, chipping, weighted system and molded grip training) that also teaches swing path, swing plane and clubface position early, at a junior-friendly weight. Every order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
+      'Tour Pure Jr is sized for kids: 1.8 lbs and 12 inches, less than half the weight of the men\'s and six inches shorter.\n\nYou don\'t have to be a golfer to help. The words are printed right on it. It tells you both if the clubface is square, open or closed, and if the swing is on plane, steep or flat. Your junior can see it, and so can you.\n\nStart on the green with putting, then chipping, then the full swing. Keep the reps slow and the sessions short, and give them plenty of room to swing.\n\nEvery order includes a FREE copy of the Ultimate Guide to Master the Game (PDF) - our 90-day training program, available as an instant download.',
     features: [
       'FREE Ultimate Guide to Master the Game (90-day PDF program)',
       '5-in-1: putting, full swing, chipping, weighted system and molded grip training',
