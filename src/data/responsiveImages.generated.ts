@@ -48,6 +48,7 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/bundle-women-v3__8de13545.webp": { width: 1200, copies: [640] },
   "/images/bundle-women__da7cc957.webp": { width: 1200, copies: [640] },
   "/images/coming-soon-green-january-1.webp": { width: 1080, copies: [640] },
+  "/images/coming-soon-green-wide-january-1.webp": { width: 1920, copies: [640, 1080] },
   "/images/guide-90-day-program.webp": { width: 1080, copies: [640] },
   "/images/guide-checkpoint-cheat-sheet.webp": { width: 1080, copies: [640] },
   "/images/guide-contents.webp": { width: 1080, copies: [640] },

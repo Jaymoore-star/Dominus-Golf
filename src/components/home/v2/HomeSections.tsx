@@ -225,31 +225,34 @@ export function WhereStarting() {
 }
 
 /* ─── 4. Coming soon ──────────────────────────────────────────────────── */
-// Stands in for ShortGameBand and TruImpactBand until the reveal on 1 Jan 2027
-// (Jay, 25 Dec 2026). It must not name or show the product. The poster carries the
-// words "Coming soon". The button opens the ordinary email list sign-up.
+// Stands in for ShortGameBand and TruImpactBand until the reveal on 1 Jan 2027. It names
+// TruImpact (Jay, 26 Dec 2026) but does not show it, and /truimpact is still hidden. The
+// button opens the ordinary email list sign-up. The picture runs edge to edge: the tall
+// poster on phones, a wide cut of the same photo from 768px.
 export function ComingSoonBand() {
-  const poster = '/images/coming-soon-green-january-1.webp';
+  const tall = '/images/coming-soon-green-january-1.webp';
+  const wide = '/images/coming-soon-green-wide-january-1.webp';
   return (
     <section className="bg-[#0E0F11]">
-      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 gap-8 md:gap-10 items-center">
-        <div className="min-w-0">
-          <h2 className={H2}>Something new is coming.</h2>
-          <button type="button" onClick={openEmailSignup} className={`${BUTTON} mt-8`}>
-            Join the list
-          </button>
-        </div>
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-10">
+        <h2 className={H2}>TruImpact Is Coming.</h2>
+        <button type="button" onClick={openEmailSignup} className={`${BUTTON} mt-6`}>
+          Join the list
+        </button>
+      </div>
+      <picture>
+        <source media="(min-width: 768px)" srcSet={responsiveImage(wide, '100vw').srcSet ?? wide} sizes="100vw" width={1920} height={894} />
         <img
-          src={poster}
-          {...responsiveImage(poster, '(min-width: 768px) 560px, 100vw')}
+          src={tall}
+          {...responsiveImage(tall, '100vw')}
           alt="Poster: Coming soon, January 1. A golf ball rolling toward the flag on a green"
           loading="lazy"
           decoding="async"
           width={1080}
           height={1350}
-          className="w-full max-w-[560px] h-auto block"
+          className="w-full h-auto block"
         />
-      </div>
+      </picture>
     </section>
   );
 }

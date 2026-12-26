@@ -372,8 +372,9 @@ Hidden, not removed: grep "unpublished - TruImpact hidden until 1 Jan 2027"
 to restore the route, SEO entries, menu/footer links and the two homepage bands,
 delete the `/truimpact` and photo 302s in `public/_redirects`, and put TruImpact
 back in the waitlist line of the privacy policy. `beta_signups` is untouched.
-Until then the homepage shows `ComingSoonBand` in their place (a poster, no product
-name); take it out when TruImpact goes back.
+Until then the homepage shows `ComingSoonBand` in their place. It has said "TruImpact Is
+Coming." since 26 Dec 2026 (Jay), so the name is public but the page and product are not;
+take it out when TruImpact goes back.
 
 - Beta / early-access sign-ups for MyCoach / MyCaddie (the app in the
   `Dominus-Golf-Performance-Hub` repo) and TruImpact (prototype, provisional
