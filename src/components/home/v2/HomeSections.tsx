@@ -64,7 +64,7 @@ export function HeroRange() {
         style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 38%, rgba(0,0,0,0) 70%)' }}
       />
       <div className="absolute inset-x-0 bottom-0 max-w-[1920px] px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
-        <p className={`${H2} text-white`}>
+        <p className="font-serif font-bold leading-none text-white text-[13.2vw] sm:text-8xl lg:text-9xl">
           Stop guessing.
         </p>
         <Link to="/tour-pure-readings" className={`${BUTTON} mt-6`}>
