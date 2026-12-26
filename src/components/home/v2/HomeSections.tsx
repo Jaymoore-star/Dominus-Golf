@@ -106,7 +106,6 @@ export function SeeItReadings() {
     <section className="bg-white text-neutral-900 py-16 sm:py-20">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
         <h2 className={H2}>See it.</h2>
-        <p className="font-serif text-xl font-bold mt-4">Tour Pure is the coach in your hands.</p>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
           {READINGS.map((r) => (
             <div key={r.word} className="min-w-0">
