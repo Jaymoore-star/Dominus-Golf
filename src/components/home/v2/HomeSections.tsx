@@ -1,4 +1,3 @@
-import { HiddenClue } from '../../HiddenClue';
 import { useEffect, useRef } from 'react';
 import { Link } from '@tanstack/react-router';
 import { CHAMPIONS } from '../../../data/champions';
@@ -123,9 +122,6 @@ export function SeeItReadings() {
             What each one means &rarr;
           </Link>
         </p>
-        <div className="mt-12 pt-12 border-t border-neutral-200 max-w-3xl">
-          <HiddenClue light short />
-        </div>
       </div>
     </section>
   );

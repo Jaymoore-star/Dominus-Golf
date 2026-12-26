@@ -413,6 +413,8 @@ name); take it out when TruImpact goes back.
   Golfer cards are a name and an arrow, no description, with one "Click on your card." line above,
   never a button per card. Adding something means cutting something. The homepage was trimmed by
   about a third that day; do not let it grow back.
+- **Do not explain the white mark in the center of Tour Pure** (Jay, 26 Dec 2026). "The hidden clue" was
+  tried in four wordings, confused people each time, and was removed from every page and the FAQ.
 - `/tour-pure-readings` ("What Tour Pure shows") explains Open / Closed / Steep / Flat:
   what went wrong, what you see, what Tour Pure shows, what to do. The hero's
   "See how it works" button and the link under the four readings go there.

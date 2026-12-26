@@ -72,7 +72,6 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/tee-womens-black-performance__0a43f740.webp": { width: 1200, copies: [640] },
   "/images/tour-pure-bar-mens__f6a96ebc.webp": { width: 1600, copies: [640, 1080] },
   "/images/tour-pure-bar-womens__48d16289.webp": { width: 1600, copies: [640, 1080] },
-  "/images/tour-pure-hidden-clue__c22b1e52.webp": { width: 900, copies: [640] },
   "/images/tour-pure-men-open-steep-square__57175c19.webp": { width: 1920, copies: [640, 1080] },
   "/images/tour-pure-men-open-steep-square__e4fb9a62.webp": { width: 1919, copies: [640, 1080] },
   "/images/tour-pure-men-women-duo-square__073e6925.webp": { width: 1920, copies: [640, 1080] },

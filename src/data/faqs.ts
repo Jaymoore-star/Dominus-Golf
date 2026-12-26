@@ -53,12 +53,6 @@ export const FAQS: Faq[] = [
     onProductPage: true,
   },
   {
-    id: 'white-mark',
-    question: 'What is the white mark in the center of Tour Pure?',
-    answer:
-      'It is your early warning. Watch it on the way down, and you will know the shot is going wrong before you get to the ball. Come in open or closed, and the ball flies off line.',
-  },
-  {
     id: 'laser',
     question: 'Does the Laser Path Trainer fit my Tour Pure?',
     answer:

@@ -1,6 +1,5 @@
 import { Check, Info, Target, Zap, Waves, Activity, ArrowRight } from 'lucide-react';
 
-import { HiddenClue } from '../../../components/HiddenClue';
 
 /** The two halves of the crossbar markings (see "Read the bar"). `target` is the goal marking. */
 const BAR_HALVES: {
@@ -341,9 +340,6 @@ export function TourPureOverview({
             </div>
           </div>
 
-          <div className="mt-16 pt-12 border-t border-white/10">
-            <HiddenClue />
-          </div>
         </div>
       </section>
 
