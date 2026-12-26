@@ -56,7 +56,7 @@ export const FAQS: Faq[] = [
     id: 'white-mark',
     question: 'What is the white mark in the center of Tour Pure?',
     answer:
-      'It shows where your ball would be. Pretend the ball is there, and as you swing down you see if the clubface is coming in open, closed or square. Come in open or closed, and the ball flies off line.',
+      'It is your early warning. Watch it on the way down, and you will know the shot is going wrong before you get to the ball. Come in open or closed, and the ball flies off line.',
   },
   {
     id: 'laser',
