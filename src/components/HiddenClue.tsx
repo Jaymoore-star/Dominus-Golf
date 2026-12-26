@@ -3,6 +3,7 @@
  * ball, and Tour Pure for the clubface (Jay, 25 Dec 2026). Shown wherever people
  * learn about Tour Pure: homepage, every Tour Pure product page, the guide and the
  * readings page. `short` drops the last line, for the homepage.
+ * Say "pretend": "the white mark IS your ball" made no sense to readers (Jay, 25 Dec 2026).
  * Edit the words here and they change everywhere.
  *
  * It shows direction only, not where on the face the ball is struck. Never call
@@ -22,13 +23,13 @@ export function HiddenClue({ light = false, short = false }: { light?: boolean; 
       />
       <div className="min-w-0">
         <h2 className="font-serif text-3xl font-bold leading-tight">The hidden clue</h2>
-        <p className="font-sans text-lg font-semibold mt-3">The white mark is your golf ball.</p>
+        <p className="font-sans text-lg font-semibold mt-3">Pretend the white mark is your ball.</p>
         <p className={`font-sans text-base mt-3 max-w-xl ${light ? 'text-neutral-600' : 'text-muted-foreground'}`}>
-          It tells you how the clubface will meet the ball before you reach impact.
+          As you swing down, you see if the clubface is coming in open, closed or square.
         </p>
         {!short && (
           <p className={`font-sans text-base mt-3 max-w-xl ${light ? 'text-neutral-600' : 'text-muted-foreground'}`}>
-            Tour Pure is the clubface. If the two come together wrong, the ball flies wrong.
+            Come in open or closed, and the ball flies off line.
           </p>
         )}
       </div>
