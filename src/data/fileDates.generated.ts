@@ -66,7 +66,7 @@ export const FILE_DATES: Record<string, string> = {
   "src/pages/TeamPage.tsx": "2026-12-03",
   "src/pages/TermsPage.tsx": "2026-12-03",
   "src/pages/TourPureGuidePage.tsx": "2026-12-12",
-  "src/pages/TourPureReadingsPage.tsx": "2026-12-25",
+  "src/pages/TourPureReadingsPage.tsx": "2026-12-26",
   "src/pages/TourPureVsOrangeWhipPage.tsx": "2026-12-23",
   "src/pages/TruImpactPage.tsx": "2026-12-23",
   "src/pages/WaitlistPage.tsx": "2026-12-24",
