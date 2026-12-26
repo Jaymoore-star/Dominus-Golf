@@ -6,7 +6,7 @@ import { HiddenClue } from '../components/HiddenClue';
 
 /**
  * /tour-pure-readings - "What Tour Pure shows" (approved design, Jay 22 Dec 2026).
- * The homepage hero button ("See yours") and the link under the four squares
+ * The homepage hero button ("See how it works") and the link under the four squares
  * come here.
  *
  * Copy rules Jay set while reviewing it:

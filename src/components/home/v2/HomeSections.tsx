@@ -42,6 +42,8 @@ function findProduct(id: string) {
 }
 
 /* ─── 1. Hero ─────────────────────────────────────────────────────────── */
+// The line must not knock the range: that is where Tour Pure is used (Jay, 26 Dec 2026,
+// on "Hours on the range. Same miss on the course."). It sells the feeling, not the product.
 export function HeroRange() {
   // Copy of the range photo with the creases in Tour Pure's white wrap smoothed out.
   const photo = '/images/tour-pure-on-range-clean__79d980ed.webp';
@@ -62,12 +64,10 @@ export function HeroRange() {
       />
       <div className="absolute inset-x-0 bottom-0 max-w-[1920px] px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
         <p className={`${H2} text-white`}>
-          Hours on the range.
-          <br />
-          Same miss on the course.
+          Nobody sees this part.
         </p>
         <Link to="/tour-pure-readings" className={`${BUTTON} mt-6`}>
-          See yours
+          See how it works
         </Link>
       </div>
     </section>
