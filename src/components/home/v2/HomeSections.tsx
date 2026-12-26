@@ -230,8 +230,8 @@ export function WhereStarting() {
 // button opens the ordinary email list sign-up. The picture runs edge to edge: the tall
 // poster on phones, a wide cut of the same photo from 768px.
 export function ComingSoonBand() {
-  const tall = '/images/coming-soon-green-january-1.webp';
-  const wide = '/images/coming-soon-green-wide-january-1.webp';
+  const tall = '/images/coming-soon-sand-january-1.webp';
+  const wide = '/images/coming-soon-sand-wide-january-1.webp';
   return (
     <section className="bg-[#0E0F11]">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-16 pb-10">
@@ -245,7 +245,7 @@ export function ComingSoonBand() {
         <img
           src={tall}
           {...responsiveImage(tall, '100vw')}
-          alt="Poster: Coming soon, January 1. A golf ball rolling toward the flag on a green"
+          alt="Poster: Coming soon, January 1. A wedge and its long shadow about to reach a golf ball in the sand"
           loading="lazy"
           decoding="async"
           width={1080}
