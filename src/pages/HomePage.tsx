@@ -30,6 +30,9 @@ export function HomePage() {
       <main>
         <HeroRange />
         <TrustLine />
+        {/* The pain ("Stop guessing."), then the future they want in golfers' own words, then
+            how they get there. Jay, 28 Dec 2026. */}
+        <ChampionsCompact />
         <SeeItReadings />
         <ShopTourPure />
         <WhereStarting />
@@ -39,7 +42,6 @@ export function HomePage() {
         <ShortGameBand />
         <TruImpactBand /> */}
         <SeeFeelRepeat />
-        <ChampionsCompact />
         <MyCoachBand />
         <WearIt />
         <RefuseToLoseCalm />
