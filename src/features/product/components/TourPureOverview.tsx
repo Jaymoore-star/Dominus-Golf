@@ -37,7 +37,7 @@ const BAR_HALVES: {
 ];
 
 /** Tour Pure's five uses, in the order Jay gave them. */
-const FIVE_IN_ONE: { title: string; note?: string }[] = [
+const FIVE_USES: { title: string; note?: string }[] = [
   { title: 'Putting' },
   { title: 'Full swing' },
   { title: 'Chipping' },
@@ -71,17 +71,17 @@ const FIVE_IN_ONE: { title: string; note?: string }[] = [
 const INTRO = {
   men: {
     heading: 'Tour Pure Golf Training System',
-    what: "The Tour Pure is Dominus Golf's weighted, 5-in-1 golf training system. It also teaches swing path, swing plane and clubface position.",
+    what: "The Tour Pure is Dominus Golf's weighted golf training system. It teaches swing path, swing plane and clubface position.",
     who: 'The Tour Pure is an excellent training aid for beginners, while low handicap golfers can use it to focus and sharpen skills already developed.',
   },
   women: {
     heading: 'Tour Pure for Women',
-    what: "The 5-in-1 golf training system at 2.9 lbs and 16 inches. Nearly a pound lighter than the men's, and two inches shorter.",
+    what: "The golf training system at 2.9 lbs and 16 inches. Nearly a pound lighter than the men's, and two inches shorter.",
     who: 'Women starting out who want a swing they can see, and experienced players who want to know why the ball went where it did.',
   },
   junior: {
     heading: 'Tour Pure for Juniors',
-    what: "The 5-in-1 golf training system in a junior size: 1.8 lbs and 12 inches, less than half the weight of the men's.",
+    what: "The golf training system in a junior size: 1.8 lbs and 12 inches, less than half the weight of the men's.",
     who: 'Kids learning the game, and the parents helping them. The words are printed on it, so you can both see what the swing is doing.',
   },
 };
@@ -263,17 +263,17 @@ export function TourPureOverview({
             </div>
           </div>
 
-          {/* 5-in-1 (Jay, 12 Dec 2026): putting, full swing, chipping, weighted
+          {/* The five uses (Jay, 12 Dec 2026): putting, full swing, chipping, weighted
               system, molded grip training. Replaces the 3 Dec list (pitch shots
               and putting rail), which Jay corrected.
               Renders on every Tour Pure product page and the guide. */}
           <div className="mt-16 pt-12 border-t border-white/10 text-center">
             <p className="font-sans text-[11px] font-semibold tracking-[0.4em] uppercase text-accent mb-4">
-              5-in-1 Training
+              What it trains
             </p>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-10">Weighted. Now visual.</h3>
             <ol className="grid grid-cols-2 sm:grid-cols-5 gap-px bg-white/10 border border-white/10 text-left">
-              {FIVE_IN_ONE.map((use, i) => (
+              {FIVE_USES.map((use, i) => (
                 <li key={use.title} className="bg-background p-5 last:col-span-2 sm:last:col-span-1">
                   <span className="block font-serif text-2xl font-bold text-accent mb-2">{i + 1}</span>
                   <span className="block font-sans text-sm font-bold text-foreground">{use.title}</span>

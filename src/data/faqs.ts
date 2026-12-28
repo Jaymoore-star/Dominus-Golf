@@ -26,7 +26,7 @@ export const FAQS: Faq[] = [
     id: 'physical-product',
     question: 'Is Tour Pure a physical product or lessons?',
     answer:
-      'Tour Pure is a physical product, shipped to your door. It is a 5-in-1 golf training system: putting, full swing, chipping, weighted system and molded grip training. It also teaches swing path, plane and clubface position. Every Tour Pure includes The Ultimate Guide to Master the Game, a 90-day program, as a free PDF.',
+      'Tour Pure is a physical product, shipped to your door. It is a golf training system with five uses: putting, full swing, chipping, weighted system and molded grip training. It also teaches swing path, plane and clubface position. Every Tour Pure includes The Ultimate Guide to Master the Game, a 90-day program, as a free PDF.',
     onProductPage: true,
   },
   {

@@ -143,20 +143,17 @@ export function ShopTourPure() {
   return (
     <section id="training" className="bg-background py-14 sm:py-16">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
-        <h2 className={H2}>Shop Tour Pure</h2>
-        {/* The page's only H1 (positioning line, Jay 12 Dec 2026; docs/SEO.md §3f).
-            Moved here from the hero photo (Jay, 24 Dec 2026). */}
+        {/* Jay, 28 Dec 2026: the "five in one" label and the numbered list came off; the five
+            uses live on the product page. */}
+        <h2 className={H2}>
+          One system.
+          <br />
+          Your whole game.
+        </h2>
+        {/* The page's only H1 (positioning line; docs/SEO.md §3f). */}
         <h1 className="font-sans text-base text-muted-foreground mt-3">
-          Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position.
+          Tour Pure: the golf training system that teaches path, plane and clubface position.
         </h1>
-        {/* Name the five (Jay, 24 Dec 2026). Same list as the product page. */}
-        <ol className="flex flex-wrap gap-x-6 gap-y-2 mt-4 font-sans text-base font-semibold text-foreground">
-          {['Putting', 'Full swing', 'Chipping', 'Weighted system', 'Molded grip training'].map((name, i) => (
-            <li key={name}>
-              <span className={GOLD}>{i + 1}</span> {name}
-            </li>
-          ))}
-        </ol>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
           {SHOP_IDS.map(({ id, note, freeGuide }) => {
             const p = findProduct(id);

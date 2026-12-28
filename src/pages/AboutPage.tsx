@@ -29,7 +29,7 @@ export function AboutPage() {
         <section className="mb-20 border-l-2 border-accent pl-6">
           <h2 className="font-serif text-2xl sm:text-3xl font-bold mb-4">Our Story</h2>
           <p className="font-sans text-lg leading-relaxed text-foreground/80">
-            Dominus Golf was founded by Jay Moore, the inventor of the weighted swing-path trainer design that was licensed to Pro Performance Sports, LLC (SKLZ) in 2012 and sold as the SKLZ Power Position Swing Trainer. The Tour Pure is Dominus Golf's own 5-in-1 golf training system (putting, full swing, chipping, weighted system and molded grip training), built on that original idea. It adds a longer, weighted design, sizing for men, women and juniors, and the Laser Path Trainer. Every Tour Pure includes our 90-day training guide.
+            Dominus Golf was founded by Jay Moore, the inventor of the weighted swing-path trainer design that was licensed to Pro Performance Sports, LLC (SKLZ) in 2012 and sold as the SKLZ Power Position Swing Trainer. The Tour Pure is Dominus Golf's own golf training system (putting, full swing, chipping, weighted system and molded grip training), built on that original idea. It adds a longer, weighted design, sizing for men, women and juniors, and the Laser Path Trainer. Every Tour Pure includes our 90-day training guide.
           </p>
         </section>
 

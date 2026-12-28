@@ -158,9 +158,9 @@ without rewriting, so write what you'd be comfortable seeing live.
   out. Link to `/safety-disclaimer` when a post has someone swing Tour Pure.
 - **How to describe Tour Pure** (Jay, 12 Dec 2026). It is a *golf training
   system*, never a "trainer", "swing trainer" or "weighted club". It teaches
-  swing path, swing plane and clubface position. It is **5-in-1: putting, full
+  swing path, swing plane and clubface position. It has **five uses: putting, full
   swing, chipping, weighted system and molded grip training** - list all five
-  or none. The crossbar reads TOUR for the clubface (square, open, closed) and
+  or none. Never write "5-in-1" (Jay, 28 Dec 2026: it reads as a gadget). The crossbar reads TOUR for the clubface (square, open, closed) and
   PURE for the swing **plane** (on plane, steep, flat) - not the swing path.
 - **Not medical advice.** For pain or injury, tell readers to see a qualified
   professional. Don't diagnose or prescribe.

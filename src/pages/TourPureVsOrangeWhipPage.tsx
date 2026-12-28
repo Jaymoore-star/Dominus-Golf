@@ -35,7 +35,7 @@ const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
   },
   {
     label: 'Main job',
-    tourPure: '5-in-1 training that also teaches swing path, swing plane and clubface position, one position at a time.',
+    tourPure: 'Teaches swing path, swing plane and clubface position, one position at a time.',
     orangeWhip: 'Builds tempo, rhythm and balance through continuous, flowing swings.',
   },
   {
@@ -55,8 +55,8 @@ const ROWS: { label: string; tourPure: string; orangeWhip: string }[] = [
     orangeWhip: 'Designed for full, continuous swings.',
   },
   {
-    label: '5-in-1 uses',
-    tourPure: '5-in-1: putting, full swing, chipping, weighted system and molded grip training.',
+    label: 'Five uses',
+    tourPure: 'Putting, full swing, chipping, weighted system and molded grip training.',
     orangeWhip: 'Full-swing focused, with separate models for other uses.',
   },
   {
@@ -120,7 +120,7 @@ export function TourPureVsOrangeWhipPage() {
             </h1>
             <p className="font-sans text-base sm:text-lg text-muted-foreground leading-relaxed">
               Both are weighted training aids, but they are built for different jobs. The Orange Whip trains
-              tempo and rhythm. Tour Pure is a 5-in-1 golf training system that also teaches path, plane and
+              tempo and rhythm. Tour Pure is a golf training system that teaches path, plane and
               clubface position. Here is how they compare, and which fits what you are working on.
             </p>
           </div>
@@ -159,7 +159,7 @@ export function TourPureVsOrangeWhipPage() {
                 <li>• You want to see whether your swing is on plane, steep or flat.</li>
                 <li>• Your clubface is the problem - slices, hooks, or not knowing if it is square.</li>
                 <li>• You are fighting an over-the-top move.</li>
-                <li>• You want one 5-in-1 system: putting, full swing, chipping, weighted system and molded grip training.</li>
+                <li>• You want one system that covers five areas: putting, full swing, chipping, weighted system and molded grip training.</li>
                 <li>• You want a structured plan: the 90-day guide comes free.</li>
               </ul>
             </div>

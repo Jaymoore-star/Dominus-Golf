@@ -209,7 +209,7 @@ export function Footer() {
                 DOMINUS GOLF
               </div>
               <p className="font-sans text-xs text-white/40 max-w-xs leading-relaxed">
-                Dominus Golf - Tour Pure, the 5-in-1 golf training system that also teaches path, plane and clubface position.
+                Dominus Golf - Tour Pure, the golf training system that teaches path, plane and clubface position.
               </p>
             </div>
 
