@@ -8,8 +8,8 @@ import {
   ShopTourPure,
   WhereStarting,
   ComingSoonBand,
-  // TruImpactBand,  // unpublished - TruImpact hidden until 1 Jan 2027
-  // ShortGameBand,  // unpublished - TruImpact hidden until 1 Jan 2027
+  // TruImpactBand,  // unpublished - TruImpact hidden until its reveal
+  // ShortGameBand,  // unpublished - TruImpact hidden until its reveal
   TaughtBackwards,
   SeeFeelRepeat,
   ChampionsCompact,
@@ -38,7 +38,7 @@ export function HomePage() {
         <WhereStarting />
         <TaughtBackwards />
         <ComingSoonBand />
-        {/* unpublished - TruImpact hidden until 1 Jan 2027:
+        {/* unpublished - TruImpact hidden until its reveal:
         <ShortGameBand />
         <TruImpactBand /> */}
         <SeeFeelRepeat />
