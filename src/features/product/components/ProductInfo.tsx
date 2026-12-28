@@ -41,6 +41,10 @@ export function ProductInfo({
   // Tour Pure models and bundles (all physical; the free PDF comes with each).
   const isTrainingSystem = product.category === 'training-system';
 
+  /* Tour Pure Men (Jay, 28 Dec 2026): the guarantee sits under the price, and the badge and
+     Key Features box are left out because the page below says the same things once. */
+  const isTourPureMen = product.id === 'tour-pure-men';
+
   const { summary } = useProductReviews(product.id);
   const ratingValue = summary?.average;
   const ratingCount = summary?.count ?? 0;
@@ -127,6 +131,10 @@ export function ProductInfo({
           </span>
         )}
       </div>
+
+      {isTourPureMen && (
+        <p className="font-sans text-base font-semibold text-foreground mb-2">30-day money-back guarantee</p>
+      )}
 
       {/* A user test (12 Dec 2026) asked "is this in person or not in person?" -
           "training system" can read as coaching. Say plainly it is a product
@@ -275,7 +283,7 @@ export function ProductInfo({
         </button>
 
         {/* Shopify-style Trust Info */}
-        <div className="grid grid-cols-2 gap-4 py-6 border-y border-border">
+        {!isTourPureMen && <div className="grid grid-cols-2 gap-4 py-6 border-y border-border">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent">
               <Star size={14} className="fill-accent" />
@@ -285,11 +293,11 @@ export function ProductInfo({
             </span>
           </div>
           
-        </div>
+        </div>}
       </div>
 
       {/* Feature Highlights */}
-      <div className="mb-8 p-5 bg-muted">
+      {isTourPureMen ? <div className="mb-8" /> : <div className="mb-8 p-5 bg-muted">
         <p className="font-sans text-[10px] font-semibold tracking-widest uppercase text-muted-foreground mb-3">
           Key Features
         </p>
@@ -301,7 +309,7 @@ export function ProductInfo({
             </li>
           ))}
         </ul>
-      </div>
+      </div>}
     </div>
   );
 }

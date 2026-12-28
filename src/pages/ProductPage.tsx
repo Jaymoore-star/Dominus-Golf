@@ -23,6 +23,7 @@ import { ProductInfo } from '../features/product/components/ProductInfo';
 import { ProductAccordion } from '../features/product/components/ProductAccordion';
 import { ChampionQuotes } from '../features/product/components/ChampionQuotes';
 import { ProductReviews } from '../features/product/components/ProductReviews';
+import { TourPureStory } from '../features/product/components/TourPureStory';
 import { TourPureOverview } from '../features/product/components/TourPureOverview';
 import { FaqList } from '../components/FaqList';
 import { FAQS } from '../data/faqs';
@@ -57,7 +58,10 @@ export function ProductPage() {
   const [selectedVariant, setSelectedVariant] = useState(
     resumedBuyNow?.variant ?? product?.variants?.[0]?.options?.[0] ?? '',
   );
-  const [openAccordion, setOpenAccordion] = useState<string | null>('description');
+  const [openAccordion, setOpenAccordion] = useState<string | null>(
+    // Tour Pure Men keeps it closed so the champions come straight after the buttons.
+    id === 'tour-pure-men' ? null : 'description',
+  );
   const [addedEffect, setAddedEffect] = useState(false);
   const [activeImage, setActiveImage] = useState(0);
 
@@ -119,6 +123,8 @@ export function ProductPage() {
       </div>
     );
   }
+
+  const isTourPureMen = product.id === 'tour-pure-men';
 
   const handleBuyNow = async () => {
     if (!product.inStock) return;
@@ -209,12 +215,17 @@ export function ProductPage() {
           </div>
         </div>
 
+        {/* Tour Pure Men order (Jay, 28 Dec 2026): price and buttons, champions, what it
+            shows, five ways to train, free guide, questions. Say each thing once. */}
+        {isTourPureMen && <ChampionQuotes />}
+        {isTourPureMen && <TourPureStory />}
+
         {/* Tour Pure Overview (Conditional) */}
         {/* summary, not the full block: the method sections live on the guide
             page, which is the URL that should rank for "swing path drills".
             Rendering them here too put the same ~540 words on four URLs - see
             the note on TourPureOverview. Drop `variant` to restore. */}
-        {product.id.startsWith('tour-pure') && <TourPureOverview variant="summary" audience={product.audience} />}
+        {product.id.startsWith('tour-pure') && !isTourPureMen && <TourPureOverview variant="summary" audience={product.audience} />}
         {product.id === 'feel-right-band' && <FeelRightBandOverview variant="summary" />}
         {product.id === 'laser-path-trainer' && <LaserOverview />}
         {/* Look Inside: the guide's own pages, and every Tour Pure page, since
@@ -229,6 +240,7 @@ export function ProductPage() {
         {product.category === 'training-system' && (
           <GuidePreview
             edition="tour-pure"
+            plain={isTourPureMen}
             title="Look Inside the Free 90-Day Guide"
             intro="Every Tour Pure comes with The Ultimate Guide to Master the Game, Tour Pure Edition, as a PDF. Here are a few of its pages: eight chapters and a day-by-day 90-day program."
           />
@@ -289,10 +301,8 @@ export function ProductPage() {
           </section>
         )}
 
-        {product.id === 'tour-pure-men' && <ChampionQuotes />}
-
         {/* Reviews Section */}
-        <ProductReviews product={product} />
+        <ProductReviews product={product} hideEmpty={isTourPureMen} />
       </div>
 
       <Footer />

@@ -417,6 +417,9 @@ take it out when TruImpact goes back.
   about a third that day; do not let it grow back.
 - **Do not explain the white mark in the center of Tour Pure** (Jay, 26 Dec 2026). "The hidden clue" was
   tried in four wordings, confused people each time, and was removed from every page and the FAQ.
+- **Tour Pure Men product page** (Jay, 28 Dec 2026): price, guarantee and buttons on top, then champions,
+  what it shows, five ways to train, free guide, questions (`TourPureStory.tsx`). Each thing is said once;
+  the Key Features box is left out there and the empty "No reviews yet" box is hidden. Women's and Jr keep the old layout.
 - `/tour-pure-readings` ("What Tour Pure shows") explains Open / Closed / Steep / Flat:
   what went wrong, what you see, what Tour Pure shows, what to do. The hero's
   "See how it works" button and the link under the four readings go there.

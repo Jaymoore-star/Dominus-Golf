@@ -13,6 +13,8 @@ import {
 
 interface ProductReviewsProps {
   product: Product;
+  /** Leave out the "No reviews yet" box until there is a review. The button stays. */
+  hideEmpty?: boolean;
 }
 
 function Stars({ value, size = 12 }: { value: number; size?: number }) {
@@ -64,7 +66,7 @@ function RatingInput({
   );
 }
 
-export function ProductReviews({ product }: ProductReviewsProps) {
+export function ProductReviews({ product, hideEmpty = false }: ProductReviewsProps) {
   const { user, isAuthenticated } = useAuth();
   const { ensureAuth, isLoading: authLoading } = useRequireAuth();
 
@@ -272,7 +274,7 @@ export function ProductReviews({ product }: ProductReviewsProps) {
             </div>
           ))}
         </div>
-      ) : (
+      ) : hideEmpty ? null : (
         <div className="py-12 text-center border border-dashed border-border">
           <p className="font-sans text-muted-foreground mb-4">
             No reviews yet for this product.

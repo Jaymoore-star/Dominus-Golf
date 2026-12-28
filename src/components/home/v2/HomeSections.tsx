@@ -1,3 +1,4 @@
+import { READINGS } from '../../../data/readings';
 import { useEffect, useRef } from 'react';
 import { Link } from '@tanstack/react-router';
 import { CHAMPIONS } from '../../../data/champions';
@@ -94,12 +95,6 @@ export function TrustLine() {
 
 /* ─── 2. See it - the four readings ───────────────────────────────────── */
 // Jay's chosen photos (24 Dec 2026), the same four as /tour-pure-readings.
-const READINGS = [
-  { word: 'Open', img: '/images/tour-pure-open-grass__ccb82258.webp', means: 'The clubface points right of the target.' },
-  { word: 'Closed', img: '/images/tour-pure-closed-grass__60169d3c.webp', means: 'The clubface points left of the target.' },
-  { word: 'Steep', img: '/images/tour-pure-steep-grass__c8c2970f.webp', means: 'The butt end points inside the target line.' },
-  { word: 'Flat', img: '/images/tour-pure-flat-grass__8619e1fd.webp', means: 'The butt end points outside the target line.' },
-];
 
 export function SeeItReadings() {
   return (

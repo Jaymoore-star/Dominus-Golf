@@ -65,10 +65,13 @@ const TOUR_PURE_PAGES: GuidePage[] = [
 export function GuidePreview({
   edition = 'master',
   title = 'Look Inside',
+  plain = false,
   intro = 'A few pages from The Ultimate Guide to Master the Game - nine chapters and a day-by-day 90-day program, with practice logs and scorecards to track your progress.',
 }: {
   edition?: 'master' | 'tour-pure';
   title?: string;
+  /** Left-aligned with a rule above, to match the sections around it on Tour Pure Men. */
+  plain?: boolean;
   intro?: string;
 }) {
   const PAGES = edition === 'tour-pure' ? TOUR_PURE_PAGES : MASTER_PAGES;
@@ -93,19 +96,19 @@ export function GuidePreview({
   }, [open, close, step]);
 
   return (
-    <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <div className="text-center mb-10">
-        <p className="font-sans text-[11px] font-semibold tracking-[0.35em] uppercase text-accent mb-3">
+    <section className={plain ? 'mt-16 pt-12 border-t border-border' : 'max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16'}>
+      <div className={plain ? 'mb-8' : 'text-center mb-10'}>
+        {!plain && <p className="font-sans text-[11px] font-semibold tracking-[0.35em] uppercase text-accent mb-3">
           The 90-Day Guide
-        </p>
-        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground mb-4">{title}</h2>
-        <p className="font-sans text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+        </p>}
+        <h2 className={`font-serif font-bold text-foreground mb-4 ${plain ? 'text-2xl sm:text-3xl' : 'text-3xl sm:text-4xl'}`}>{title}</h2>
+        <p className={`font-sans text-sm sm:text-base text-muted-foreground max-w-2xl leading-relaxed ${plain ? '' : 'mx-auto'}`}>
           {intro}
         </p>
       </div>
 
       {/* Phones: a swipeable row. Larger screens: all five side by side. */}
-      <ul className="flex sm:grid sm:grid-cols-5 gap-4 overflow-x-auto sm:overflow-visible snap-x snap-mandatory pb-2 -mx-4 px-4 sm:mx-0 sm:px-0">
+      <ul className="flex sm:grid sm:grid-cols-5 gap-4 overflow-x-auto sm:overflow-visible snap-x snap-mandatory scroll-px-4 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0">
         {PAGES.map((page, i) => (
           <li key={page.src} className="snap-start shrink-0 w-[42%] sm:w-auto">
             <button
