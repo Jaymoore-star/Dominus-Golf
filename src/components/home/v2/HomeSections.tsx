@@ -33,7 +33,7 @@ const H2 = 'font-serif text-3xl font-bold leading-tight';
 // Not uppercase: product names keep their own spelling (TruImpact, never TRUIMPACT).
 const EYEBROW = 'font-sans text-sm font-semibold tracking-wide text-accent mb-3';
 const BUTTON =
-  'inline-flex items-center rounded-full bg-primary text-primary-foreground px-6 py-3 font-sans text-base font-semibold hover:opacity-90 transition-opacity';
+  'inline-flex items-center rounded-[var(--btn-radius)] bg-primary text-primary-foreground px-6 py-3 font-sans text-base font-semibold hover:opacity-90 transition-opacity';
 const BAND = 'w-full h-[420px] sm:h-[520px] object-cover block';
 
 function findProduct(id: string) {
@@ -152,7 +152,7 @@ export function ShopTourPure() {
         {/* The page's only H1 (positioning line, Jay 12 Dec 2026; docs/SEO.md §3f).
             Moved here from the hero photo (Jay, 24 Dec 2026). */}
         <h1 className="font-sans text-base text-muted-foreground mt-3">
-          Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position
+          Tour Pure: the 5-in-1 golf training system that also teaches path, plane and clubface position.
         </h1>
         {/* Name the five (Jay, 24 Dec 2026). Same list as the product page. */}
         <ol className="flex flex-wrap gap-x-6 gap-y-2 mt-4 font-sans text-base font-semibold text-foreground">

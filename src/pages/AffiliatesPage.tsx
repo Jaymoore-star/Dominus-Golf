@@ -3,8 +3,8 @@ import { Footer } from '../components/layout/Footer';
 import { CartDrawer } from '../components/cart/CartDrawer';
 
 /**
- * The affiliate programme runs on GoAffPro, which hosts its own signup, login and
- * dashboard. This page is the part we own: it explains the programme in our voice
+ * The affiliate program runs on GoAffPro, which hosts its own signup, login and
+ * dashboard. This page is the part we own: it explains the program in our voice
  * and hands off to GoAffPro for the account itself.
  *
  * Deliberately states no commission rate, cookie window or payout schedule. Those
@@ -68,7 +68,7 @@ export function AffiliatesPage() {
         <div className="space-y-6 font-sans text-base leading-relaxed text-foreground/80 mb-16">
           <p>
             Dominus Golf equipment is built for players who are serious about getting better. If
-            that is who you coach, teach or speak to, our affiliate programme pays you for pointing
+            that is who you coach, teach or speak to, our affiliate program pays you for pointing
             them to it.
           </p>
         </div>
@@ -133,7 +133,7 @@ export function AffiliatesPage() {
           </div>
 
           <p className="font-sans text-xs text-muted-foreground mt-6 leading-relaxed">
-            Questions about the programme?{' '}
+            Questions about the program?{' '}
             <a
               href="mailto:Customersupport@dominusgolf.com"
               className="text-accent hover:underline"

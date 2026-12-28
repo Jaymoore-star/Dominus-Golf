@@ -8,14 +8,13 @@ import { CartDrawer } from '../components/cart/CartDrawer';
  * Jay wants it on its own page, not on the homepage (24 Dec 2026).
  *
  * For players who already understand ball flight, so no explaining curve. Never
- * call Tour Pure a "bar". The white logo shows direction only, not where on the
- * face the ball is struck.
+ * call Tour Pure a "bar", and never explain the white mark (Jay, 26 Dec 2026).
  */
 const FOUR_READS = [
   { title: 'Swing path', body: 'Where the club is traveling through impact.' },
   { title: 'Swing plane', body: 'The angle it travels on: on plane, steep or flat.' },
   { title: 'Clubface', body: 'Where the face is pointing at impact: square, open or closed.' },
-  { title: 'Ball direction', body: 'The face against the white logo shows which way the ball starts.' },
+  { title: 'Ball direction', body: 'The ball starts close to where the face points at impact.' },
 ];
 
 export function CompetingPage() {
@@ -31,8 +30,7 @@ export function CompetingPage() {
               You already have a swing. What matters now is what the clubface is doing at impact.
             </p>
             <p className="font-sans text-base text-muted-foreground mt-3 max-w-2xl">
-              Picture Tour Pure as your clubface and the white logo as the ball. Swing slowly, stop at impact and
-              look down.
+              Swing Tour Pure slowly, stop at impact and look down.
             </p>
             <h2 className="font-serif text-2xl font-bold mt-10 text-accent">Four things to read. One training system.</h2>
             <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 mt-6">
