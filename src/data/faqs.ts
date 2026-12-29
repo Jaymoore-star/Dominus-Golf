@@ -41,7 +41,7 @@ export const FAQS: Faq[] = [
     id: 'space',
     question: 'How much space do I need?',
     answer:
-      'A clear space of at least 4 x 4 feet, with nothing overhead in the way of your swing. Tour Pure works indoors or outdoors. Warm up first, and swing at 50-75% of your full speed.',
+      'A clear space of at least 4 x 4 feet, with nothing overhead in the way of your swing. Tour Pure works indoors or outdoors. Warm up first. Swing slowly, hold each position, and never swing at full speed.',
     link: { label: 'Read the safety guidelines', to: '/safety-disclaimer' },
     onProductPage: true,
   },

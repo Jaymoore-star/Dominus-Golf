@@ -5,6 +5,7 @@ import {
   HeroRange,
   TrustLine,
   SeeItReadings,
+  TrainAtHome,
   ShopTourPure,
   WhereStarting,
   ComingSoonBand,
@@ -34,6 +35,7 @@ export function HomePage() {
             how they get there. Jay, 28 Dec 2026. */}
         <ChampionsCompact />
         <SeeItReadings />
+        <TrainAtHome />
         <ShopTourPure />
         <WhereStarting />
         <TaughtBackwards />

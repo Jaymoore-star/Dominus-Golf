@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router';
 import { READINGS } from '../../../data/readings';
+import { FirstFiveSwings } from './FirstFiveSwings';
 
 const SECTION = 'mt-16 pt-12 border-t border-border';
 const H2 = 'font-serif text-2xl sm:text-3xl font-bold text-foreground';
@@ -38,6 +39,8 @@ export function TourPureStory() {
           What each one means →
         </Link>
       </section>
+
+      <FirstFiveSwings />
 
       <section className={SECTION}>
         <h2 className={H2}>Five ways to train.</h2>

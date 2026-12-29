@@ -139,6 +139,32 @@ function stockNote(id: string, fallback?: string) {
   return 'Available now';
 }
 
+// Golfers like training inside, and the page never said they could (Jay, 29 Dec 2026).
+// The space rule is the one in the FAQ and the safety page: keep the three the same.
+export function TrainAtHome() {
+  // Jay's own living room (photo 22 Dec 2026), cropped and brightened.
+  const photo = '/images/tour-pure-at-home__82add157.webp';
+  return (
+    <section className="bg-[#131417]">
+      <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8 pt-14 sm:pt-16 pb-8">
+        <h2 className={H2}>Train at home.</h2>
+        <p className="font-sans text-lg text-foreground mt-3 max-w-2xl">
+          Every Tour Pure is made short for training inside: 18 inches for men, 16 for women, 12 for juniors. Find a clear 4 x 4 foot space with nothing overhead, and swing slowly.
+        </p>
+      </div>
+      <img
+        src={photo}
+        {...responsiveImage(photo, '100vw')}
+        alt="Tour Pure Men resting against a pillow on a living room couch, next to a chess board"
+        loading="lazy"
+        decoding="async"
+        className="block w-full aspect-[4/3] sm:aspect-auto sm:h-[520px] object-cover"
+        style={{ objectPosition: '73% 90%' }}
+      />
+    </section>
+  );
+}
+
 export function ShopTourPure() {
   return (
     <section id="training" className="bg-background py-14 sm:py-16">

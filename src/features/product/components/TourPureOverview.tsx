@@ -2,6 +2,8 @@ import { Check, Info, Target, Zap, Waves, Activity, ArrowRight } from 'lucide-re
 
 
 /** The two halves of the crossbar markings (see "Read the bar"). `target` is the goal marking. */
+import { FirstFiveSwings } from './FirstFiveSwings';
+
 const BAR_HALVES: {
   word: string;
   reads: string;
@@ -340,6 +342,7 @@ export function TourPureOverview({
             </div>
           </div>
 
+          <FirstFiveSwings />
         </div>
       </section>
 
