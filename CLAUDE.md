@@ -422,7 +422,7 @@ take it out when TruImpact goes back.
   tried in four wordings, confused people each time, and was removed from every page and the FAQ.
 - **Tour Pure Men product page** (Jay, 28 Dec 2026): price, guarantee and buttons on top, then champions,
   what it shows, five ways to train, free guide, questions (`TourPureStory.tsx`). Each thing is said once;
-  the Key Features box is left out there and the empty "No reviews yet" box is hidden. Women's and Jr keep the old layout.
+  the Key Features box is left out there. Women's and Jr keep the old layout.
 - `/tour-pure-readings` ("What Tour Pure shows") explains Open / Closed / Steep / Flat:
   what went wrong, what you see, what Tour Pure shows, what to do. The hero's
   "See how it works" button and the link under the four readings go there.
@@ -433,6 +433,10 @@ take it out when TruImpact goes back.
   video, champions, "Refuse to Lose!", Train at home, products, golfer cards, then the rest. The Open/Closed/
   Steep/Flat lesson is off the homepage on purpose; it lives on the Tour Pure page and `/tour-pure-readings`.
   The 10% tag is hidden on phones there. Photos of real people with Tour Pure are coming for the hero and champions.
+- **Hero stack** (Jay, 31 Dec 2026): "Tour Pure golf training system", "Work. Win.", Shop Tour Pure, See how it works. Nothing
+  more: a longer version with a subline and price covered up the product. No affiliate message in the top bar.
+- **Reviews are hidden on a product until it has one** (31 Dec 2026); `?review=1` from the review email still opens the form.
+  Never dress the champions' statements up as reviews, and never put their short headlines in quotation marks.
 - **`/about` is Jay's short story in his own voice** ("I built it. Then I went to work.", 31 Dec 2026). Keep it that
   short, add no personal details, and no SKLZ there; the one SKLZ question lives on `/faq`.
 - **The slogan is "Work. Win."** (Jay, 31 Dec 2026). It replaces "Stop guessing", so do not use that as a line anywhere.
