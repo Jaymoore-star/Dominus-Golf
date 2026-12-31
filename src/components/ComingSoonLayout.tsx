@@ -25,6 +25,7 @@ export function ComingSoonLayout({
   buttonLabel,
   featuresHeading,
   features,
+  signupNote,
   children,
 }: {
   product: BetaProduct;
@@ -36,6 +37,8 @@ export function ComingSoonLayout({
   buttonLabel: string;
   featuresHeading: string;
   features: ComingSoonFeature[];
+  /** A line under the first sign-up form, e.g. a way in for people who already have access. */
+  signupNote?: ReactNode;
   children?: ReactNode;
 }) {
   return (
@@ -54,6 +57,7 @@ export function ComingSoonLayout({
           <div className="max-w-xl">
             <BetaSignup product={product} buttonLabel={buttonLabel} />
           </div>
+          {signupNote}
         </div>
       </section>
 

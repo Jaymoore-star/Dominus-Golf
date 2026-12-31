@@ -384,6 +384,9 @@ take it out when TruImpact goes back.
 - Emails go to Supabase `beta_signups` (`supabase/migrations/0013_beta_signups.sql`),
   insert-only for the public key. Read the list in the Table Editor. Until the
   migration is run, the form says sign-ups are not open yet.
+- `/mycoach` links to the live beta app (Hercules) for people who already have a tester
+  code (31 Dec 2026). The app itself asks for the code and caps the spots; never print
+  the code on the site.
 - Copy deliberately has no price, launch date or performance claim. Add them
   only once they are final. Linked from the Training Systems menu
   ("Coming Soon" column) and the footer's Training Systems group.
