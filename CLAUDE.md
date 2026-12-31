@@ -433,6 +433,8 @@ take it out when TruImpact goes back.
   video, champions, "Refuse to Lose!", Train at home, products, golfer cards, then the rest. The Open/Closed/
   Steep/Flat lesson is off the homepage on purpose; it lives on the Tour Pure page and `/tour-pure-readings`.
   The 10% tag is hidden on phones there. Photos of real people with Tour Pure are coming for the hero and champions.
+- **`/about` is Jay's short story in his own voice** ("I built it. Then I went to work.", 31 Dec 2026). Keep it that
+  short, add no personal details, and no SKLZ there; the one SKLZ question lives on `/faq`.
 - **The slogan is "Work. Win."** (Jay, 31 Dec 2026). It replaces "Stop guessing", so do not use that as a line anywhere.
   "Refuse to Lose! Dominate." stays as the sign-off, and the "Tired of guessing" golfer card stays: it names a golfer.
 - **Never write "5-in-1"** (Jay, 28 Dec 2026): it reads as a gadget. Say "golf training system"; where the count
