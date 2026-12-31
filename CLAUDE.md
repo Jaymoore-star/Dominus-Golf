@@ -429,6 +429,10 @@ take it out when TruImpact goes back.
 - `/competing` ("Dial in your miss") is opened by the homepage's Competing card. It is its own
   page on purpose: Jay does not want it on the homepage (24 Dec 2026).
 - The page's one H1 is still the positioning line, now the line under "One system. Your whole game." (28 Dec 2026).
+- **Homepage order (Jay, 31 Dec 2026, from a comparison with Nike):** "Work. Win." hero, trust line, the swing
+  video, champions, "Refuse to Lose!", Train at home, products, golfer cards, then the rest. The Open/Closed/
+  Steep/Flat lesson is off the homepage on purpose; it lives on the Tour Pure page and `/tour-pure-readings`.
+  The 10% tag is hidden on phones there. Photos of real people with Tour Pure are coming for the hero and champions.
 - **Never write "5-in-1"** (Jay, 28 Dec 2026): it reads as a gadget. Say "golf training system"; where the count
   matters, "five uses" or "five ways to train". Not "ultimate" either, and no "only Tour Pure" claims.
 
