@@ -34,12 +34,20 @@ export function MyCoachPage() {
       featuresHeading="What's inside"
       features={[
         {
-          title: 'The 90-day program',
-          body: 'Start on the green and work back to the tee: putting, short game, pitching, mid irons, hybrids and woods, then driver. Each area has its own drills and a skills test.',
+          title: 'My Coach',
+          body: 'Wedges giving you trouble? Say so. Your coach talks it through with you and sets up the drills.',
         },
         {
-          title: 'Track where your strokes go',
-          body: 'Log practice sessions and hole-by-hole rounds, then see where you are actually losing shots and what to work on next.',
+          title: 'My Caddie',
+          body: 'Get the number, pick the club and talk through the shot, with a caddie who knows how far you hit it.',
+        },
+        {
+          title: 'They work together',
+          body: "Your caddie tells your coach how the round went. Your coach tells your caddie what you've been practicing.",
+        },
+        {
+          title: 'A plan for your practice',
+          body: 'Show up knowing what to work on. The drills fit your level, whether you are new to golf or already scoring well.',
         },
       ]}
       signupHeading="Help us build it"
