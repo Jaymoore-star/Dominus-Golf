@@ -16,7 +16,7 @@ export function MyCoachPage() {
       product="mycoach"
       eyebrow="Now in beta · Testers wanted"
       title="MyCoach / MyCaddie"
-      lede="Your coach for practice and your caddie on the course, in one app. Talk to them out loud, or type. Use the clubs you already have."
+      lede="Your coach for practice and your caddie on the course, in one app. Talk to them out loud, or type."
       signupNote={
         <p className="font-sans text-base text-foreground mt-8">
           Already have a tester code?{' '}

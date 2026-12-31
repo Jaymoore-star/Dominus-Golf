@@ -148,7 +148,7 @@ export const PAGE_SEO = {
   '/mycoach': {
     title: 'MyCoach / MyCaddie Golf App - Join the Beta',
     description:
-      'MyCoach / MyCaddie is your golf coach for practice and your caddie on the course, with a 90-day program for the clubs you already have. Join the beta tester list.',
+      'MyCoach / MyCaddie is your golf coach for practice and your caddie on the course, in one app. Talk to them out loud, or type. Join the beta tester list.',
     breadcrumb: [{ name: 'MyCoach / MyCaddie', path: '/mycoach' }],
   },
   // unpublished - TruImpact hidden until its reveal. Out of here = out of sitemap.xml and the prerender.
