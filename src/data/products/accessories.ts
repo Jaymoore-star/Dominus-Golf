@@ -94,7 +94,7 @@ export const accessories: Product[] = [
     badge: 'New',
     paymentUrl: 'https://square.link/u/CY8NyjAv',
     description:
-      'Stop guessing and start grinding with purpose. The Ultimate Guide to Master the Game is a structured, day-by-day training curriculum designed to bridge the gap between "having a tool" and "having a game." Built specifically to complement the Tour Pure system. This is the printed Master Edition. The Tour Pure Edition comes free as a PDF with any Tour Pure.',
+      'Put in the work, with a plan for every day. The Ultimate Guide to Master the Game is a structured, day-by-day training curriculum designed to bridge the gap between "having a tool" and "having a game." Built specifically to complement the Tour Pure system. This is the printed Master Edition. The Tour Pure Edition comes free as a PDF with any Tour Pure.',
     features: [
       'The 90-Day Transformation: A step-by-step daily calendar of drills to build permanent muscle memory',
       '"Feel vs. Real" Breakdown: Learn how to interpret feedback from your Tour Pure golf training system to fix your swing path in real-time',

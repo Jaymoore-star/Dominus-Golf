@@ -251,9 +251,7 @@ export function FeelRightBandOverview({ variant = 'full' }: { variant?: 'full' |
       {/* Closing CTA */}
       <section className="text-center py-16 border-t border-border">
         <h2 className="font-serif text-4xl sm:text-5xl font-bold text-foreground mb-8 leading-tight">
-          Stop guessing.
-          <br />
-          Feel it right.
+          Work. Win.
         </h2>
         <Link
           to="/product/$id"
