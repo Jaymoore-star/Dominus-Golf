@@ -64,8 +64,8 @@ export function HeroRange() {
         style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 38%, rgba(0,0,0,0) 70%)' }}
       />
       <div className="absolute inset-x-0 bottom-0 max-w-[1920px] px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
-        <p className="font-serif font-bold leading-none text-white text-[13.2vw] sm:text-8xl lg:text-9xl">
-          Stop guessing.
+        <p className="font-serif font-bold leading-none text-white text-[17vw] sm:text-8xl lg:text-9xl">
+          Work. Win.
         </p>
         <Link to="/tour-pure-readings" className={`${BUTTON} mt-6`}>
           See how it works
@@ -230,10 +230,10 @@ export function WhereStarting() {
         <h2 className={H2}>Which golfer are you?</h2>
         {/* One line for all the cards, not a button on each (Jay, 25 Dec 2026). */}
         <p className="font-sans text-lg text-foreground mt-3">Click on your card.</p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-8">
           {STARTS.map((s) => (
-            <a key={s.who} href={s.to} className="group flex items-center justify-between gap-4 bg-[#131417] hover:bg-[#1C1D21] transition-colors p-6 min-w-0">
-              <span className={`min-w-0 font-serif text-xl font-bold ${GOLD}`}>{s.who}</span>
+            <a key={s.who} href={s.to} className="group flex items-center justify-between gap-2 sm:gap-4 bg-[#131417] hover:bg-[#1C1D21] transition-colors px-4 py-5 sm:p-6 min-w-0">
+              <span className={`min-w-0 font-serif text-lg sm:text-xl font-bold leading-tight ${GOLD}`}>{s.who}</span>
               <span aria-hidden="true" className={`shrink-0 text-2xl transition-transform group-hover:translate-x-1 ${GOLD}`}>&rarr;</span>
             </a>
           ))}

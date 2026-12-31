@@ -53,12 +53,13 @@ export function EmailOfferTab() {
   // pinned Add to Cart bar there, which on a phone put it on top of the product
   // H1 at first load (audit, 1 Oct 2026). The announcement bar still carries the
   // offer on those pages, and on desktop the tab covers nothing.
-  const onProductPage = path.startsWith('/product/');
+  // Off the homepage on phones too: it sat on top of the champions (Jay, 31 Dec 2026).
+  const desktopOnly = path === '/' || path.startsWith('/product/');
 
   return (
     <div
       className={`fixed left-4 z-[35] items-stretch shadow-lg animate-in fade-in slide-in-from-bottom-4 duration-300 ${
-        onProductPage ? 'hidden lg:flex lg:bottom-6' : 'flex bottom-4 sm:bottom-6'
+        desktopOnly ? 'hidden lg:flex lg:bottom-6' : 'flex bottom-4 sm:bottom-6'
       }`}
     >
       <button

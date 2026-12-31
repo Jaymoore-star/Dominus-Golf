@@ -4,7 +4,6 @@ import { CartDrawer } from '../components/cart/CartDrawer';
 import {
   HeroRange,
   TrustLine,
-  SeeItReadings,
   TrainAtHome,
   ShopTourPure,
   WhereStarting,
@@ -31,10 +30,12 @@ export function HomePage() {
       <main>
         <HeroRange />
         <TrustLine />
-        {/* The pain ("Stop guessing."), then the future they want in golfers' own words, then
-            how they get there. Jay, 28 Dec 2026. */}
+        {/* Order from the Nike comparison (Jay, 31 Dec 2026): a line, a person swinging, the
+            winners, the attitude, then the products. The Open/Closed/Steep/Flat lesson came off
+            this page; it lives on the Tour Pure page and /tour-pure-readings. */}
+        <SeeFeelRepeat />
         <ChampionsCompact />
-        <SeeItReadings />
+        <RefuseToLoseCalm />
         <TrainAtHome />
         <ShopTourPure />
         <WhereStarting />
@@ -43,10 +44,8 @@ export function HomePage() {
         {/* unpublished - TruImpact hidden until its reveal:
         <ShortGameBand />
         <TruImpactBand /> */}
-        <SeeFeelRepeat />
         <MyCoachBand />
         <WearIt />
-        <RefuseToLoseCalm />
       </main>
       <Footer />
       <CartDrawer />
