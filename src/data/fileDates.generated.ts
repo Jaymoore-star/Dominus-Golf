@@ -24,7 +24,7 @@ export const FILE_DATES: Record<string, string> = {
   "src/data/products/trainingSystems.ts": "2026-12-28",
   "src/data/readings.ts": "2026-12-28",
   "src/data/types.ts": "2026-12-24",
-  "src/pages/AboutPage.tsx": "2026-12-28",
+  "src/pages/AboutPage.tsx": "2026-12-31",
   "src/pages/account/AccountAddressesPage.tsx": "2026-08-11",
   "src/pages/account/AccountBlogPage.tsx": "2026-12-09",
   "src/pages/account/AccountLayout.tsx": "2026-07-30",
