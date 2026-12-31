@@ -13,8 +13,6 @@ import {
 
 interface ProductReviewsProps {
   product: Product;
-  /** Leave out the "No reviews yet" box until there is a review. The button stays. */
-  hideEmpty?: boolean;
 }
 
 function Stars({ value, size = 12 }: { value: number; size?: number }) {
@@ -66,7 +64,7 @@ function RatingInput({
   );
 }
 
-export function ProductReviews({ product, hideEmpty = false }: ProductReviewsProps) {
+export function ProductReviews({ product }: ProductReviewsProps) {
   const { user, isAuthenticated } = useAuth();
   const { ensureAuth, isLoading: authLoading } = useRequireAuth();
 
@@ -97,8 +95,11 @@ export function ProductReviews({ product, hideEmpty = false }: ProductReviewsPro
     if (reviewLinkHandled || authLoading || unavailable) return;
     if (new URLSearchParams(window.location.search).get('review') !== '1') return;
     setReviewLinkHandled(true);
-    document.getElementById('reviews-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     openForm();
+    // After the render that brings the section in: it is hidden while empty.
+    window.setTimeout(() => {
+      document.getElementById('reviews-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 50);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [reviewLinkHandled, authLoading, unavailable]);
 
@@ -134,6 +135,10 @@ export function ProductReviews({ product, hideEmpty = false }: ProductReviewsPro
 
   const inputClass =
     'w-full border border-border bg-background px-4 py-3 font-sans text-base sm:text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-accent transition-colors';
+
+  // No reviews yet: show nothing, not an empty shelf. The review-request email
+  // (?review=1) still opens the section so a customer can write the first one.
+  if (!showingReal && !formOpen && !reviewLinkHandled) return null;
 
   return (
     <section id="reviews-section" className="mt-24 pt-16 border-t border-border">
@@ -274,21 +279,7 @@ export function ProductReviews({ product, hideEmpty = false }: ProductReviewsPro
             </div>
           ))}
         </div>
-      ) : hideEmpty ? null : (
-        <div className="py-12 text-center border border-dashed border-border">
-          <p className="font-sans text-muted-foreground mb-4">
-            No reviews yet for this product.
-          </p>
-          {!unavailable && (
-            <button
-              onClick={openForm}
-              className="font-sans text-xs font-semibold tracking-widest uppercase border border-border px-8 py-3.5 text-foreground hover:bg-primary hover:text-primary-foreground transition-colors"
-            >
-              Be the first to review
-            </button>
-          )}
-        </div>
-      )}
+      ) : null}
     </section>
   );
 }

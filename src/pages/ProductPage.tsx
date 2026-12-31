@@ -302,7 +302,7 @@ export function ProductPage() {
         )}
 
         {/* Reviews Section */}
-        <ProductReviews product={product} hideEmpty={isTourPureMen} />
+        <ProductReviews product={product} />
       </div>
 
       <Footer />

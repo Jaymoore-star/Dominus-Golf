@@ -59,7 +59,7 @@ export function ProductInfo({
   return (
     <div className="lg:pt-2">
       {product.badge && (
-        <div className="inline-block mb-3 px-3 py-1 bg-accent text-accent-foreground font-sans font-semibold text-[10px] tracking-widest uppercase">
+        <div className="inline-block mb-3 px-3 py-1 bg-accent text-neutral-900 font-sans font-semibold text-[10px] tracking-widest uppercase">
           {product.badge}
         </div>
       )}

@@ -217,7 +217,6 @@ export function Navbar() {
     // a page customers can no longer reach.
     // { text: 'The Dominus Golf Development Grant is Now Open - $5,000 Awarded to One Golfer Nationwide. Apply by August 15.', link: '/grant', linkLabel: 'Apply Now' },
     { text: 'Free Shipping on Orders Over $150', link: null, linkLabel: null },
-    { text: 'Earn Commission Promoting Dominus Golf.', link: '/affiliates', linkLabel: 'Become an Affiliate' },
     { text: 'Shop New Training Systems - Build Your Best Swing', link: null, linkLabel: null },
   ];
 

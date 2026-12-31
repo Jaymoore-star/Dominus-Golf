@@ -174,7 +174,7 @@ export function BundlesPage() {
                   }`}
                 >
                   {bundle.badge && (
-                    <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-white px-6 py-1.5 text-[10px] font-bold tracking-[0.2em] uppercase rounded-full shadow-lg">
+                    <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-neutral-900 px-6 py-1.5 text-[10px] font-bold tracking-[0.2em] uppercase rounded-full shadow-lg">
                       {bundle.badge}
                     </div>
                   )}

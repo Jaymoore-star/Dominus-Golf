@@ -64,12 +64,18 @@ export function HeroRange() {
         style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.6) 38%, rgba(0,0,0,0) 70%)' }}
       />
       <div className="absolute inset-x-0 bottom-0 max-w-[1920px] px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
+        <p className="font-sans text-base font-semibold text-white mb-3">Tour Pure golf training system</p>
         <p className="font-serif font-bold leading-none text-white text-[17vw] sm:text-8xl lg:text-9xl">
           Work. Win.
         </p>
-        <Link to="/tour-pure-readings" className={`${BUTTON} mt-6`}>
-          See how it works
-        </Link>
+        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <Link to="/product/$id" params={{ id: 'tour-pure-men' }} className={BUTTON}>
+            Shop Tour Pure
+          </Link>
+          <Link to="/tour-pure-readings" className="font-sans text-base font-semibold text-white underline underline-offset-4">
+            See how it works
+          </Link>
+        </div>
       </div>
     </section>
   );
@@ -494,18 +500,18 @@ export function ChampionsCompact() {
             </figure>
           ))}
         </div>
-        <aside aria-label="In memory of Ruben Escobedo" className="mt-1 bg-card border border-white/10 rounded-lg px-5 py-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 font-sans text-sm text-muted-foreground">
-          <span className="text-[11px] tracking-[0.24em] font-bold uppercase text-accent">In Memory</span>
-          <span className="font-serif font-bold text-base text-foreground">Ruben Escobedo</span>
-          <span className={`font-semibold ${GOLD}`}>2x Club Champion · Glen Eagle Senior Men&rsquo;s Division</span>
-          <span>Ruben helped us build Tour Pure. His work is part of every Tour Pure we make, and we remember him with gratitude.</span>
-        </aside>
         <div className="mt-6 flex flex-wrap items-center gap-4">
           <p className={`font-serif text-xl font-bold ${GOLD}`}>Are you next?</p>
           <Link to="/shop/$category" params={{ category: 'training-system' }} className={BUTTON}>
             Shop Tour Pure
           </Link>
         </div>
+        <aside aria-label="In memory of Ruben Escobedo" className="mt-8 bg-card border border-white/10 rounded-lg px-5 py-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 font-sans text-sm text-muted-foreground">
+          <span className="text-[11px] tracking-[0.24em] font-bold uppercase text-accent">In Memory</span>
+          <span className="font-serif font-bold text-base text-foreground">Ruben Escobedo</span>
+          <span className={`font-semibold ${GOLD}`}>2x Club Champion · Glen Eagle Senior Men&rsquo;s Division</span>
+          <span>Ruben helped us build Tour Pure. His work is part of every Tour Pure we make, and we remember him with gratitude.</span>
+        </aside>
       </div>
     </section>
   );

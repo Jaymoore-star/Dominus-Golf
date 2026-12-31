@@ -137,7 +137,7 @@ export function ProductCard({ product, aspectRatio = 'square', priority = false 
           <div className={`absolute top-3 left-3 z-10 px-2.5 py-1 text-[10px] font-semibold tracking-widest uppercase font-sans ${
             product.badge === 'Out of Stock'
               ? 'bg-muted-foreground text-white'
-              : 'bg-accent text-accent-foreground'
+              : 'bg-accent text-neutral-900'
           }`}>
             {product.badge}
           </div>
