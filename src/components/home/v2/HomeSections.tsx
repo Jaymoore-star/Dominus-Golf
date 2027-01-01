@@ -412,9 +412,8 @@ export function TaughtBackwards() {
 const SEE_FEEL_REPEAT = ['See it.', 'Feel it.', 'Repeat it.'];
 
 export function SeeFeelRepeat() {
-  // The golfer in the Dominus polo (Jay, 1 Jan 2027). It replaced the swing video, whose
-  // shirt had no logo; the clips stay in public/videos until there is real footage.
-  const photo = '/images/golfer-dominus-polo__6ce77f70.webp';
+  const poster = '/images/swing-sequence-poster.webp';
+  const ref = useRef<HTMLVideoElement>(null);
   const words = useRef<HTMLDivElement>(null);
   // 'shown' is what gets prerendered, so the words are there without JavaScript.
   // Only a browser that has not reached them yet hides them, then rolls them in
@@ -438,22 +437,55 @@ export function SeeFeelRepeat() {
     return () => observer.disconnect();
   }, []);
 
+  // Same playback rules as home/new/HomeVideo.tsx: silent loop, nothing loads
+  // until it is on screen, phones get the small encode, reduced motion keeps
+  // the poster frame. The src is set here (not in the markup) so the
+  // prerendered page never downloads the clip up front.
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    video.src = window.matchMedia('(min-width: 768px)').matches
+      ? '/videos/swing-sequence-v3.mp4'
+      : '/videos/swing-sequence-v3-480.mp4';
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) video.play().catch(() => {});
+        else video.pause();
+      },
+      { threshold: 0.25 },
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="relative bg-[#050505]">
-      {/* From 1280px: the whole picture on the left of the black band, words on the black to
-          its right. Smaller screens: golfer centred, words underneath, so nothing covers
-          him or the logo on his chest. */}
-      <img
-        src={photo}
-        {...responsiveImage(photo, '(min-width: 1280px) 924px, 100vw')}
-        alt="Golfer in a white Dominus Golf polo, his whole swing shown in one picture"
-        loading="lazy"
-        decoding="async"
-        className={`${BAND} xl:object-contain xl:object-left`}
+      <video
+        ref={ref}
+        poster={poster}
+        muted
+        loop
+        playsInline
+        preload="none"
+        aria-label="Golfer's swing sequence, from address through the finish"
+        /* Desktop: the whole clip (head included) sits on the left of the black
+           band, with the words just to its right. Phones: anchored to the top so the
+           head is never cut off, golfer left of centre so the words don't cover him. */
+        className={`${BAND} object-[78%_top] sm:object-contain sm:object-left`}
+      />
+      {/* The clip's background is a soft dark grey, not pure black: fade its right
+          edge into the band so there is no visible seam (desktop only; on phones
+          the clip fills the width). 924px = 520px tall at 16:9. */}
+      <div
+        aria-hidden="true"
+        className="hidden sm:block absolute inset-y-0 w-[240px] pointer-events-none"
+        style={{ left: 'calc(min(100%, 924px) - 240px)', background: 'linear-gradient(to right, rgba(5,5,5,0), #050505)' }}
       />
       <div
         ref={words}
-        className="flex flex-col items-start text-left px-4 sm:px-6 py-6 xl:absolute xl:inset-y-0 xl:left-[66%] xl:right-0 xl:justify-center xl:py-0"
+        className="absolute inset-y-0 left-[58%] sm:left-[57%] right-0 flex flex-col justify-center items-start text-left px-2 sm:px-6"
+        style={{ textShadow: '0 2px 12px rgba(0,0,0,0.9)' }}
       >
         {SEE_FEEL_REPEAT.map((line, i) => (
           <p
