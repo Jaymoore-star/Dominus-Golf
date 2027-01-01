@@ -216,7 +216,7 @@ export function Navbar() {
     // Pulled with the grant page: it advertised a closed deadline and linked to
     // a page customers can no longer reach.
     // { text: 'The Dominus Golf Development Grant is Now Open - $5,000 Awarded to One Golfer Nationwide. Apply by August 15.', link: '/grant', linkLabel: 'Apply Now' },
-    { text: 'Free Shipping on Orders Over $150', link: null, linkLabel: null },
+    { text: 'Free Shipping on Orders Over $75', link: null, linkLabel: null },
     { text: 'Shop New Training Systems - Build Your Best Swing', link: null, linkLabel: null },
   ];
 

@@ -47,7 +47,7 @@ Video 1 first.** Videos 2 and 3 are cut-downs that reuse its assets.
 | Tees | $19.99 |
 
 - **Free 90-day training guide (PDF) with every trainer.**
-- **Free shipping on orders over $150.**
+- **Free shipping on orders over $75.**
 - **10% off your first order when you join the email list.** Each person gets
   their own single-use code by email. **Never show a code on screen.** The
   call to action is "join the list at dominusgolf.com".
@@ -216,7 +216,7 @@ Pure-only video and use "Free 90-day program" in place of the bundle line.
 | 0.0-3.0 | The Dominus logo fades up in gold on black | **DOMINUS GOLF** |
 | 3.0-9.0 | Brand montage on beat: tees, towel, Tour Pure, book. Clean renders on cream or black. | *Training gear for golfers who are done guessing.* |
 | 9.0-12.0 | Big gold number | **10% OFF YOUR FIRST ORDER** |
-| 12.0-15.0 | End card | *Join the list at dominusgolf.com* · *Free shipping over $150* |
+| 12.0-15.0 | End card | *Join the list at dominusgolf.com* · *Free shipping over $75* |
 
 ---
 

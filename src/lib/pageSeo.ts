@@ -264,7 +264,7 @@ export const PAGE_SEO = {
   '/shipping-policy': {
     title: 'Shipping Policy',
     description:
-      'Shipping rates, handling and delivery times for Dominus Golf orders. Free US shipping over $150, a flat $6.99 below it, 30-day returns.',
+      'Shipping rates, handling and delivery times for Dominus Golf orders. Free US shipping over $75, a flat $6.99 below it, 30-day returns.',
     breadcrumb: [{ name: 'Shipping Policy', path: '/shipping-policy' }],
   },
   '/terms': {
@@ -379,7 +379,7 @@ export const SHOP_CATEGORIES = {
     label: 'Shop All',
     seoTitle: 'Shop All Golf Training Gear',
     description:
-      'Every Dominus Golf product in one place: Tour Pure training systems, training bands, golf apparel and accessories. Free shipping over $150.',
+      'Every Dominus Golf product in one place: Tour Pure training systems, training bands, golf apparel and accessories. Free shipping over $75.',
     intro:
       "Everything Dominus Golf makes, in one place. The Tour Pure golf training systems and Pro Path bundles teach swing path, swing plane and clubface position with immediate feedback on every rep, in men's, women's and junior sizes. The Feel Right Band and the Laser Path Trainer add feel and a visual check to the same practice. Every Tour Pure golf training system comes with the Ultimate Guide to Master the Game, a 90-day training program, as a PDF.",
   },

@@ -13,10 +13,10 @@ const sections = [
     // This used to offer "Expedited Shipping" and say rates were "Calculated at
     // checkout", but there is one flat rate and no expedited option - and
     // Merchant Center compares this page against the $6.99 in the feed.
-    body: `Standard shipping is a flat $6.99 per order, and free on domestic orders over $150. Orders arrive in 3-7 business days after processing. Digital products, such as the PDF guide, are delivered by email and never carry a shipping charge. Delivery estimates are provided by the carrier and are not guaranteed by Dominus Golf.`,
+    body: `Standard shipping is a flat $6.99 per order, and free on domestic orders over $75. Orders arrive in 3-7 business days after processing. Digital products, such as the PDF guide, are delivered by email and never carry a shipping charge. Delivery estimates are provided by the carrier and are not guaranteed by Dominus Golf.`,
     list: [
       'Standard Shipping (3-7 business days): $6.99',
-      'Free Standard Shipping on orders over $150',
+      'Free Standard Shipping on orders over $75',
     ],
   },
   {
@@ -67,7 +67,7 @@ export function ShippingPolicyPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
               { label: 'Processing', value: '1-3 Business Days' },
-              { label: 'Free Shipping', value: 'Orders Over $150' },
+              { label: 'Free Shipping', value: 'Orders Over $75' },
               { label: 'Returns Window', value: '30 Days' },
             ].map((item) => (
               <div key={item.label} className="border border-border bg-background p-5 text-center">

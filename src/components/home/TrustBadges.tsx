@@ -4,7 +4,7 @@ const badges = [
   {
     icon: <Truck size={24} />,
     title: 'Free Shipping',
-    description: 'On all orders over $150',
+    description: 'On all orders over $75',
   },
   {
     icon: <ShieldCheck size={24} />,

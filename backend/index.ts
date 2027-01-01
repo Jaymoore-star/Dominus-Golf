@@ -185,7 +185,7 @@ app.post("/api/square/checkout", async (c) => {
       ask_for_shipping_address: hasPhysicalItems,
       /* Sent explicitly rather than left to Square, which otherwise applies the
          flat rate set in the Dashboard to every payment link regardless of cart
-         value — that is what contradicted the free shipping over $150 the site
+         value — that is what contradicted the free shipping over $75 the site
          promises. Keep the Dashboard rate at $0 or the two stack.
 
          Only ever sent alongside a shipping address: Square rejects the whole
