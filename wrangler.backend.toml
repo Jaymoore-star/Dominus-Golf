@@ -5,7 +5,8 @@
 # the frontend. When the backend lived in wrangler.toml, the Git build faithfully
 # built backend/index.ts and deployed it as a second, secret-less copy of the API
 # instead of the website. Keeping the backend under an explicit filename means a
-# push can never redeploy or clobber it.
+# push can never clobber it with the site config. Since 23 Dec 2026 it has its own
+# Workers Builds trigger that names this file, so a push to main deploys it too.
 #
 # Deploy with:  npm run deploy:backend
 # Run locally:  npm run dev:backend      (reads .dev.vars, serves 127.0.0.1:8787)

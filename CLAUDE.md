@@ -95,7 +95,7 @@ npm run build      # TWO Vite passes + a script, in this order:
 npm run preview    # preview the production build — see the caveat below
 
 npm run dev:backend     # backend Worker locally on 127.0.0.1:8787 (reads .dev.vars)
-npm run deploy:backend  # deploy the API  (wrangler.backend.toml)
+npm run deploy:backend  # deploy the API by hand; not needed, a push to main does it
 npm run deploy:site     # deploy the site (wrangler.toml, runs the build first)
 
 # Linting / checks
@@ -363,7 +363,7 @@ so they still type-check while the route is gone.
   Agent posts are **drafts** that a person publishes at `/account/blog`, unless
   the `BLOG_API_AUTO_PUBLISH` secret is `"true"`. External images are copied
   into the `blog-images` bucket, so posts never hotlink. The backend deploys
-  separately (`npm run deploy:backend`) - merging to `main` does not ship it.
+  on its own build, also triggered by a push to `main`.
 
 ### Coming-soon pages (`/mycoach`, `/truimpact`, added 10 Dec 2026)
 
@@ -519,8 +519,11 @@ Payments already run on **Square**, not Blink.
   **7 of 28 records** (it missed all three IONOS outbound-DKIM CNAMEs), and Resend's
   SPF/bounce MX had been published at `send.send.dominusgolf.com` rather than `send.`.
   Both fixed during the move. DMARC is in place: `_dmarc` TXT `p=none` (monitor only), reports to `dmarc@dominusgolf.com` (created 10 Dec 2026).
-- ⚠️ **A push to `main` deploys only the SITE.** The backend Worker is deployed
-  separately with `npm run deploy:backend`; Workers Builds does not touch it.
+- ⚠️ **A push to `main` deploys BOTH the site and the backend (checkout).** Since 23 Dec 2026 the backend
+  Worker has its own Workers Builds trigger, "Deploy checkout from main" (`npx wrangler deploy -c
+  wrangler.backend.toml --keep-vars`), confirmed 1 Jan 2027. Never ask Jay to run `npm run deploy:backend`:
+  he has no project folder to run it in. Backend changes are live for real orders a few minutes after a push,
+  so test them first. Database changes must be run before the push that needs them.
 - ✅ Square production access token and Resend API key rotated on 10 Dec 2026 (Jay, in the dashboards; both verified live).
 - To run the backend locally: `npm run dev:backend` (reads `.dev.vars`). Use `127.0.0.1`, not `localhost`.
 - ⚠️ Backend `wrangler` commands need `-c wrangler.backend.toml`, including `wrangler secret put`.
