@@ -431,12 +431,14 @@ take it out when TruImpact goes back.
 - `/competing` ("Dial in your miss") is opened by the homepage's Competing card. It is its own
   page on purpose: Jay does not want it on the homepage (24 Dec 2026).
 - The page's one H1 is still the positioning line, now the line under "One system. Your whole game." (28 Dec 2026).
-- **Homepage order (Jay, 31 Dec 2026, from a comparison with Nike):** "Refuse to Lose!" hero, trust line, the swing
-  video, champions, Train at home, products, golfer cards, then the rest. The Open/Closed/
+- **Homepage order (Jay, 31 Dec 2026, from a comparison with Nike):** "Refuse to Lose!" hero, trust line, the golfer
+  picture, champions, Train at home, products, golfer cards, then the rest. The Open/Closed/
   Steep/Flat lesson is off the homepage on purpose; it lives on the Tour Pure page and `/tour-pure-readings`.
   The 10% tag is hidden on phones there. Photos of real people with Tour Pure are coming for the hero and champions.
 - **Hero stack** (Jay, 31 Dec 2026): "Tour Pure golf training system", "Refuse to Lose!", Shop Tour Pure, See how it works. Nothing
   more: a longer version with a subline and price covered up the product. No affiliate message in the top bar.
+- **The golfer there wears the Dominus polo** (Jay, 1 Jan 2027): a still, AI-edited in Canva from the old poster frame, replaced the
+  swing video because its shirt had no logo. The clips are still in `public/videos`; real footage in the real shirt should replace it.
 - **"See it. Feel it. Repeat it."** rolls in one line at a time, with no captions under it (Jay, 1 Jan 2027: captions were "too much
   talking"). "Where champions train." is deliberately bigger than the other section headings (same day).
 - **Reviews are hidden on a product until it has one** (31 Dec 2026); `?review=1` from the review email still opens the form.

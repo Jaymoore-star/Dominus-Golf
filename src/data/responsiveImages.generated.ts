@@ -49,6 +49,7 @@ export const RESPONSIVE_IMAGES: Record<string, { width: number; copies: number[]
   "/images/bundle-women__da7cc957.webp": { width: 1200, copies: [640] },
   "/images/coming-soon-sand-wide.webp": { width: 1920, copies: [640, 1080] },
   "/images/coming-soon-sand.webp": { width: 1080, copies: [640] },
+  "/images/golfer-dominus-polo__6ce77f70.webp": { width: 1680, copies: [640, 1080] },
   "/images/guide-90-day-program.webp": { width: 1080, copies: [640] },
   "/images/guide-checkpoint-cheat-sheet.webp": { width: 1080, copies: [640] },
   "/images/guide-contents.webp": { width: 1080, copies: [640] },
