@@ -132,7 +132,9 @@ export function ProductInfo({
         )}
       </div>
 
-      {isTourPureMen && (
+      {/* Every Tour Pure and bundle that can be bought today (the guarantee covers them all,
+          see ShippingPolicyPage). Added to the bundle 31 Dec 2026. */}
+      {isTrainingSystem && product.inStock !== false && (
         <p className="font-sans text-base font-semibold text-foreground mb-2">30-day money-back guarantee</p>
       )}
 

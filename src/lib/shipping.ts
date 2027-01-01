@@ -13,8 +13,16 @@
  * or the two will stack.
  */
 
-/** At or above this subtotal, standard shipping is free. */
-export const FREE_SHIPPING_THRESHOLD = 150;
+/** At or above this subtotal, standard shipping is free. This is what checkout charges. */
+export const FREE_SHIPPING_THRESHOLD = 75;
+
+/**
+ * What the site tells shoppers, until the backend with the $75 threshold is deployed
+ * (Jay, 31 Dec 2026). Checkout runs on its own Worker, so a push changes the words but
+ * not the charge. Once `npm run deploy:backend` has run, merge `free-shipping-75`, which
+ * deletes this and updates every mention of $150.
+ */
+export const ADVERTISED_FREE_SHIPPING_THRESHOLD = 150;
 
 /** Flat standard shipping below the threshold. */
 export const STANDARD_SHIPPING_FEE = 6.99;
