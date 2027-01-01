@@ -1,5 +1,5 @@
 import { READINGS } from '../../../data/readings';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { CHAMPIONS } from '../../../data/champions';
 import { products } from '../../../data/products';
@@ -407,9 +407,38 @@ export function TaughtBackwards() {
 }
 
 /* ─── 7. See it. Feel it. Repeat it. ──────────────────────────────────── */
+// Captions are Jay's own wording (1 Jan 2027).
+const SEE_FEEL_REPEAT = [
+  { title: 'See it.', text: 'Identify the position through Tour Pure\u2019s visual feedback.' },
+  { title: 'Feel it.', text: 'Rehearse the corrected position through controlled, weighted movements.' },
+  { title: 'Repeat it.', text: 'Reinforce the movement through structured training.' },
+];
+
 export function SeeFeelRepeat() {
   const poster = '/images/swing-sequence-poster.webp';
   const ref = useRef<HTMLVideoElement>(null);
+  const words = useRef<HTMLDivElement>(null);
+  // 'shown' is what gets prerendered, so the words are there without JavaScript.
+  // Only a browser that has not reached them yet hides them, then rolls them in
+  // one after another (Jay, 1 Jan 2027).
+  const [roll, setRoll] = useState<'shown' | 'waiting' | 'rolling'>('shown');
+
+  useEffect(() => {
+    const el = words.current;
+    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (el.getBoundingClientRect().top < window.innerHeight * 0.8) return;
+    setRoll('waiting');
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        setRoll('rolling');
+        observer.disconnect();
+      },
+      { threshold: 0.35 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   // Same playback rules as home/new/HomeVideo.tsx: silent loop, nothing loads
   // until it is on screen, phones get the small encode, reduced motion keeps
@@ -444,9 +473,9 @@ export function SeeFeelRepeat() {
         preload="none"
         aria-label="Golfer's swing sequence, from address through the finish"
         /* Desktop: the whole clip (head included) sits on the left of the black
-           band, with the words just to its right. Phones: anchored to the top so the
-           head is never cut off, golfer left of centre so the words don't cover him. */
-        className={`${BAND} object-[78%_top] sm:object-contain sm:object-left`}
+           band, with the words just to its right. Phones: golfer centred, anchored to
+           the top so the head is never cut off, words underneath. */
+        className={`${BAND} object-top sm:object-contain sm:object-left`}
       />
       {/* The clip's background is a soft dark grey, not pure black: fade its right
           edge into the band so there is no visible seam (desktop only; on phones
@@ -456,10 +485,25 @@ export function SeeFeelRepeat() {
         className="hidden sm:block absolute inset-y-0 w-[240px] pointer-events-none"
         style={{ left: 'calc(min(100%, 924px) - 240px)', background: 'linear-gradient(to right, rgba(5,5,5,0), #050505)' }}
       />
-      <div className="absolute inset-y-0 left-[58%] sm:left-[57%] right-0 flex flex-col justify-center items-start text-left px-2 sm:px-6" style={{ textShadow: '0 2px 12px rgba(0,0,0,0.9)' }}>
-        <p className={`${H2} text-white`}>See it.</p>
-        <p className={`${H2} text-white`}>Feel it.</p>
-        <p className={`${H2} ${GOLD}`}>Repeat it.</p>
+      {/* Under the clip on phones, where there is no room beside the golfer for the
+          captions; on the black to his right from sm up. */}
+      <div
+        ref={words}
+        style={{ textShadow: '0 2px 12px rgba(0,0,0,0.9)' }}
+        className="flex flex-col gap-6 px-4 py-8 sm:absolute sm:inset-y-0 sm:left-[57%] lg:left-[66%] sm:right-0 sm:justify-center sm:px-6 sm:py-0"
+      >
+        {SEE_FEEL_REPEAT.map((step, i) => (
+          <div
+            key={step.title}
+            className={`max-w-md ${roll === 'rolling' ? 'transition duration-700 ease-out' : ''} ${
+              roll === 'waiting' ? 'opacity-0 translate-y-10' : 'opacity-100 translate-y-0'
+            }`}
+            style={roll === 'rolling' ? { transitionDelay: `${i * 600}ms` } : undefined}
+          >
+            <p className={`${H2} ${i === 2 ? GOLD : 'text-white'}`}>{step.title}</p>
+            <p className="mt-1 font-sans text-base sm:text-lg leading-snug text-white/85">{step.text}</p>
+          </div>
+        ))}
       </div>
     </section>
   );
@@ -474,7 +518,8 @@ export function ChampionsCompact() {
   return (
     <section id="champions" aria-labelledby="champions-heading" className="bg-[#0E0F11] py-10 sm:py-12">
       <div className="max-w-[1920px] px-4 sm:px-6 lg:px-8">
-        <h2 id="champions-heading" className={`${H2} mb-6`}>
+        {/* Bigger than the other headings on purpose (Jay, 1 Jan 2027). */}
+        <h2 id="champions-heading" className="font-serif text-[2.75rem] sm:text-6xl lg:text-7xl font-bold leading-[1.05] mb-8">
           Where <span className={GOLD}>champions train.</span>
         </h2>
         <div className="grid grid-cols-1 lg:grid-cols-3 bg-card border border-white/10 rounded-lg">
