@@ -5,6 +5,7 @@ import { resolveCart, type IncomingItem } from "./pricing"
 import { checkDiscountCode, registerSubscriberRoutes } from "./subscribers"
 import { verifiedShopper } from "./email"
 import { registerReviewRequestRoutes, runReviewRequests } from "./reviewRequests"
+import { BETA_ALERT_CRON, runBetaAlerts } from "./betaAlerts"
 import { registerBlogRoutes } from "./blog"
 
 const EBOOK_URL = "https://drive.google.com/uc?export=download&id=1R4xzR1mozZP1qu8wVymm1AMmx3O_q-Zb"
@@ -916,17 +917,19 @@ app.post("/api/grant/complete", async (c) => {
 
 
 /**
- * The Worker entry: HTTP through Hono, plus the daily cron trigger configured in
- * wrangler.backend.toml, which sends any review-request emails that are due.
- * Sends nothing until REVIEW_REQUESTS_ENABLED is "true" - see reviewRequests.ts.
+ * The Worker entry: HTTP through Hono, plus the two cron triggers configured in
+ * wrangler.backend.toml. Every 30 minutes: tell Jay about new beta testers
+ * (betaAlerts.ts). Daily: send any review-request emails that are due, and nothing
+ * until REVIEW_REQUESTS_ENABLED is "true" (reviewRequests.ts).
  */
 export default {
   fetch: app.fetch,
   scheduled(
-    _controller: unknown,
+    controller: { cron: string },
     env: Record<string, string>,
     ctx: { waitUntil(promise: Promise<unknown>): void },
   ) {
-    ctx.waitUntil(runReviewRequests(env, { dryRun: false }))
+    if (controller.cron === BETA_ALERT_CRON) ctx.waitUntil(runBetaAlerts(env))
+    else ctx.waitUntil(runReviewRequests(env, { dryRun: false }))
   },
 }

@@ -56,8 +56,11 @@ account_id = "d52c80b6632554c75458cf115c6d74b0"
 # REVIEW_REQUESTS_ENABLED is "true", because the first run also emails every past
 # customer - read the preview (GET /api/admin/review-requests) before switching
 # it on.
+#
+# Every 30 minutes: email Jay any new MyCoach beta sign-ups (backend/betaAlerts.ts,
+# which holds the same string - change both together).
 [triggers]
-crons = ["0 16 * * *"]
+crons = ["0 16 * * *", "*/30 * * * *"]
 
 # No [vars] block, deliberately: a deploy replaces every plain-text var on the
 # Worker with what this file lists, so adding one here would silently delete any
