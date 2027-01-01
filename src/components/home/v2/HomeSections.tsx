@@ -65,8 +65,8 @@ export function HeroRange() {
       />
       <div className="absolute inset-x-0 bottom-0 max-w-[1920px] px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
         <p className="font-sans text-base font-semibold text-white mb-3">Tour Pure golf training system</p>
-        <p className="font-serif font-bold leading-none text-white text-[17vw] sm:text-8xl lg:text-9xl">
-          Work. Win.
+        <p className="font-serif font-bold leading-none text-white text-[12vw] sm:text-8xl lg:text-9xl">
+          Refuse to Lose!
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
           <Link to="/product/$id" params={{ id: 'tour-pure-men' }} className={BUTTON}>

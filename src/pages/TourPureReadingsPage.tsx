@@ -108,7 +108,7 @@ export function TourPureReadingsPage() {
         ))}
 
         <section className="bg-[#08090A] px-4 py-16 text-center">
-          <h2 className="font-serif text-3xl font-bold leading-tight mb-3">Work. Win.</h2>
+          <h2 className="font-serif text-3xl font-bold leading-tight mb-3">Refuse to Lose!</h2>
           <p className="font-sans text-base text-muted-foreground mb-6">See your face and your plane on every rep.</p>
           <Link
             to="/shop/$category"

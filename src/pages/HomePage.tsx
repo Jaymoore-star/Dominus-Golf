@@ -15,7 +15,6 @@ import {
   ChampionsCompact,
   MyCoachBand,
   WearIt,
-  RefuseToLoseCalm,
 } from '../components/home/v2/HomeSections';
 
 /*
@@ -35,7 +34,6 @@ export function HomePage() {
             this page; it lives on the Tour Pure page and /tour-pure-readings. */}
         <SeeFeelRepeat />
         <ChampionsCompact />
-        <RefuseToLoseCalm />
         <TrainAtHome />
         <ShopTourPure />
         <WhereStarting />

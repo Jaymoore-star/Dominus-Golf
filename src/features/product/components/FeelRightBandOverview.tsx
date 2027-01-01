@@ -251,7 +251,7 @@ export function FeelRightBandOverview({ variant = 'full' }: { variant?: 'full' |
       {/* Closing CTA */}
       <section className="text-center py-16 border-t border-border">
         <h2 className="font-serif text-4xl sm:text-5xl font-bold text-foreground mb-8 leading-tight">
-          Work. Win.
+          Refuse to Lose!
         </h2>
         <Link
           to="/product/$id"
@@ -261,9 +261,6 @@ export function FeelRightBandOverview({ variant = 'full' }: { variant?: 'full' |
           Get the Feel Right Band
           <ArrowRight className="w-4 h-4" />
         </Link>
-        <p className="mt-10 font-sans text-xs font-semibold tracking-[0.3em] uppercase text-muted-foreground">
-          Refuse to Lose! Dominate.
-        </p>
       </section>
     </div>
   );
