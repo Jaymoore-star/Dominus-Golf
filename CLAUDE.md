@@ -437,6 +437,8 @@ take it out when TruImpact goes back.
   The 10% tag is hidden on phones there. Photos of real people with Tour Pure are coming for the hero and champions.
 - **Hero stack** (Jay, 31 Dec 2026): "Tour Pure golf training system", "Refuse to Lose!", Shop Tour Pure, See how it works. Nothing
   more: a longer version with a subline and price covered up the product. No affiliate message in the top bar.
+- **"See it. Feel it. Repeat it."** rolls in one line at a time, with no captions under it (Jay, 1 Jan 2027: captions were "too much
+  talking"). "Where champions train." is deliberately bigger than the other section headings (same day).
 - **Reviews are hidden on a product until it has one** (31 Dec 2026); `?review=1` from the review email still opens the form.
   Never dress the champions' statements up as reviews, and never put their short headlines in quotation marks.
 - **`/about` is Jay's short story in his own voice** ("I built it. Then I went to work.", 31 Dec 2026). Keep it that

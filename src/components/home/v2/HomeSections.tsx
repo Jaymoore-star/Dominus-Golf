@@ -407,12 +407,9 @@ export function TaughtBackwards() {
 }
 
 /* ─── 7. See it. Feel it. Repeat it. ──────────────────────────────────── */
-// Captions are Jay's own wording (1 Jan 2027).
-const SEE_FEEL_REPEAT = [
-  { title: 'See it.', text: 'Identify the position through Tour Pure\u2019s visual feedback.' },
-  { title: 'Feel it.', text: 'Rehearse the corrected position through controlled, weighted movements.' },
-  { title: 'Repeat it.', text: 'Reinforce the movement through structured training.' },
-];
+// Three lines and nothing else. Captions under them were tried on 1 Jan 2027 and Jay took
+// them out the same day: "too much talking and it looks too busy".
+const SEE_FEEL_REPEAT = ['See it.', 'Feel it.', 'Repeat it.'];
 
 export function SeeFeelRepeat() {
   const poster = '/images/swing-sequence-poster.webp';
@@ -473,9 +470,9 @@ export function SeeFeelRepeat() {
         preload="none"
         aria-label="Golfer's swing sequence, from address through the finish"
         /* Desktop: the whole clip (head included) sits on the left of the black
-           band, with the words just to its right. Phones: golfer centred, anchored to
-           the top so the head is never cut off, words underneath. */
-        className={`${BAND} object-top sm:object-contain sm:object-left`}
+           band, with the words just to its right. Phones: anchored to the top so the
+           head is never cut off, golfer left of centre so the words don't cover him. */
+        className={`${BAND} object-[78%_top] sm:object-contain sm:object-left`}
       />
       {/* The clip's background is a soft dark grey, not pure black: fade its right
           edge into the band so there is no visible seam (desktop only; on phones
@@ -485,24 +482,21 @@ export function SeeFeelRepeat() {
         className="hidden sm:block absolute inset-y-0 w-[240px] pointer-events-none"
         style={{ left: 'calc(min(100%, 924px) - 240px)', background: 'linear-gradient(to right, rgba(5,5,5,0), #050505)' }}
       />
-      {/* Under the clip on phones, where there is no room beside the golfer for the
-          captions; on the black to his right from sm up. */}
       <div
         ref={words}
+        className="absolute inset-y-0 left-[58%] sm:left-[57%] right-0 flex flex-col justify-center items-start text-left px-2 sm:px-6"
         style={{ textShadow: '0 2px 12px rgba(0,0,0,0.9)' }}
-        className="flex flex-col gap-6 px-4 py-8 sm:absolute sm:inset-y-0 sm:left-[57%] lg:left-[66%] sm:right-0 sm:justify-center sm:px-6 sm:py-0"
       >
-        {SEE_FEEL_REPEAT.map((step, i) => (
-          <div
-            key={step.title}
-            className={`max-w-md ${roll === 'rolling' ? 'transition duration-700 ease-out' : ''} ${
+        {SEE_FEEL_REPEAT.map((line, i) => (
+          <p
+            key={line}
+            className={`${H2} ${i === 2 ? GOLD : 'text-white'} ${roll === 'rolling' ? 'transition duration-700 ease-out' : ''} ${
               roll === 'waiting' ? 'opacity-0 translate-y-10' : 'opacity-100 translate-y-0'
             }`}
             style={roll === 'rolling' ? { transitionDelay: `${i * 600}ms` } : undefined}
           >
-            <p className={`${H2} ${i === 2 ? GOLD : 'text-white'}`}>{step.title}</p>
-            <p className="mt-1 font-sans text-base sm:text-lg leading-snug text-white/85">{step.text}</p>
-          </div>
+            {line}
+          </p>
         ))}
       </div>
     </section>
